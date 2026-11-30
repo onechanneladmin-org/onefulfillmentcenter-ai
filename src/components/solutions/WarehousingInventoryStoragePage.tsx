@@ -10,6 +10,7 @@ import {
   Warehouse,
 } from "lucide-react";
 import OfcTwHeader from "./OfcTwHeader";
+import SiteFooter from "@/components/ofc/SiteFooter";
 import { OFC_B2B_FULFILLMENT_PATH, OFC_WAREHOUSE_PATH } from "@/data/ofcNav";
 import { company, socialLinks } from "@/data/brandArchitecture";
 
@@ -254,81 +255,7 @@ const WarehousingInventoryStoragePage = () => {
         </section>
       </main>
 
-      <footer className="bg-[#05070c]">
-        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 lg:grid-cols-[1.2fr_1fr]">
-          <div>
-            <Image
-              src="/assets/img/logo/onefulfillcenter-logo-light.png"
-              alt="One Fulfill Center"
-              width={180}
-              height={38}
-              className="mb-5 h-auto w-44"
-            />
-            <div className="space-y-2 text-sm leading-6 text-[#9aa6b8]">
-              <p className="flex items-start gap-2">
-                <Building2 size={16} className="mt-1 shrink-0" aria-hidden="true" />
-                <span>8730 Lake Road, Suite 300, Orlando, FL 32819 US</span>
-              </p>
-              <p>
-                <a
-                  href={`tel:${company.phone.replace(/[^+\d]/g, "")}`}
-                  className="hover:text-white"
-                >
-                  {company.phone}
-                </a>
-              </p>
-              <p>
-                <a href={`mailto:${company.investorEmail}`} className="hover:text-white">
-                  {company.investorEmail}
-                </a>
-              </p>
-              <p className="pt-2 text-xs text-white/40">{company.address}</p>
-            </div>
-          </div>
-
-          {FOOTER_COLS.map((column) => (
-            <div key={column.title}>
-              <h4 className="mb-4 text-sm font-bold text-white">{column.title}</h4>
-              <ul className="space-y-2">
-                {column.links.map((link) => (
-                  <li key={link.label}>
-                    <Link href={link.href} className="text-sm text-[#9aa6b8] hover:text-white">
-                      {link.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 border-t border-white/10 px-6 py-5">
-          <p className="text-sm text-[#9aa6b8]">
-            © {new Date().getFullYear()} onefulfillcenter. All rights reserved.
-          </p>
-          <div className="flex items-center gap-2">
-            {socialLinks.map((item) => (
-              <Link
-                key={item.title}
-                href={item.href}
-                aria-label={item.title}
-                target="_blank"
-                rel="noreferrer"
-                className="grid h-9 w-9 place-items-center rounded-lg border border-white/10 text-white/80 hover:border-[#2fd3c8]/40 hover:text-[#2fd3c8]"
-              >
-                <i className={item.icon} aria-hidden="true" />
-              </Link>
-            ))}
-            <a
-              href="#top"
-              className="ml-2 grid h-9 w-9 place-items-center rounded-lg bg-[#2fd3c8] text-[#04201e]"
-              aria-label="Back to top"
-            >
-              <ArrowUp size={16} />
-            </a>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 };

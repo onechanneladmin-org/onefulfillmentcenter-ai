@@ -19,7 +19,7 @@ html.oc-site:has(.ofc-tw) {
 
 .ofc-tw {
   --ofc-content-max: 90rem;
-  --ofc-header-height: 4.5rem;
+  --ofc-header-height: var(--ofc-site-header-height, 4.5rem); /* set by components/ofc/SiteHeader */
   --ofc-text-xs: 0.8125rem;
   --ofc-text-sm: 0.9375rem;
   --ofc-text-base: 1.0625rem;

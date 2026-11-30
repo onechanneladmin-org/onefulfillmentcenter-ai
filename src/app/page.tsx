@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Wrapper from "../layout/Wrapper";
-import HomeOne from "@/components/homes/multi-page/home";
+import OfcHome from "@/components/ofc/OfcHome";
 import { createWebsiteMetadata, SeoStructuredData } from "@/lib/seo";
-import "@/styles/ofc-tw.css";
 
 export const revalidate = 60;
 
@@ -21,7 +20,7 @@ const MainHome = async () => {
   return (
     <Wrapper>
       <SeoStructuredData mode="website" fallbackTitle={HOME_TITLE} />
-      <HomeOne />
+      <OfcHome />
     </Wrapper>
   );
 };

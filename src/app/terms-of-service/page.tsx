@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Wrapper from "@/layout/Wrapper";
-import OfcHeader from "@/components/homes/multi-page/home/ofc/OfcHeader";
+import SiteHeader from "@/components/ofc/SiteHeader";
 import OfcNewsletterFooter from "@/components/homes/multi-page/home/ofc/OfcNewsletterFooter";
 import { company } from "@/data/brandArchitecture";
 import { createPageMetadata, SeoStructuredData } from "@/lib/seo";
@@ -20,7 +20,7 @@ export default function TermsOfServicePage() {
         path="/terms-of-service/"
         fallbackTitle="Terms of Service | OneFulfillCenter"
       />
-      <OfcHeader />
+      <SiteHeader />
       <main style={{ backgroundColor: "#0b0f19", color: "#e2e8f0", minHeight: "80vh", padding: "120px 20px 80px" }}>
         <div style={{ maxWidth: "860px", margin: "0 auto" }}>
           <h1 style={{ fontSize: "2.5rem", fontWeight: "bold", marginBottom: "1rem", color: "#ffffff" }}>

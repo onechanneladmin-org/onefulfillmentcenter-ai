@@ -8,6 +8,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import OfcTwHeader from "./OfcTwHeader";
+import SiteFooter from "@/components/ofc/SiteFooter";
 import SpatialNav from "./SpatialNav";
 import SpatialPhoto from "./SpatialPhoto";
 import {
@@ -449,6 +450,7 @@ const ServiceLandingPage = ({ page }: { page: ServiceLanding }) => {
           </div>
         </div>
       </main>
+      <SiteFooter />
     </div>
   );
 };

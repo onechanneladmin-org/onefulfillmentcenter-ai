@@ -13,6 +13,7 @@ import {
   Warehouse,
 } from "lucide-react";
 import OfcTwHeader from "./OfcTwHeader";
+import SiteFooter from "@/components/ofc/SiteFooter";
 import { OFC_B2B_FULFILLMENT_PATH, OFC_WAREHOUSE_PATH } from "@/data/ofcNav";
 import { company, socialLinks } from "@/data/brandArchitecture";
 
@@ -320,86 +321,7 @@ const B2bWholesaleFulfillmentPage = () => {
         </section>
       </main>
 
-      <footer className="bg-[#05070c] text-white">
-        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-2 lg:grid-cols-3">
-          <div>
-            <Image
-              src="/assets/img/logo/onefulfillcenter-logo-light.png"
-              alt="One Fulfill Center"
-              width={180}
-              height={38}
-              className="mb-5 h-auto w-44"
-            />
-            <div className="space-y-2 text-sm leading-6 text-[#9aa6b8]">
-              <p className="flex items-start gap-2">
-                <Building2 size={16} className="mt-1 shrink-0" aria-hidden="true" />
-                <span>8730 Lake Road, Suite 300, Orlando, FL 32819 US</span>
-              </p>
-              <p>
-                <a
-                  href={`tel:${company.phone.replace(/[^+\d]/g, "")}`}
-                  className="hover:text-white"
-                >
-                  {company.phone}
-                </a>
-              </p>
-              <p>
-                <a href={`mailto:${company.investorEmail}`} className="hover:text-white">
-                  {company.investorEmail}
-                </a>
-              </p>
-            </div>
-          </div>
-          <div>
-            <h4 className="mb-4 text-sm font-bold">Pages</h4>
-            <ul className="space-y-2 text-sm text-[#9aa6b8]">
-              <li>
-                <Link href="/" className="hover:text-white">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link href={OFC_WAREHOUSE_PATH} className="hover:text-white">
-                  Warehousing and Inventory Storage
-                </Link>
-              </li>
-              <li>
-                <Link href={OFC_B2B_FULFILLMENT_PATH} className="hover:text-white">
-                  B2C &amp; B2B Wholesale Fulfillment
-                </Link>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="mb-4 text-sm font-bold">Get started</h4>
-            <ul className="space-y-2 text-sm text-[#9aa6b8]">
-              <li>
-                <Link href={company.demoUrl} className="hover:text-white">
-                  Request a Demo
-                </Link>
-              </li>
-            </ul>
-            <div className="mt-5 flex gap-2">
-              {socialLinks.map((item) => (
-                <Link
-                  key={item.title}
-                  href={item.href}
-                  aria-label={item.title}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="grid h-9 w-9 place-items-center rounded-lg border border-white/10 text-white/80 hover:border-[#2fd3c8]/40 hover:text-[#2fd3c8]"
-                >
-                  <i className={item.icon} aria-hidden="true" />
-                </Link>
-              ))}
-            </div>
-          </div>
-        </div>
-        <div className="mx-auto flex max-w-6xl items-center justify-between border-t border-white/10 px-6 py-5 text-sm text-[#9aa6b8]">
-          <p>© {new Date().getFullYear()} onefulfillcenter. All rights reserved.</p>
-          <BarChart3 size={16} className="text-[#2fd3c8]" aria-hidden="true" />
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 };
