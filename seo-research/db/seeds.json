@@ -1,0 +1,9061 @@
+[
+ {
+  "id": "s0001",
+  "keyword": "3pl fulfillment",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0002",
+  "keyword": "third party logistics",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0003",
+  "keyword": "3pl warehouse",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0004",
+  "keyword": "ecommerce 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0005",
+  "keyword": "3pl companies",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0006",
+  "keyword": "3pl providers",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0007",
+  "keyword": "outsourced fulfillment",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0008",
+  "keyword": "fulfillment partner",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0009",
+  "keyword": "third party fulfillment",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0010",
+  "keyword": "3pl services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0011",
+  "keyword": "3pl warehouse services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0012",
+  "keyword": "logistics fulfillment services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0013",
+  "keyword": "amazon fba",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0014",
+  "keyword": "amazon fbm",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0015",
+  "keyword": "amazon fba prep",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0016",
+  "keyword": "amazon prep center",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0017",
+  "keyword": "fba fulfillment",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0018",
+  "keyword": "amazon inventory management",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0019",
+  "keyword": "amazon seller fulfillment",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0020",
+  "keyword": "amazon fba alternatives",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0021",
+  "keyword": "fbm fulfillment services",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0022",
+  "keyword": "amazon warehouse storage",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0023",
+  "keyword": "ecommerce fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0024",
+  "keyword": "order fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0025",
+  "keyword": "ecommerce order processing",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0026",
+  "keyword": "pick and pack fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0027",
+  "keyword": "fulfillment center",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0028",
+  "keyword": "ecommerce fulfillment center",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0029",
+  "keyword": "dtc fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0030",
+  "keyword": "multichannel fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0031",
+  "keyword": "shopify fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0032",
+  "keyword": "online order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0033",
+  "keyword": "ecommerce warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0034",
+  "keyword": "3pl warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0035",
+  "keyword": "inventory storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0036",
+  "keyword": "warehouse storage services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0037",
+  "keyword": "pallet storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0038",
+  "keyword": "warehouse distribution",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0039",
+  "keyword": "overflow storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0040",
+  "keyword": "distributed warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0041",
+  "keyword": "warehouse fulfillment",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0042",
+  "keyword": "multi warehouse management",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0043",
+  "keyword": "ecommerce shipping",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0044",
+  "keyword": "shipping fulfillment",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0045",
+  "keyword": "shipping rate shopping",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0046",
+  "keyword": "ltl shipping",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0047",
+  "keyword": "ftl shipping",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0048",
+  "keyword": "last mile delivery",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0049",
+  "keyword": "shipping automation",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0050",
+  "keyword": "freight fulfillment",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0051",
+  "keyword": "order shipping services",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0052",
+  "keyword": "ecommerce shipping costs",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0053",
+  "keyword": "warehouse management system",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0054",
+  "keyword": "wms software",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0055",
+  "keyword": "warehouse automation",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0056",
+  "keyword": "inventory tracking",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0057",
+  "keyword": "barcode inventory management",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0058",
+  "keyword": "rfid inventory tracking",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0059",
+  "keyword": "warehouse picking",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0060",
+  "keyword": "warehouse order management",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0061",
+  "keyword": "warehouse management software",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0062",
+  "keyword": "real time inventory tracking",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0063",
+  "keyword": "fulfillment costs",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0064",
+  "keyword": "3pl pricing",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0065",
+  "keyword": "warehouse costs",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0066",
+  "keyword": "pick and pack fees",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0067",
+  "keyword": "shipping expenses",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0068",
+  "keyword": "inventory carrying costs",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0069",
+  "keyword": "fulfillment cost calculator",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0070",
+  "keyword": "in house vs 3pl cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0071",
+  "keyword": "warehouse storage costs",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0072",
+  "keyword": "fulfillment pricing models",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0073",
+  "keyword": "apparel fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0074",
+  "keyword": "automotive parts fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0075",
+  "keyword": "auto parts warehousing",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0076",
+  "keyword": "beauty fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0077",
+  "keyword": "cosmetics fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0078",
+  "keyword": "electronics fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0079",
+  "keyword": "medical supply fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0080",
+  "keyword": "supplement fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0081",
+  "keyword": "home goods fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0082",
+  "keyword": "wholesale fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0083",
+  "keyword": "b2b fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0084",
+  "keyword": "b2c fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0085",
+  "keyword": "omnichannel fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0086",
+  "keyword": "multichannel inventory",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0087",
+  "keyword": "wholesale distribution",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0088",
+  "keyword": "retail replenishment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0089",
+  "keyword": "marketplace fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0090",
+  "keyword": "omnichannel inventory management",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0091",
+  "keyword": "b2b warehousing",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0092",
+  "keyword": "wholesale order fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0093",
+  "keyword": "best 3pl companies",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0094",
+  "keyword": "3pl vs fulfillment center",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0095",
+  "keyword": "fulfillment provider comparison",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0096",
+  "keyword": "in house vs outsourced fulfillment",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "2027 brief",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0097",
+  "keyword": "3pl alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0098",
+  "keyword": "best fulfillment services",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0099",
+  "keyword": "fulfillment center comparison",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "2027 brief"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0100",
+  "keyword": "3pl fulfillment services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0101",
+  "keyword": "3pl company",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0102",
+  "keyword": "fulfillment warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0103",
+  "keyword": "warehousing and fulfillment",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0104",
+  "keyword": "order fulfillment company",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0105",
+  "keyword": "fulfillment center usa",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0106",
+  "keyword": "ecommerce fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0107",
+  "keyword": "ecommerce fulfillment company",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0108",
+  "keyword": "d2c fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0109",
+  "keyword": "ecommerce order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0110",
+  "keyword": "b2b fulfillment services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0111",
+  "keyword": "wholesale distribution services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0112",
+  "keyword": "b2b order fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0113",
+  "keyword": "edi fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0114",
+  "keyword": "pallet fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0115",
+  "keyword": "wholesale 3pl",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0116",
+  "keyword": "b2b warehouse",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0117",
+  "keyword": "distribution services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0118",
+  "keyword": "fba prep center",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0119",
+  "keyword": "fba prep services",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0120",
+  "keyword": "fba prep warehouse",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0121",
+  "keyword": "fnsku labeling",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0122",
+  "keyword": "amazon fba replenishment",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0123",
+  "keyword": "fba inventory storage",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0124",
+  "keyword": "amazon prep service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0125",
+  "keyword": "fba prep and ship",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0126",
+  "keyword": "warehousing services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0127",
+  "keyword": "warehouse services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0128",
+  "keyword": "outsourced warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0129",
+  "keyword": "public warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0130",
+  "keyword": "contract warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0131",
+  "keyword": "warehouse space for rent",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0132",
+  "keyword": "warehousing company",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0133",
+  "keyword": "kitting services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0134",
+  "keyword": "kitting and assembly",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0135",
+  "keyword": "product bundling services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0136",
+  "keyword": "kitting fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0137",
+  "keyword": "kitting warehouse",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0138",
+  "keyword": "light assembly services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0139",
+  "keyword": "co packing services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0140",
+  "keyword": "kitting company",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0141",
+  "keyword": "contract packaging",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0142",
+  "keyword": "product assembly services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0143",
+  "keyword": "pick and pack services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0144",
+  "keyword": "pick and pack warehouse",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0145",
+  "keyword": "pick and pack company",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0146",
+  "keyword": "order picking services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0147",
+  "keyword": "pick pack and ship",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0148",
+  "keyword": "pick and pack 3pl",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0149",
+  "keyword": "order picking and packing",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0150",
+  "keyword": "pick and pack logistics",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0151",
+  "keyword": "pick and pack service",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0152",
+  "keyword": "reverse logistics services",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0153",
+  "keyword": "reverse logistics company",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0154",
+  "keyword": "reverse logistics 3pl",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0155",
+  "keyword": "returns processing services",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0156",
+  "keyword": "reverse logistics",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0157",
+  "keyword": "returns logistics",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0158",
+  "keyword": "product returns processing",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0159",
+  "keyword": "reverse logistics warehouse",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0160",
+  "keyword": "liquidation services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0161",
+  "keyword": "refurbishment services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0162",
+  "keyword": "returns management",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0163",
+  "keyword": "ecommerce returns management",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0164",
+  "keyword": "returns processing",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0165",
+  "keyword": "returns fulfillment",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0166",
+  "keyword": "rma management",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0167",
+  "keyword": "returns 3pl",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0168",
+  "keyword": "ecommerce returns",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0169",
+  "keyword": "returns management system",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0170",
+  "keyword": "return logistics",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0171",
+  "keyword": "returns warehouse",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0172",
+  "keyword": "cross docking services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0173",
+  "keyword": "cross dock warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0174",
+  "keyword": "cross docking",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0175",
+  "keyword": "transloading services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0176",
+  "keyword": "cross dock 3pl",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0177",
+  "keyword": "cross docking warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0178",
+  "keyword": "cross dock facility",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0179",
+  "keyword": "transload warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0180",
+  "keyword": "container unloading services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0181",
+  "keyword": "cross docking logistics",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0182",
+  "keyword": "inventory storage services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0183",
+  "keyword": "ecommerce inventory storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0184",
+  "keyword": "inventory warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0185",
+  "keyword": "amazon inventory storage",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0186",
+  "keyword": "product storage warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0187",
+  "keyword": "inventory storage solutions",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0188",
+  "keyword": "business inventory storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0189",
+  "keyword": "bulk storage warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0190",
+  "keyword": "subscription fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0191",
+  "keyword": "subscription box fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0192",
+  "keyword": "subscription box fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0193",
+  "keyword": "subscription box 3pl",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0194",
+  "keyword": "recurring order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0195",
+  "keyword": "subscription box packing service",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0196",
+  "keyword": "subscription fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0197",
+  "keyword": "subscription box warehouse",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0198",
+  "keyword": "monthly box fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0199",
+  "keyword": "subscription box assembly",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0200",
+  "keyword": "retail fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0201",
+  "keyword": "retail distribution services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0202",
+  "keyword": "retail compliance fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0203",
+  "keyword": "big box retail fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0204",
+  "keyword": "walmart fulfillment services",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0205",
+  "keyword": "retail logistics",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0206",
+  "keyword": "store replenishment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0207",
+  "keyword": "edi compliance 3pl",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0208",
+  "keyword": "retail distribution center",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0209",
+  "keyword": "fba replenishment",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0210",
+  "keyword": "amazon fba warehouse storage",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0211",
+  "keyword": "fba prep center usa",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0212",
+  "keyword": "multi channel fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0213",
+  "keyword": "amazon multi channel fulfillment",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0214",
+  "keyword": "walmart marketplace fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0215",
+  "keyword": "us warehouse for international sellers",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0216",
+  "keyword": "ecommerce warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0217",
+  "keyword": "what is a 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0218",
+  "keyword": "fba vs fbm",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0219",
+  "keyword": "how to choose a 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0220",
+  "keyword": "what is cross docking",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0221",
+  "keyword": "what is reverse logistics",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0222",
+  "keyword": "fnsku label",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0223",
+  "keyword": "how to send inventory to amazon fba",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0224",
+  "keyword": "edi compliance",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0225",
+  "keyword": "what is b2b fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0226",
+  "keyword": "best fba prep center",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0227",
+  "keyword": "shipbob alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0228",
+  "keyword": "shipmonk alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0229",
+  "keyword": "3pl comparison",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0230",
+  "keyword": "top fulfillment companies",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0231",
+  "keyword": "best fulfillment centers for small business",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0232",
+  "keyword": "flowspace",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0233",
+  "keyword": "stord",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0234",
+  "keyword": "red stag fulfillment",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 1 idea search",
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0235",
+  "keyword": "3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0236",
+  "keyword": "3pl provider",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0237",
+  "keyword": "third party logistics company",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0238",
+  "keyword": "third party logistics companies",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0239",
+  "keyword": "third party logistics provider",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0240",
+  "keyword": "third party logistics services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0241",
+  "keyword": "3pl logistics",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0242",
+  "keyword": "3pl logistics company",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0243",
+  "keyword": "3pl fulfillment company",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0244",
+  "keyword": "3pl fulfillment center",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0245",
+  "keyword": "fulfillment company",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0246",
+  "keyword": "fulfillment companies",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0247",
+  "keyword": "fulfillment services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0248",
+  "keyword": "fulfillment service provider",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0249",
+  "keyword": "fulfillment centers",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0250",
+  "keyword": "outsourced order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0251",
+  "keyword": "outsource fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0252",
+  "keyword": "third party fulfillment services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0253",
+  "keyword": "3rd party logistics",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0254",
+  "keyword": "3rd party fulfillment",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0255",
+  "keyword": "logistics and fulfillment services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0256",
+  "keyword": "warehouse and fulfillment services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0257",
+  "keyword": "3pl partner",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0258",
+  "keyword": "logistics partner for ecommerce",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0259",
+  "keyword": "omnichannel 3pl",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0260",
+  "keyword": "omnichannel fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0261",
+  "keyword": "omnichannel fulfillment company",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0262",
+  "keyword": "multi channel fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0263",
+  "keyword": "b2b and b2c fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0264",
+  "keyword": "b2c and b2b fulfillment services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0265",
+  "keyword": "distributed fulfillment network",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0266",
+  "keyword": "distributed warehouse network",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0267",
+  "keyword": "nationwide fulfillment network",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0268",
+  "keyword": "nationwide 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0269",
+  "keyword": "us fulfillment center",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0270",
+  "keyword": "3pl usa",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0271",
+  "keyword": "3pl company usa",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0272",
+  "keyword": "us 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0273",
+  "keyword": "us warehouse for ecommerce",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0274",
+  "keyword": "2 day shipping fulfillment",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0275",
+  "keyword": "fulfillment for brands and retailers",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0276",
+  "keyword": "end to end fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0277",
+  "keyword": "one stop fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0278",
+  "keyword": "next generation fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0279",
+  "keyword": "ecommerce fulfillment companies",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0280",
+  "keyword": "ecommerce fulfillment provider",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0281",
+  "keyword": "ecommerce fulfillment solutions",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0282",
+  "keyword": "ecommerce order fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0283",
+  "keyword": "3pl ecommerce fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0284",
+  "keyword": "ecommerce logistics",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0285",
+  "keyword": "ecommerce logistics company",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0286",
+  "keyword": "online store fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0287",
+  "keyword": "direct to consumer fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0288",
+  "keyword": "direct to consumer logistics",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0289",
+  "keyword": "dtc 3pl",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0290",
+  "keyword": "d2c 3pl",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0291",
+  "keyword": "shopify fulfillment service",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0292",
+  "keyword": "shopify 3pl",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0293",
+  "keyword": "woocommerce fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0294",
+  "keyword": "bigcommerce fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0295",
+  "keyword": "etsy fulfillment service",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0296",
+  "keyword": "tiktok shop fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0297",
+  "keyword": "ebay fulfillment service",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0298",
+  "keyword": "order processing services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0299",
+  "keyword": "fulfillment for online sellers",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0300",
+  "keyword": "fbm fulfillment",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0301",
+  "keyword": "fulfilled by merchant 3pl",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0302",
+  "keyword": "2 step dropshipping",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0303",
+  "keyword": "b2b fulfillment company",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0304",
+  "keyword": "b2b logistics",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0305",
+  "keyword": "b2b 3pl",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0306",
+  "keyword": "wholesale fulfillment services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0307",
+  "keyword": "wholesale warehousing",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0308",
+  "keyword": "bulk order fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0309",
+  "keyword": "case pick fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0310",
+  "keyword": "case picking services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0311",
+  "keyword": "pallet picking services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0312",
+  "keyword": "mixed pallet building",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0313",
+  "keyword": "pallet build services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0314",
+  "keyword": "ltl fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0315",
+  "keyword": "b2b shipping services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0316",
+  "keyword": "distributor fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0317",
+  "keyword": "manufacturer fulfillment services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0318",
+  "keyword": "fulfillment for manufacturers",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0319",
+  "keyword": "fulfillment for wholesalers",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0320",
+  "keyword": "b2b ecommerce fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0321",
+  "keyword": "warehouse and distribution services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0322",
+  "keyword": "distribution center services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0323",
+  "keyword": "asn fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0324",
+  "keyword": "fba prep",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0325",
+  "keyword": "amazon fba prep services",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0326",
+  "keyword": "amazon fba prep center",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0327",
+  "keyword": "prep center for amazon fba",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0328",
+  "keyword": "fba prep company",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0329",
+  "keyword": "fba labeling service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0330",
+  "keyword": "fnsku labeling service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0331",
+  "keyword": "fba polybagging service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0332",
+  "keyword": "fba bundling service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0333",
+  "keyword": "amazon bundling service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0334",
+  "keyword": "fba packaging requirements",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0335",
+  "keyword": "fba shipment preparation",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0336",
+  "keyword": "fba inbound shipment service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0337",
+  "keyword": "amazon fba inbound",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0338",
+  "keyword": "amazon inventory replenishment",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0339",
+  "keyword": "fba replenishment service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0340",
+  "keyword": "fba forwarding",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0341",
+  "keyword": "fba freight forwarding",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0342",
+  "keyword": "amazon fba warehouse",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0343",
+  "keyword": "fba 3pl",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0344",
+  "keyword": "amazon 3pl",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0345",
+  "keyword": "3pl for amazon sellers",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0346",
+  "keyword": "amazon seller logistics",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0347",
+  "keyword": "amazon seller warehouse",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0348",
+  "keyword": "amazon wholesale prep",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0349",
+  "keyword": "amazon bulk prep",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0350",
+  "keyword": "fba prep for wholesale",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0351",
+  "keyword": "walmart wfs prep",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0352",
+  "keyword": "amazon removal order processing",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0353",
+  "keyword": "3pl warehousing services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0354",
+  "keyword": "third party warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0355",
+  "keyword": "third party warehousing companies",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0356",
+  "keyword": "third party warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0357",
+  "keyword": "outsourced warehouse services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0358",
+  "keyword": "public warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0359",
+  "keyword": "shared warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0360",
+  "keyword": "multi client warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0361",
+  "keyword": "commercial warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0362",
+  "keyword": "distribution warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0363",
+  "keyword": "warehousing and distribution",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0364",
+  "keyword": "warehousing and distribution services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0365",
+  "keyword": "warehousing solutions",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0366",
+  "keyword": "warehousing companies",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0367",
+  "keyword": "warehouse provider",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0368",
+  "keyword": "warehouse space for ecommerce",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0369",
+  "keyword": "warehouse for small business",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0370",
+  "keyword": "warehouse receiving services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0371",
+  "keyword": "receiving and putaway",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0372",
+  "keyword": "bonded warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0373",
+  "keyword": "kitting and assembly services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0374",
+  "keyword": "kitting fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0375",
+  "keyword": "kitting companies",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0376",
+  "keyword": "product kitting",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0377",
+  "keyword": "product kitting services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0378",
+  "keyword": "ecommerce kitting",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0379",
+  "keyword": "kitting for ecommerce",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0380",
+  "keyword": "amazon kitting services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0381",
+  "keyword": "product bundling",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0382",
+  "keyword": "gift set assembly",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0383",
+  "keyword": "assembly and packaging services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0384",
+  "keyword": "custom packaging fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0385",
+  "keyword": "value added warehouse services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0386",
+  "keyword": "value added services 3pl",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0387",
+  "keyword": "sample kit fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0388",
+  "keyword": "promotional kit fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0389",
+  "keyword": "pick and pack fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0390",
+  "keyword": "pick and pack companies",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0391",
+  "keyword": "pick pack ship",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0392",
+  "keyword": "pick pack and ship services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0393",
+  "keyword": "pick and ship services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0394",
+  "keyword": "3pl pick and pack",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0395",
+  "keyword": "ecommerce pick and pack",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0396",
+  "keyword": "outsourced pick and pack",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0397",
+  "keyword": "order packing services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0398",
+  "keyword": "warehouse picking and packing",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0399",
+  "keyword": "pick and pack",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0400",
+  "keyword": "reverse logistics companies",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0401",
+  "keyword": "reverse logistics solutions",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0402",
+  "keyword": "reverse logistics fulfillment",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0403",
+  "keyword": "reverse supply chain",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0404",
+  "keyword": "reverse supply chain management",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0405",
+  "keyword": "product returns logistics",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0406",
+  "keyword": "returned inventory recovery",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0407",
+  "keyword": "inventory recovery services",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0408",
+  "keyword": "product inspection services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0409",
+  "keyword": "returns inspection and grading",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0410",
+  "keyword": "product refurbishment services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0411",
+  "keyword": "return to vendor services",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0412",
+  "keyword": "repair and return logistics",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0413",
+  "keyword": "returns management services",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0414",
+  "keyword": "returns management 3pl",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0415",
+  "keyword": "3pl returns management",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0416",
+  "keyword": "returns processing center",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0417",
+  "keyword": "third party returns processing",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0418",
+  "keyword": "outsourced returns processing",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0419",
+  "keyword": "ecommerce returns processing",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0420",
+  "keyword": "returns handling services",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0421",
+  "keyword": "returns and restocking",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0422",
+  "keyword": "reverse fulfillment",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0423",
+  "keyword": "customer returns processing",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0424",
+  "keyword": "cross dock services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0425",
+  "keyword": "cross docking company",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0426",
+  "keyword": "cross docking companies",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0427",
+  "keyword": "pallet cross docking",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0428",
+  "keyword": "cross docking and transloading",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0429",
+  "keyword": "container devanning services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0430",
+  "keyword": "freight consolidation services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0431",
+  "keyword": "warehouse transfer services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0432",
+  "keyword": "ecommerce storage warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0433",
+  "keyword": "bulk inventory storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0434",
+  "keyword": "pallet storage warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0435",
+  "keyword": "pallet storage services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0436",
+  "keyword": "short term pallet storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0437",
+  "keyword": "short term warehouse storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0438",
+  "keyword": "long term warehouse storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0439",
+  "keyword": "overflow warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0440",
+  "keyword": "overflow warehouse space",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0441",
+  "keyword": "seasonal inventory storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0442",
+  "keyword": "commercial storage warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0443",
+  "keyword": "warehouse storage space",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0444",
+  "keyword": "inventory warehousing",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0445",
+  "keyword": "amazon overflow storage",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0446",
+  "keyword": "store inventory before sending to amazon",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0447",
+  "keyword": "subscription box fulfillment companies",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0448",
+  "keyword": "subscription fulfillment companies",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0449",
+  "keyword": "subscription box fulfillment center",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0450",
+  "keyword": "subscription kitting",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0451",
+  "keyword": "monthly subscription box fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0452",
+  "keyword": "subscription order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0453",
+  "keyword": "outsource subscription box fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0454",
+  "keyword": "retail fulfillment services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0455",
+  "keyword": "retail 3pl",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0456",
+  "keyword": "retail distribution",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0457",
+  "keyword": "retail warehousing",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0458",
+  "keyword": "retail warehouse services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0459",
+  "keyword": "store replenishment services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0460",
+  "keyword": "retailer compliance 3pl",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0461",
+  "keyword": "edi 3pl",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0462",
+  "keyword": "3pl edi",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0463",
+  "keyword": "edi order fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0464",
+  "keyword": "retail edi compliance",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0465",
+  "keyword": "routing guide compliance",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0466",
+  "keyword": "chargeback prevention retail",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0467",
+  "keyword": "omnichannel retail fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0468",
+  "keyword": "running out of warehouse space",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0469",
+  "keyword": "need warehouse space for inventory",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0470",
+  "keyword": "where to store inventory for ecommerce",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0471",
+  "keyword": "amazon storage limits",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0472",
+  "keyword": "amazon fba capacity limits",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0473",
+  "keyword": "amazon long term storage fees",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0474",
+  "keyword": "amazon inbound placement fee",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0475",
+  "keyword": "fba shipment rejected",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0476",
+  "keyword": "amazon prep requirements",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0477",
+  "keyword": "too many orders to ship",
+  "category": "Shipping and logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0478",
+  "keyword": "shipping costs too high ecommerce",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0479",
+  "keyword": "order fulfillment errors",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0480",
+  "keyword": "how to handle ecommerce returns",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0481",
+  "keyword": "retail chargebacks",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0482",
+  "keyword": "walmart chargebacks",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0483",
+  "keyword": "where to store imported products in usa",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0484",
+  "keyword": "warehouse for imported goods",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0485",
+  "keyword": "importing products to amazon fba",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0486",
+  "keyword": "inventory spread across warehouses",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0487",
+  "keyword": "overselling inventory across channels",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0488",
+  "keyword": "outsource ecommerce fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0489",
+  "keyword": "outsource warehousing",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0490",
+  "keyword": "outsource order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0491",
+  "keyword": "outsource amazon fba prep",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0492",
+  "keyword": "hire a 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0493",
+  "keyword": "find a 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0494",
+  "keyword": "3pl for small business",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0495",
+  "keyword": "3pl for startups",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0496",
+  "keyword": "3pl for shopify",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0497",
+  "keyword": "3pl for wholesalers",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0498",
+  "keyword": "3pl for manufacturers",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0499",
+  "keyword": "3pl for importers",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0500",
+  "keyword": "us fulfillment for foreign companies",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0501",
+  "keyword": "store inventory and ship to amazon",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0502",
+  "keyword": "send inventory to amazon from warehouse",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0503",
+  "keyword": "fulfill amazon and shopify orders from one warehouse",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0504",
+  "keyword": "one warehouse for all sales channels",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0505",
+  "keyword": "scalable fulfillment solution",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0506",
+  "keyword": "switch 3pl providers",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0507",
+  "keyword": "clothing fulfillment services",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0508",
+  "keyword": "fashion fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0509",
+  "keyword": "apparel 3pl",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0510",
+  "keyword": "beauty product fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0511",
+  "keyword": "skincare fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0512",
+  "keyword": "health and beauty 3pl",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0513",
+  "keyword": "nutraceutical fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0514",
+  "keyword": "auto parts fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0515",
+  "keyword": "automotive parts warehousing",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0516",
+  "keyword": "car accessories fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0517",
+  "keyword": "consumer goods fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0518",
+  "keyword": "cpg fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0519",
+  "keyword": "cpg 3pl",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0520",
+  "keyword": "outdoor gear fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0521",
+  "keyword": "sporting goods fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0522",
+  "keyword": "dental supply fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0523",
+  "keyword": "building materials warehousing",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0524",
+  "keyword": "arts and crafts fulfillment",
+  "category": "Industry-specific fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0525",
+  "keyword": "big and bulky fulfillment",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0526",
+  "keyword": "3pl california",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0527",
+  "keyword": "3pl los angeles",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0528",
+  "keyword": "fulfillment center los angeles",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0529",
+  "keyword": "3pl texas",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0530",
+  "keyword": "3pl dallas",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0531",
+  "keyword": "fulfillment center dallas",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0532",
+  "keyword": "3pl houston",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0533",
+  "keyword": "3pl florida",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0534",
+  "keyword": "3pl orlando",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0535",
+  "keyword": "fulfillment center florida",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0536",
+  "keyword": "fba prep center florida",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0537",
+  "keyword": "warehouse orlando",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0538",
+  "keyword": "3pl miami",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0539",
+  "keyword": "3pl new jersey",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0540",
+  "keyword": "3pl new york",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0541",
+  "keyword": "fulfillment center new jersey",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0542",
+  "keyword": "3pl chicago",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0543",
+  "keyword": "fulfillment center chicago",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0544",
+  "keyword": "3pl illinois",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0545",
+  "keyword": "3pl atlanta",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0546",
+  "keyword": "fulfillment center atlanta",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0547",
+  "keyword": "3pl georgia",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0548",
+  "keyword": "3pl east coast",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0549",
+  "keyword": "3pl west coast",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0550",
+  "keyword": "3pl near me",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0551",
+  "keyword": "fulfillment center near me",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0552",
+  "keyword": "fba prep center near me",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0553",
+  "keyword": "warehouse near me for business",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0554",
+  "keyword": "3pl cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0555",
+  "keyword": "3pl costs",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0556",
+  "keyword": "3pl fees",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0557",
+  "keyword": "3pl rates",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0558",
+  "keyword": "3pl pricing model",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0559",
+  "keyword": "how much does a 3pl cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0560",
+  "keyword": "3pl fulfillment cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0561",
+  "keyword": "fulfillment pricing",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0562",
+  "keyword": "fulfillment fees",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0563",
+  "keyword": "order fulfillment cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0564",
+  "keyword": "ecommerce fulfillment cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0565",
+  "keyword": "fulfillment cost per order",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0566",
+  "keyword": "warehouse storage cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0567",
+  "keyword": "warehouse storage cost per pallet",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0568",
+  "keyword": "pallet storage cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0569",
+  "keyword": "pallet storage rates",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0570",
+  "keyword": "cost per pallet per month",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0571",
+  "keyword": "warehouse cost per square foot",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0572",
+  "keyword": "pick and pack cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0573",
+  "keyword": "kitting fee",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0574",
+  "keyword": "fba prep cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0575",
+  "keyword": "fba prep pricing",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0576",
+  "keyword": "fba prep center pricing",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0577",
+  "keyword": "cost of fba prep per unit",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0578",
+  "keyword": "returns processing cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0579",
+  "keyword": "3pl cost calculator",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0580",
+  "keyword": "cheap 3pl",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0581",
+  "keyword": "affordable 3pl",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0582",
+  "keyword": "affordable fulfillment services",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0583",
+  "keyword": "what is third party logistics",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0584",
+  "keyword": "what is a 3pl warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0585",
+  "keyword": "what does a 3pl do",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0586",
+  "keyword": "how does a 3pl work",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0587",
+  "keyword": "what is a fulfillment center",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0588",
+  "keyword": "what is order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0589",
+  "keyword": "order fulfillment process",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0590",
+  "keyword": "what is ecommerce fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0591",
+  "keyword": "what is wholesale fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0592",
+  "keyword": "what is fba prep",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0593",
+  "keyword": "what is an fba prep center",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0594",
+  "keyword": "how to prepare products for amazon fba",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0595",
+  "keyword": "what is fnsku",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0596",
+  "keyword": "how to print fnsku labels",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0597",
+  "keyword": "what is kitting",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0598",
+  "keyword": "what is pick and pack",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0599",
+  "keyword": "5 rs of reverse logistics",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0600",
+  "keyword": "what is returns management",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0601",
+  "keyword": "what is retail fulfillment",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0602",
+  "keyword": "what is edi compliance",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0603",
+  "keyword": "what is omnichannel fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0604",
+  "keyword": "what is subscription box fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0605",
+  "keyword": "questions to ask a 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0606",
+  "keyword": "when to use a 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0607",
+  "keyword": "benefits of 3pl",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0608",
+  "keyword": "how to reduce fulfillment costs",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0609",
+  "keyword": "how to manage inventory across multiple warehouses",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0610",
+  "keyword": "what is amazon awd",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0611",
+  "keyword": "amazon fba storage limits explained",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0612",
+  "keyword": "fba vs 3pl",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0613",
+  "keyword": "amazon fba vs 3pl",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0614",
+  "keyword": "amazon awd vs 3pl",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0615",
+  "keyword": "3pl vs in house fulfillment",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0616",
+  "keyword": "outsourced vs in house warehousing",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0617",
+  "keyword": "fulfillment center vs warehouse",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0618",
+  "keyword": "3pl vs 4pl",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0619",
+  "keyword": "3pl vs freight forwarder",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0620",
+  "keyword": "b2b vs b2c fulfillment",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0621",
+  "keyword": "cross docking vs warehousing",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0622",
+  "keyword": "returns management vs reverse logistics",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0623",
+  "keyword": "dropshipping vs 3pl",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0624",
+  "keyword": "best fulfillment companies",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0625",
+  "keyword": "best ecommerce fulfillment companies",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0626",
+  "keyword": "top 3pl companies",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0627",
+  "keyword": "best 3pl for small business",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0628",
+  "keyword": "best 3pl for amazon sellers",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0629",
+  "keyword": "best 3pl for shopify",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0630",
+  "keyword": "flowspace pricing",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0631",
+  "keyword": "flowspace alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0632",
+  "keyword": "flowspace reviews",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0633",
+  "keyword": "stord pricing",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0634",
+  "keyword": "stord alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0635",
+  "keyword": "stord vs 3pl",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0636",
+  "keyword": "shipbob",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0637",
+  "keyword": "shipbob pricing",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0638",
+  "keyword": "shipbob competitors",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0639",
+  "keyword": "shipbob reviews",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0640",
+  "keyword": "shipbob vs shipmonk",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0641",
+  "keyword": "shipmonk",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0642",
+  "keyword": "shipmonk pricing",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0643",
+  "keyword": "shipmonk reviews",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0644",
+  "keyword": "dcl logistics",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0645",
+  "keyword": "dcl logistics alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0646",
+  "keyword": "ryder ecommerce fulfillment",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0647",
+  "keyword": "ryder 3pl",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0648",
+  "keyword": "saddle creek logistics",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0649",
+  "keyword": "saddle creek alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0650",
+  "keyword": "red stag fulfillment alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0651",
+  "keyword": "red stag fulfillment pricing",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0652",
+  "keyword": "amz prep",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0653",
+  "keyword": "amz prep alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0654",
+  "keyword": "amz prep reviews",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0655",
+  "keyword": "prep prime",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0656",
+  "keyword": "prep prime alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0657",
+  "keyword": "deliverr alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0658",
+  "keyword": "efulfillment service",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0659",
+  "keyword": "efulfillment service alternatives",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0660",
+  "keyword": "fbaprep4u",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0661",
+  "keyword": "3pl warehouse management software",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0662",
+  "keyword": "inventory management for ecommerce",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0663",
+  "keyword": "3pl inventory management",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0664",
+  "keyword": "real time inventory visibility",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0665",
+  "keyword": "multichannel inventory management",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0666",
+  "keyword": "inventory sync across channels",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0667",
+  "keyword": "order management system",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0668",
+  "keyword": "3pl integrations",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0669",
+  "keyword": "shopify 3pl integration",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0670",
+  "keyword": "amazon 3pl integration",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0671",
+  "keyword": "edi integration for 3pl",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0672",
+  "keyword": "3pl client portal",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0673",
+  "keyword": "fulfillment software",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0674",
+  "keyword": "fulfillment technology",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0675",
+  "keyword": "dimensional weight calculator",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0676",
+  "keyword": "3pl services in usa for amazon",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0677",
+  "keyword": "3pl company in usa",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0678",
+  "keyword": "third party logistics warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0679",
+  "keyword": "fulfillment services for ecommerce",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0680",
+  "keyword": "order fulfillment services for small business",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0681",
+  "keyword": "order fulfillment services usa",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0682",
+  "keyword": "product fulfillment services",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0683",
+  "keyword": "ecommerce fulfillment warehouse",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0684",
+  "keyword": "dtc fulfillment services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0685",
+  "keyword": "dtc fulfillment center",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0686",
+  "keyword": "dtc order fulfillment",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0687",
+  "keyword": "shopify fulfillment services",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0688",
+  "keyword": "b2b fulfillment center",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0689",
+  "keyword": "b2b fulfillment companies",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0690",
+  "keyword": "b2b order fulfillment services",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0691",
+  "keyword": "wholesale fulfillment center",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0692",
+  "keyword": "fba prep logistics",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0693",
+  "keyword": "fba prep center texas",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0694",
+  "keyword": "fba prep center california",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0695",
+  "keyword": "amazon prep center tax free state",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0696",
+  "keyword": "amazon prep center florida",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0697",
+  "keyword": "amazon prep center usa",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0698",
+  "keyword": "amazon fnsku labeling service",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0699",
+  "keyword": "outsource warehousing and distribution",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0700",
+  "keyword": "third party warehousing and distribution",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0701",
+  "keyword": "third party warehousing services",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0702",
+  "keyword": "third party warehouse for amazon",
+  "category": "Amazon FBA and FBM",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0703",
+  "keyword": "third party warehouse in usa",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0704",
+  "keyword": "3pl kitting services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0705",
+  "keyword": "pick and pack warehouse services",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0706",
+  "keyword": "reverse logistics service providers",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0707",
+  "keyword": "reverse logistics companies in usa",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0708",
+  "keyword": "returns management company",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0709",
+  "keyword": "returns management solutions",
+  "category": "Returns and reverse logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0710",
+  "keyword": "cross docking warehouse near me",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0711",
+  "keyword": "cross dock warehouse dallas tx",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0712",
+  "keyword": "warehouse overflow storage",
+  "category": "Warehousing and storage",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0713",
+  "keyword": "omnichannel fulfillment solutions",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0714",
+  "keyword": "3pl pricing calculator",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0715",
+  "keyword": "3pl pricing structure",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0716",
+  "keyword": "3pl cost per pallet",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0717",
+  "keyword": "3pl cost per unit",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0718",
+  "keyword": "3pl cost per order",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0719",
+  "keyword": "fba prep center cost",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0720",
+  "keyword": "warehouse storage cost per cubic foot",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0721",
+  "keyword": "warehouse storage cost per month",
+  "category": "Fulfillment costs and pricing",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0722",
+  "keyword": "3pl for amazon",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0723",
+  "keyword": "3pl for tiktok shop",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0724",
+  "keyword": "3pl for ecommerce",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0725",
+  "keyword": "fulfillment for walmart",
+  "category": "Ecommerce fulfillment",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0726",
+  "keyword": "fulfillment for target",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0727",
+  "keyword": "3pl vs warehouse",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0728",
+  "keyword": "3pl vs distributor",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0729",
+  "keyword": "best 3pl companies in usa",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0730",
+  "keyword": "best 3pl in usa",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0731",
+  "keyword": "3pl warehouse near me",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0732",
+  "keyword": "3pl fulfillment near me",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0733",
+  "keyword": "3pl in california",
+  "category": "Unassigned",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0734",
+  "keyword": "3pl in dallas",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0735",
+  "keyword": "how to choose a 3pl provider",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0736",
+  "keyword": "what is a 3pl company",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0737",
+  "keyword": "what is a 3pl provider",
+  "category": "3PL and third-party logistics",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0738",
+  "keyword": "omnichannel fulfillment software",
+  "category": "Warehouse management and technology",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0739",
+  "keyword": "3pl edi integration",
+  "category": "B2B, B2C and omnichannel",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "s0740",
+  "keyword": "shopify fulfillment network",
+  "category": "Comparison and buying guides",
+  "status": "",
+  "sources": [
+   "Round 3 seed database"
+  ],
+  "notes": "",
+  "created": "2026-11-28",
+  "updated": "2026-11-28"
+ }
+]

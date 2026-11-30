@@ -3,40 +3,40 @@
 import { useEffect, useMemo, useState } from "react";
 import s from "./SeoDashboard.module.css";
 import { HBarChart, Scatter } from "./charts";
-import type { KpRaw, Keyword, SeoBundle } from "./types";
+import type { Kw, SeoBundle } from "./types";
+import { BlogTab, Competitors27Tab, GapsTab, HistoryTab, ImportTab, Keywords27Tab, LongtailTab, PillarsTab, SeedsTab, Summary27 } from "./Research2027";
 
 const TABS = [
   ["overview", "Overview"],
-  ["keywords", "Keywords"],
+  ["research", "Keyword research 2027"],
+  ["seeds", "Seeds"],
+  ["longtail", "Long-tail explorer"],
+  ["comp27", "Competitor analysis"],
+  ["gaps", "Gap analysis"],
+  ["pillars", "Topic clusters"],
+  ["blog", "Blog planner 2027"],
+  ["import", "KP import"],
+  ["history", "Research history"],
+  ["keywords", "Keyword database (Nov 27)"],
+  ["clusters", "Clusters"],
   ["pagemap", "Page map"],
-  ["competitors", "Competitors"],
+  ["competitors", "Competitors & gaps"],
   ["serp", "Google results"],
   ["site", "Site audit"],
   ["plan", "Action plan"],
-  ["explorer", "All Keyword Planner ideas"],
 ] as const;
 type TabId = (typeof TABS)[number][0];
 
-const TIERS = ["Tier 1", "Tier 2", "Tier 3", "Tier 4", "Excluded"];
-const TIER_COLOR: Record<string, string> = { "Tier 1": "#0f766e", "Tier 2": "#2f6fb3", "Tier 3": "#b7791f", "Tier 4": "#8a95a1", Excluded: "#d0d6dc" };
-const TIER_CLS: Record<string, string> = { "Tier 1": s.t1, "Tier 2": s.t2, "Tier 3": s.t3, "Tier 4": s.t4, Excluded: s.ex };
-const SERVICES: [string, string][] = [
-  ["ecommerce", "Ecommerce"], ["b2b", "B2B"], ["fba", "FBA prep"], ["warehousing", "Warehousing"], ["kitting", "Kitting"], ["pickpack", "Pick & pack"],
-  ["returns", "Returns"], ["crossdock", "Cross-docking"], ["storage", "Storage"], ["subscription", "Subscription"], ["retail", "Retail / EDI"],
-];
-const EXTRA: [string, string][] = [["pricing", "Pricing"], ["locations", "Locations"], ["comparison", "Comparison"]];
-const GAP_SITES: [string, string][] = [
-  ["onefulfillcenter", "OneFulfillCenter"], ["flowspace", "Flowspace"], ["stord", "Stord"], ["shipbob", "ShipBob"], ["shipmonk", "ShipMonk"], ["dcl", "DCL"],
-  ["ryder", "Ryder"], ["saddle_creek", "Saddle Creek"], ["red_stag", "Red Stag"], ["amz_prep", "AMZ Prep"], ["prep_prime", "Prep Prime"],
-];
+const TIERS = ["Tier 1", "Tier 2", "Tier 3", "Tier 4", "Separate list", "Do not target"];
+const TIER_LABEL: Record<string, string> = { "Tier 1": "Tier 1 · high-priority commercial", "Tier 2": "Tier 2 · strong supporting", "Tier 3": "Tier 3 · long-tail / low demand", "Tier 4": "Tier 4 · informational", "Separate list": "Separate list · software & brands", "Do not target": "Do not target · off-topic" };
+const TIER_COLOR: Record<string, string> = { "Tier 1": "#0f766e", "Tier 2": "#2f6fb3", "Tier 3": "#b7791f", "Tier 4": "#8a95a1", "Separate list": "#a78bfa", "Do not target": "#d0d6dc" };
+const TIER_CLS: Record<string, string> = { "Tier 1": s.t1, "Tier 2": s.t2, "Tier 3": s.t3, "Tier 4": s.t4, "Separate list": s.t4, "Do not target": s.ex };
 
 const money = (v: number | null | undefined) => (v == null ? "—" : `$${v.toFixed(2)}`);
 const dash = (v: unknown) => (v === null || v === undefined || v === "" ? "—" : String(v));
 const fmt = (n: number) => n.toLocaleString("en-US");
-const covKind = (v: string) => (v === "Yes" ? "yes" : String(v).startsWith("Partial") ? "part" : "no");
-const covText = (v: string) => (v === "Yes" ? "Yes" : String(v).startsWith("Partial") ? "Blog only" : "No");
-const priCls = (p: string) => { const x = String(p).toLowerCase(); return x.startsWith("high") ? s.high : x.startsWith("cond") ? s.part : ""; };
-const shortName = (n: string) => n.replace(/ \(.*\)$/, "").replace(" Logistics Services", "").replace(" Fulfillment", "");
+const priCls = (p: string) => { const x = String(p).toLowerCase(); return x.startsWith("high") ? s.high : x.startsWith("cond") || x.includes("verify") || x.includes("needs") ? s.part : ""; };
+const covCls = (v: string) => (v === "Yes" ? s.yes : v === "No" ? s.no : s.part);
 
 function Pill({ text, cls }: { text: string; cls?: string }) {
   return <span className={`${s.pill} ${cls || ""}`}>{text || "—"}</span>;
@@ -54,22 +54,22 @@ export default function SeoDashboard({ data }: { data: SeoBundle }) {
     return () => window.removeEventListener("hashchange", sync);
   }, []);
   const go = (id: TabId) => { setTab(id); history.replaceState(null, "", `#${id}`); };
-
-  const a = useMemo(() => analyse(data), [data]);
+  const st = data.stats;
+  const page1 = data.gap.filter((g) => !String(g.onefulfillcenter).startsWith("Not")).length;
 
   return (
     <div className={s.root}>
       <div className={s.wrap}>
         <header className={s.header}>
-          <span className={s.eyebrow}>Internal · SEO research · 27 Nov 2026 · United States</span>
+          <span className={s.eyebrow}>Internal · SEO keyword strategy · 28 Nov 2026 · United States</span>
           <h1 className={s.h1}>OneFulfillCenter SEO Intelligence</h1>
           <p className={s.lede}>
-            OneFulfillCenter is on page 1 for <b>{a.page1}</b> of the <b>{a.checked}</b> commercial keywords checked on Google US.
-            There are <b>{a.tier1}</b> Tier 1 keywords to go after, and <b>{a.siteIssues}</b> of {a.siteUrls} crawled URLs have an SEO issue.
+            {fmt(st.unique)} unique keywords from {st.exports} Google Keyword Planner exports. <b>{fmt(st.relevant)}</b> are relevant to OneFulfillCenter,
+            <b> {fmt(st.tier1)}</b> are Tier 1 commercial opportunities, and OneFulfillCenter is on page 1 for <b>{page1}</b> of the {data.gap.length} keywords checked on Google.
           </p>
           <p className={s.muted}>
-            Search volume, trends, Ads competition and bids come from Google Keyword Planner. Volumes are ranges (e.g. 100–1K) because the Ads account has no recent spend.
-            Keyword difficulty and rank tracking are not available yet (Ahrefs is not connected), so &ldquo;ranking feasibility&rdquo; is an estimate from who ranks today.
+            Measured: search volume ranges, trends, Google Ads competition and bids (Keyword Planner) and Google page-1 results (snapshot, 27 Nov 2026).
+            Analyst classification: intent, clusters, relevance, ranking feasibility, scores and page mapping. Keyword difficulty and organic rankings are not available (Ahrefs not connected).
           </p>
         </header>
 
@@ -79,23 +79,32 @@ export default function SeoDashboard({ data }: { data: SeoBundle }) {
           ))}
         </nav>
 
-        {tab === "overview" && <Overview data={data} a={a} />}
-        {tab === "keywords" && <KeywordsTab data={data} />}
+        {tab === "overview" && <Overview data={data} />}
+        {tab === "research" && <Keywords27Tab />}
+        {tab === "seeds" && <SeedsTab />}
+        {tab === "longtail" && <LongtailTab />}
+        {tab === "comp27" && <Competitors27Tab />}
+        {tab === "gaps" && <GapsTab />}
+        {tab === "pillars" && <PillarsTab />}
+        {tab === "blog" && <BlogTab />}
+        {tab === "import" && <ImportTab />}
+        {tab === "history" && <HistoryTab />}
+        {tab === "keywords" && <KeywordDb data={data} />}
+        {tab === "clusters" && <Clusters data={data} />}
         {tab === "pagemap" && <PageMapTab data={data} />}
-        {tab === "competitors" && <CompetitorsTab data={data} a={a} />}
+        {tab === "competitors" && <CompetitorsTab data={data} />}
         {tab === "serp" && <SerpTab data={data} />}
         {tab === "site" && <SiteTab data={data} />}
         {tab === "plan" && <PlanTab data={data} />}
-        {tab === "explorer" && <ExplorerTab />}
 
         <details className={`${s.card} ${s.details}`}>
           <summary>How this was researched</summary>
           <ul className={`${s.list} ${s.muted}`}>
-            <li>Keyword Planner: 16 seed groups (one per page plus new-page, informational and comparison themes), United States, English, Nov 2025 – Oct 2026. 8,841 unique ideas; 5,431 matched a service theme.</li>
-            <li>Ads competition is how many advertisers bid. It is not organic keyword difficulty.</li>
-            <li>Score = 25% commercial intent + 25% business relevance + 20% search demand + 20% ranking feasibility (estimate) + 10% conversion potential, each out of 10.</li>
-            <li>Google results: live Google.com, gl=us, personalization off, 27 Nov 2026. Competitor coverage: sitemaps plus about 240 pages fetched the same day.</li>
-            <li>Not collected: city and industry keyword volumes. Location and industry page ideas are marked &ldquo;validate demand first&rdquo;.</li>
+            <li>{st.exports} Keyword Planner exports ({fmt(st.raw)} rows) consolidated into {fmt(st.unique)} unique keywords. {fmt(st.near_dups)} near-duplicates (plurals, word order) are linked, not removed; {fmt(st.multi)} keywords appeared in more than one service export.</li>
+            <li>Volumes are ranges because the Ads account has no recent spend (100–1K, 1K–10K, …). Google Ads competition is paid competition, not organic difficulty.</li>
+            <li>Opportunity score = 25% business relevance + 25% commercial intent + 20% search demand + 20% ranking feasibility (estimate from who ranks today) + 10% conversion potential, each out of 10.</li>
+            <li>Off-topic keywords (jobs, self-storage, distributors, liquidation, other countries, company names, unrelated assembly work and similar) stay in the database with a reason and can never reach a tier.</li>
+            <li>Sources: {data.sources.map((x) => `${x.group} (${x.language}, ${x.date})`).join(" · ")}.</li>
           </ul>
         </details>
       </div>
@@ -103,122 +112,76 @@ export default function SeoDashboard({ data }: { data: SeoBundle }) {
   );
 }
 
-/* ---------------- analysis ---------------- */
+/* ---------------- Overview ---------------- */
 
-function analyse(d: SeoBundle) {
-  const kw = d.keywords;
-  const active = kw.filter((k) => k.tier !== "Excluded");
-  const tierCounts = TIERS.map((t) => ({ label: t, value: kw.filter((k) => k.tier === t).length, color: TIER_COLOR[t] }));
-  const byPage = new Map<string, { label: string; value: number; overlay: number; bids: number[] }>();
-  for (const k of active) {
-    const r = byPage.get(k.page) || { label: k.page, value: 0, overlay: 0, bids: [] };
-    r.value += 1; if (k.tier === "Tier 1") r.overlay += 1; if (k.bid_high != null && k.intent !== "Informational") r.bids.push(k.bid_high);
-    byPage.set(k.page, r);
-  }
-  const pages = [...byPage.values()].sort((x, y) => y.value - x.value);
-  const bidByPage = pages.filter((p) => p.bids.length).map((p) => ({ label: p.label, value: p.bids.reduce((a, b) => a + b, 0) / p.bids.length, note: `(${p.bids.length} kw)` })).sort((x, y) => y.value - x.value);
-  const coverage = SERVICES.map(([key, label]) => ({ label, value: d.competitors.filter((c) => covKind(c[key]) !== "yes").length }))
-    .sort((x, y) => y.value - x.value);
-  const quickWins = active
-    .filter((k) => k.competition === "Low" && (k.bid_high ?? 0) >= 30 && k.intent !== "Informational" && k.tier !== "Tier 4")
-    .sort((x, y) => (y.bid_high ?? 0) - (x.bid_high ?? 0));
-  const intentMix = ["Commercial / Transactional", "Comparison", "Informational", "Navigational", "Mixed / off-target"]
-    .map((i) => ({ label: i, value: kw.filter((k) => k.intent === i).length })).filter((x) => x.value);
-  const demand = ["10K-100K", "1K-10K", "100-1K", "10-100", "0-10"].map((v) => ({ label: v, value: active.filter((k) => k.volume === v).length }));
-  const highest = [...active].filter((k) => k.bid_high != null).sort((x, y) => (y.bid_high ?? 0) - (x.bid_high ?? 0))[0];
-  const topRank = (field: string) => d.gap.filter((g) => /^#\d/.test(String(g[field]))).length;
-  const competitorPresence = GAP_SITES.slice(1).map(([k, label]) => ({ label, value: topRank(k) })).sort((x, y) => y.value - x.value);
-  const serpTypes = new Map<string, number>();
-  for (const r of d.serp) serpTypes.set(r.page_type, (serpTypes.get(r.page_type) || 0) + 1);
-  return {
-    tier1: kw.filter((k) => k.tier === "Tier 1").length,
-    curated: active.length,
-    checked: d.gap.length,
-    page1: d.gap.filter((g) => !String(g.onefulfillcenter).startsWith("Not")).length,
-    siteUrls: d.site.length,
-    siteIssues: d.site.filter((x) => x.flag === "Issue").length,
-    tierCounts, pages, bidByPage, coverage, quickWins, intentMix, demand, highest, competitorPresence,
-    serpTypes: [...serpTypes.entries()].map(([label, value]) => ({ label, value })).sort((x, y) => y.value - x.value),
-  };
-}
-type Analysis = ReturnType<typeof analyse>;
-
-/* ---------------- tabs ---------------- */
-
-function Overview({ data, a }: { data: SeoBundle; a: Analysis }) {
-  const top = data.keywords.filter((k) => k.tier === "Tier 1").sort((x, y) => y.score - x.score).slice(0, 10);
-  const most = a.coverage[0];
-  const forum = a.serpTypes.find((t) => t.label.startsWith("Glossary"));
+function Overview({ data }: { data: SeoBundle }) {
+  const st = data.stats;
+  const tierBars = [
+    { label: "Tier 1", value: st.tier1, color: TIER_COLOR["Tier 1"] },
+    { label: "Tier 2", value: st.tier2, color: TIER_COLOR["Tier 2"] },
+    { label: "Tier 3", value: st.tier3, color: TIER_COLOR["Tier 3"] },
+    { label: "Tier 4", value: st.tier4, color: TIER_COLOR["Tier 4"] },
+    { label: "Separate list", value: st.separate, color: TIER_COLOR["Separate list"] },
+    { label: "Do not target", value: st.excluded, color: TIER_COLOR["Do not target"] },
+  ];
+  const svc = data.clusters.filter((c) => !["Off-topic", "Competitor brands", "Software and technology"].includes(c.cluster)).sort((a, b) => b.tier1 + b.tier2 - (a.tier1 + a.tier2));
+  const topBid = [...data.bids].sort((a, b) => (b.bh ?? 0) - (a.bh ?? 0))[0];
+  const offtopicTop = data.notarget.slice(0, 3).map((k) => `“${k.k}” (${k.v})`).join(", ");
+  const opening = data.gaps.filter((g) => g.assessment.startsWith("Opportunity") && g.theme !== "Blog / resources").map((g) => g.theme);
+  const missing = data.gaps.filter((g) => g.assessment.startsWith("Content gap")).map((g) => g.theme);
   return (
     <section className={s.section}>
+      <Summary27 />
+      <h2 className={s.h2}>Round 4 strategy (27 Nov 2026 exports)</h2>
       <div className={s.kpis}>
-        <Kpi label="Keywords mapped to pages" value={fmt(a.curated)} note="Reviewed from 8,841 Keyword Planner ideas" />
-        <Kpi label="Tier 1 commercial keywords" value={fmt(a.tier1)} note="Score 7.5+ and 100–1K+ searches a month" />
-        <Kpi label="Page-1 rankings today" value={`${a.page1} / ${a.checked}`} note="Keywords checked on Google US" bad={a.page1 === 0} />
-        <Kpi label="URLs with an SEO issue" value={`${a.siteIssues} / ${a.siteUrls}`} note="Sitemap URLs plus missing pages" bad />
+        <Kpi label="Unique keywords analyzed" value={fmt(st.unique)} note={`${fmt(st.raw)} rows from ${st.exports} Keyword Planner exports`} />
+        <Kpi label="Relevant to OneFulfillCenter" value={fmt(st.relevant)} note={`${fmt(st.excluded)} off-topic kept with a reason`} />
+        <Kpi label="Tier 1 commercial keywords" value={fmt(st.tier1)} note={`Plus ${fmt(st.tier2)} Tier 2 supporting keywords`} />
+        <Kpi label="Page-1 rankings today" value={`${data.gap.filter((g) => !String(g.onefulfillcenter).startsWith("Not")).length} / ${data.gap.length}`} note="Keywords checked on Google US" bad />
       </div>
 
       <div className={s.card}>
         <h2 className={s.h2}>What the data says</h2>
         <ul className={s.findings}>
-          <li>No page-1 rankings yet for any of the {a.checked} checked keywords. Competitors from your list appear in only a few of them: {a.competitorPresence.filter((c) => c.value).map((c) => `${c.label} (${c.value})`).join(", ") || "none"}. Most page-1 spots go to enterprise logistics firms, software vendors, directories and list articles.</li>
-          <li>{most ? `${most.label} is the biggest opening: ${most.value} of 10 competitors have no dedicated page for it.` : ""} Cross-docking, kitting, subscription and storage are covered weakly across competitors, and you already have pages for all 12 services.</li>
-          {a.highest && <li>The most valuable keyword by ad bids is &ldquo;{a.highest.keyword}&rdquo; ({money(a.highest.bid_low)}–{money(a.highest.bid_high)} per click, {a.highest.volume} searches/mo). Advertisers pay that much because these searches turn into customers.</li>}
-          <li>{a.quickWins.length} keywords have low Ads competition but bids of $30+ per click, which suggests high buyer value with fewer advertisers. They are listed below as quick wins.</li>
-          {forum && <li>{forum.value} of {data.serp.length} page-1 results captured are guides or glossaries. Google often rewards pages that explain the service, so add a short &ldquo;What is …&rdquo; section to each service page.</li>}
-          <li>The homepage competes with the ecommerce page for &ldquo;ecommerce fulfillment&rdquo;. Retarget the homepage to &ldquo;3pl services&rdquo; and let each service page own its own term.</li>
+          <li>Most of the {fmt(st.unique)} Keyword Planner ideas are not buyers of a 3PL: {fmt(st.excluded)} are off-topic, including the biggest-volume ones such as {offtopicTop}. Volume alone would point the site at the wrong audience.</li>
+          <li>The richest commercial clusters are {svc.slice(0, 4).map((c) => `${c.cluster} (${c.tier1 + c.tier2} Tier 1–2)`).join(", ")}.</li>
+          <li>Each service page now has one primary keyword chosen from the data. The homepage moves to “3pl services” and stops competing with the ecommerce page.</li>
+          {topBid && <li>The highest bid on a relevant commercial keyword is “{topBid.k}” ({money(topBid.bl)}–{money(topBid.bh)}, {topBid.v} searches/mo). High bids mean advertisers convert these searches into customers.</li>}
+          {!!opening.length && <li>Openings where few of the 10 competitors have a dedicated page: {opening.join(", ")}. OneFulfillCenter already has these pages.</li>}
+          {!!missing.length && <li>Page types competitors have and OneFulfillCenter lacks: {missing.join(", ")}.</li>}
         </ul>
       </div>
 
       <div className={s.grid2}>
         <div className={s.card}>
           <h2 className={s.h2}>Keywords by priority tier</h2>
-          <p className={s.muted}>Tier 1 = high-priority commercial. Tier 4 = informational (blog). Excluded = wrong intent for a 3PL.</p>
-          <HBarChart bars={a.tierCounts} label="Keyword count per priority tier" />
+          <HBarChart bars={tierBars} label="Keyword count per tier" format={(v) => fmt(v)} />
         </div>
         <div className={s.card}>
-          <h2 className={s.h2}>Search demand of mapped keywords</h2>
-          <p className={s.muted}>Monthly US searches, as Keyword Planner ranges. Most commercial 3PL searches sit in the 100–1K band.</p>
-          <HBarChart bars={a.demand} label="Mapped keywords per monthly search range" />
+          <h2 className={s.h2}>Tier 1–2 keywords by cluster</h2>
+          <div className={s.legend}><span><i className={s.swatch} style={{ background: "#0f766e", opacity: 0.3 }} />Tier 1 + Tier 2</span><span><i className={s.swatch} style={{ background: "#0f766e" }} />Tier 1</span></div>
+          <HBarChart bars={svc.map((c) => ({ label: c.cluster, value: c.tier1 + c.tier2, overlay: c.tier1 }))} label="Tier 1 and 2 keywords per cluster" />
         </div>
       </div>
 
       <div className={s.card}>
         <h2 className={s.h2}>Opportunity score against ad value</h2>
-        <p className={s.muted}>Each dot is a keyword. Higher means a better overall opportunity; further right means advertisers pay more per click. Bigger dots have more searches. Point at a dot for details.</p>
-        <div className={s.legend}>{TIERS.map((t) => <span key={t}><i className={s.swatch} style={{ background: TIER_COLOR[t] }} />{t}</span>)}</div>
+        <p className={s.muted}>The 600 highest-scoring Tier 1, 2 and 4 keywords. Higher = better opportunity; further right = advertisers pay more per click; bigger dots have more searches. Point at a dot for details.</p>
+        <div className={s.legend}>{["Tier 1", "Tier 2", "Tier 4"].map((t) => <span key={t}><i className={s.swatch} style={{ background: TIER_COLOR[t] }} />{t}</span>)}</div>
         <Scatter
           label="Scatter of opportunity score against high top-of-page bid"
           xLabel="Top-of-page bid, high range (USD)" yLabel="Score" xFormat={(v) => `$${v}`}
-          dots={data.keywords.filter((k) => k.bid_high != null).map((k) => ({
-            id: k.keyword, x: k.bid_high as number, y: k.score, r: (k.kp_value ?? 0) >= 5000 ? 7 : (k.kp_value ?? 0) >= 500 ? 5.5 : 4, color: TIER_COLOR[k.tier] || "#8a95a1",
-            lines: [k.keyword, `${k.volume} searches/mo · ${k.tier} · score ${k.score}`, `Bids ${money(k.bid_low)} – ${money(k.bid_high)}`, k.page],
+          dots={data.scatter.filter((k) => k.bh != null).map((k) => ({
+            id: k.k, x: k.bh as number, y: k.s, r: (k.n ?? 0) >= 5000 ? 7 : (k.n ?? 0) >= 500 ? 5.5 : 4, color: TIER_COLOR[k.t] || "#8a95a1",
+            lines: [k.k, `${k.v} searches/mo · ${k.t} · score ${k.s}`, `Bids ${money(k.bl)} – ${money(k.bh)} · ${k.c || "—"} competition`, `${k.cl} → ${k.p}`],
           }))}
         />
       </div>
 
-      <div className={s.grid2}>
-        <div className={s.card}>
-          <h2 className={s.h2}>Keywords mapped to each page</h2>
-          <div className={s.legend}><span><i className={s.swatch} style={{ background: "#0f766e", opacity: 0.3 }} />All keywords</span><span><i className={s.swatch} style={{ background: "#0f766e" }} />Tier 1</span></div>
-          <HBarChart bars={a.pages} label="Keywords mapped to each page with Tier 1 share" format={(v) => String(v)} />
-        </div>
-        <div className={s.card}>
-          <h2 className={s.h2}>Average top bid by page</h2>
-          <p className={s.muted}>Mean of the high top-of-page bid across each page&rsquo;s commercial keywords. A higher bid means the searches are worth more to advertisers.</p>
-          <HBarChart bars={a.bidByPage} label="Average high top-of-page bid per page" format={(v) => `$${v.toFixed(2)}`} color="#2f6fb3" />
-        </div>
-      </div>
-
       <div className={s.card}>
-        <h2 className={s.h2}>Quick wins: low Ads competition, high bids</h2>
-        <p className={s.muted}>Commercial keywords where Keyword Planner shows Low competition but a top-of-page bid of $30 or more.</p>
-        <KeywordTable rows={a.quickWins} compact />
-      </div>
-
-      <div className={s.card}>
-        <h2 className={s.h2}>Top 10 opportunities</h2>
-        <KeywordTable rows={top} compact />
+        <h2 className={s.h2}>Top 50 commercial keyword opportunities</h2>
+        <p className={s.muted}>Ranked by opportunity score, one per near-duplicate group. Low-volume keywords can rank high when intent and relevance are strong.</p>
+        <KwTable rows={data.top50} rank />
       </div>
     </section>
   );
@@ -234,73 +197,89 @@ function Kpi({ label, value, note, bad }: { label: string; value: string; note: 
   );
 }
 
-function KeywordTable({ rows, compact }: { rows: Keyword[]; compact?: boolean }) {
+function KwTable({ rows, rank, full }: { rows: Kw[]; rank?: boolean; full?: boolean }) {
   return (
     <div className={s.tableWrap}>
       <table className={s.table}>
         <thead>
           <tr>
-            <th>Keyword</th><th>Searches / mo</th>
-            {!compact && <><th>3-mo</th><th>YoY</th></>}
-            <th>Ads competition</th>
-            {!compact && <th className={s.num}>Comp. index</th>}
-            <th className={s.num}>Bid low</th><th className={s.num}>Bid high</th>
-            {!compact && <><th>Intent</th><th>Role</th></>}
-            <th className={s.num}>Score</th><th>Tier</th><th>Target page</th>
-            {!compact && <><th>On page 1?</th><th>Who ranks now (top 5)</th><th>Notes</th></>}
+            {rank && <th className={s.num}>#</th>}
+            <th>Keyword</th><th>Searches / mo</th>{full && <><th>3-mo</th><th>YoY</th></>}<th>Ads competition</th><th className={s.num}>Bid low</th><th className={s.num}>Bid high</th>
+            <th>Intent</th>{full && <th>2nd intent</th>}<th>Cluster</th>{full && <th>Role</th>}<th className={s.num}>Score</th><th>Tier</th><th>Recommended page</th>{full && <><th>Near-duplicate of</th><th>Exclusion reason</th><th>Source exports</th></>}
           </tr>
         </thead>
         <tbody>
-          {rows.map((r) => (
-            <tr key={r.keyword}>
-              <td className={s.kw}>{r.keyword}</td><td>{dash(r.volume)}</td>
-              {!compact && <><td>{dash(r.change_3m)}</td><td>{dash(r.change_yoy)}</td></>}
-              <td>{dash(r.competition)}</td>
-              {!compact && <td className={s.num}>{dash(r.comp_index)}</td>}
-              <td className={s.num}>{money(r.bid_low)}</td><td className={s.num}>{money(r.bid_high)}</td>
-              {!compact && <><td>{r.intent}</td><td>{r.role}</td></>}
-              <td className={s.num}>{r.score.toFixed(2)}</td><td><Pill text={r.tier} cls={TIER_CLS[r.tier]} /></td><td>{r.page}</td>
-              {!compact && <><td>{r.ofc_rank}</td><td className={s.wrapCell}>{dash(r.top_results)}</td><td className={s.wrapCell}>{dash(r.notes)}</td></>}
+          {rows.map((r, i) => (
+            <tr key={r.k}>
+              {rank && <td className={s.num}>{i + 1}</td>}
+              <td className={s.kw}>{r.k}</td><td>{r.v}</td>{full && <><td>{dash(r.m3)}</td><td>{dash(r.yoy)}</td></>}<td>{dash(r.c)}</td>
+              <td className={s.num}>{money(r.bl)}</td><td className={s.num}>{money(r.bh)}</td><td>{r.i}</td>{full && <td>{dash(r.i2)}</td>}<td>{r.cl}</td>{full && <td>{r.r}</td>}
+              <td className={s.num}>{r.s.toFixed(2)}</td><td><Pill text={r.t} cls={TIER_CLS[r.t]} /></td><td>{r.p}</td>
+              {full && <><td>{dash(r.nd)}</td><td className={s.wrapCell}>{dash(r.x)}</td><td className={s.wrapCell}>{r.src}</td></>}
             </tr>
           ))}
-          {!rows.length && <tr><td colSpan={16}>No keywords match these filters.</td></tr>}
+          {!rows.length && <tr><td colSpan={20}>No keywords match these filters.</td></tr>}
         </tbody>
       </table>
     </div>
   );
 }
 
-function KeywordsTab({ data }: { data: SeoBundle }) {
+/* ---------------- Keyword database ---------------- */
+
+function KeywordDb({ data }: { data: SeoBundle }) {
+  const [rows, setRows] = useState<Kw[] | null>(null);
+  const [err, setErr] = useState("");
   const [q, setQ] = useState("");
-  const [tier, setTier] = useState("");
-  const [page, setPage] = useState("");
+  const [tier, setTier] = useState("relevant");
+  const [cluster, setCluster] = useState("");
   const [intent, setIntent] = useState("");
-  const [sort, setSort] = useState<"score" | "kp_value" | "bid_high" | "keyword">("score");
-  const pages = useMemo(() => [...new Set(data.keywords.map((k) => k.page))].sort(), [data]);
-  const intents = useMemo(() => [...new Set(data.keywords.map((k) => k.intent))].sort(), [data]);
-  const rows = useMemo(() => {
-    const needle = q.trim().toLowerCase();
-    const r = data.keywords.filter((k) => (!needle || k.keyword.includes(needle) || k.page.toLowerCase().includes(needle)) && (!tier || k.tier === tier) && (!page || k.page === page) && (!intent || k.intent === intent));
-    return r.sort((x, y) => (sort === "keyword" ? x.keyword.localeCompare(y.keyword) : ((y[sort] as number) ?? -1) - ((x[sort] as number) ?? -1)));
-  }, [data, q, tier, page, intent, sort]);
+  const [page, setPage] = useState("");
+  const [min, setMin] = useState("0");
+  const [sort, setSort] = useState<"s" | "n" | "bh" | "k">("s");
+  useEffect(() => {
+    fetch("/seo-dashboard/master-keywords.json").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).then(setRows).catch(() => setErr("The keyword database failed to load. Reload the page to try again."));
+  }, []);
+  const opts = useMemo(() => {
+    const u = (f: (k: Kw) => string) => (rows ? [...new Set(rows.map(f))].filter(Boolean).sort() : []);
+    return { clusters: u((k) => k.cl), intents: u((k) => k.i), pages: u((k) => k.p) };
+  }, [rows]);
+  const filtered = useMemo(() => {
+    if (!rows) return [];
+    const n = q.trim().toLowerCase(), m = Number(min);
+    const r = rows.filter((k) => (!n || k.k.includes(n)) && (tier === "" || (tier === "relevant" ? k.t !== "Do not target" : k.t === tier)) && (!cluster || k.cl === cluster) && (!intent || k.i === intent) && (!page || k.p === page) && (k.n ?? 0) >= m);
+    return [...r].sort((a, b) => (sort === "k" ? a.k.localeCompare(b.k) : ((b[sort] as number) ?? -1) - ((a[sort] as number) ?? -1)));
+  }, [rows, q, tier, cluster, intent, page, min, sort]);
   return (
     <section className={s.section}>
       <div className={s.card}>
         <h2 className={s.h2}>Master keyword database</h2>
-        <p className={s.muted}>The reviewed keyword list, with every Keyword Planner metric, its score and the page it belongs on.</p>
+        <p className={s.muted}>All {fmt(data.stats.unique)} consolidated keywords with Keyword Planner metrics, intent, cluster, score, tier and recommended page. Off-topic keywords are hidden by default; choose “All keywords” to see them with their exclusion reason.</p>
         <div className={s.controls}>
-          <label className={s.label} htmlFor="kw-q">Search<input id="kw-q" className={s.input} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="e.g. fba, kitting" /></label>
-          <Select id="kw-tier" label="Tier" value={tier} onChange={setTier} options={TIERS} all="All tiers" />
-          <Select id="kw-page" label="Target page" value={page} onChange={setPage} options={pages} all="All pages" />
-          <Select id="kw-intent" label="Intent" value={intent} onChange={setIntent} options={intents} all="All intents" />
-          <label className={s.label} htmlFor="kw-sort">Sort by
-            <select id="kw-sort" className={s.select} value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}>
-              <option value="score">Score</option><option value="kp_value">Search volume</option><option value="bid_high">Top bid (high)</option><option value="keyword">Keyword A–Z</option>
+          <label className={s.label} htmlFor="db-q">Search<input id="db-q" className={s.input} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="e.g. prep center, kitting" /></label>
+          <label className={s.label} htmlFor="db-tier">Tier
+            <select id="db-tier" className={s.select} value={tier} onChange={(e) => setTier(e.target.value)}>
+              <option value="relevant">All except off-topic</option><option value="">All keywords</option>{TIERS.map((t) => <option key={t} value={t}>{TIER_LABEL[t]}</option>)}
+            </select>
+          </label>
+          <Select id="db-cluster" label="Cluster" value={cluster} onChange={setCluster} options={opts.clusters} all="All clusters" />
+          <Select id="db-intent" label="Intent" value={intent} onChange={setIntent} options={opts.intents} all="All intents" />
+          <Select id="db-page" label="Recommended page" value={page} onChange={setPage} options={opts.pages} all="All pages" />
+          <label className={s.label} htmlFor="db-min">Minimum searches
+            <select id="db-min" className={s.select} value={min} onChange={(e) => setMin(e.target.value)}>
+              <option value="0">Any</option><option value="50">10–100+</option><option value="500">100–1K+</option><option value="5000">1K–10K+</option><option value="50000">10K–100K+</option>
+            </select>
+          </label>
+          <label className={s.label} htmlFor="db-sort">Sort by
+            <select id="db-sort" className={s.select} value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}>
+              <option value="s">Opportunity score</option><option value="n">Search volume</option><option value="bh">Top bid (high)</option><option value="k">Keyword A–Z</option>
             </select>
           </label>
         </div>
-        <p className={s.muted}>Showing {rows.length} of {data.keywords.length} keywords</p>
-        <KeywordTable rows={rows} />
+        {err && <p className={s.note}>{err}</p>}
+        {!rows && !err && <p className={s.muted}>Loading {fmt(data.stats.unique)} keywords…</p>}
+        {rows && <p className={s.muted}>{fmt(filtered.length)} of {fmt(rows.length)} keywords match{filtered.length > 400 ? " · showing the first 400" : ""}</p>}
+        {rows && <KwTable rows={filtered.slice(0, 400)} full />}
       </div>
     </section>
   );
@@ -317,73 +296,14 @@ function Select({ id, label, value, onChange, options, all }: { id: string; labe
   );
 }
 
-function PageMapTab({ data }: { data: SeoBundle }) {
-  const [pick, setPick] = useState(data.onpage[0]?.page || "");
-  const op = data.onpage.find((p) => p.page === pick);
-  return (
-    <section className={s.section}>
-      <div className={s.card}>
-        <h2 className={s.h2}>One primary keyword per page</h2>
-        <p className={s.muted}>Each page gets its own primary keyword so pages don&rsquo;t compete with each other in Google.</p>
-        <div className={s.tableWrap}>
-          <table className={s.table}>
-            <thead><tr><th>Page</th><th>Primary keyword</th><th>Searches / mo</th><th>Bid range</th><th>Ads competition</th><th>Priority</th><th>Secondary keywords</th><th>Long-tail keywords</th><th>Target audience</th><th>Keyword gap</th></tr></thead>
-            <tbody>
-              {data.pages.map((p) => (
-                <tr key={p.page}>
-                  <td className={s.kw}>{p.page}</td><td>{p.primary}</td><td>{p.volume}</td><td>{p.bid_range}</td><td>{p.competition}</td><td><Pill text={p.priority} cls={priCls(p.priority)} /></td>
-                  <td className={s.wrapCell}>{dash(p.secondary)}</td><td className={s.wrapCell}>{dash(p.longtail)}</td><td className={s.wrapCell}>{p.audience}</td><td className={s.wrapCell}>{p.gap}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div className={s.card}>
-        <h2 className={s.h2}>On-page recommendations</h2>
-        <div className={s.controls}><Select id="op-page" label="Page" value={pick} onChange={setPick} options={data.onpage.map((p) => p.page)} /></div>
-        {op && (
-          <dl className={s.dl}>
-            <dt>URL</dt><dd>{op.url}</dd>
-            <dt>Primary keyword</dt><dd>{op.primary}</dd>
-            <dt>SEO title</dt><dd>{op.title} <span className={s.chip}>{op.title_len} chars</span></dd>
-            <dt>Meta description</dt><dd>{op.meta} <span className={s.chip}>{op.meta_len} chars</span></dd>
-            <dt>H1</dt><dd>{op.h1}</dd>
-            <dt>H2 / H3 outline</dt><dd><ul className={s.list}>{op.structure.split("|").map((x) => x.trim()).filter(Boolean).map((x) => <li key={x}>{x}</li>)}</ul></dd>
-            <dt>Keyword placement</dt><dd>{op.primary_placement}</dd>
-            <dt>Secondary keywords</dt><dd>{op.secondary_placement}</dd>
-            <dt>Related terms</dt><dd>{op.entities}</dd>
-            <dt>FAQ ideas</dt><dd>{op.faq}</dd>
-            <dt>Internal links to add</dt><dd>{op.links}</dd>
-            <dt>External references</dt><dd>{op.references}</dd>
-            <dt>Image alt text</dt><dd>{op.alt}</dd>
-            <dt>Schema</dt><dd>{op.schema}</dd>
-            <dt>Call to action</dt><dd>{op.cta}</dd>
-          </dl>
-        )}
-      </div>
-
-      <div className={s.card}>
-        <h2 className={s.h2}>Overlapping pages and how to split them</h2>
-        <SimpleTable cols={[["conflict", "Overlap", s.kw], ["keywords", "Keywords at risk", s.wrapCell], ["decision", "Decision"], ["assignment", "How to assign them", s.wrapCell], ["priority", "Priority"]]} rows={data.cannibal} keyField="conflict" pill="priority" />
-      </div>
-      <div className={s.card}>
-        <h2 className={s.h2}>Internal links to add</h2>
-        <SimpleTable cols={[["source", "From"], ["destination", "To"], ["anchor", "Anchor text"], ["reason", "Why", s.wrapCell]]} rows={data.links} keyField="n" />
-      </div>
-    </section>
-  );
-}
-
 function SimpleTable<T extends Record<string, unknown>>({ cols, rows, keyField, pill }: { cols: [string, string, string?][]; rows: T[]; keyField: string; pill?: string }) {
   return (
     <div className={s.tableWrap}>
       <table className={s.table}>
         <thead><tr>{cols.map(([k, l]) => <th key={k}>{l}</th>)}</tr></thead>
         <tbody>
-          {rows.map((r) => (
-            <tr key={String(r[keyField])}>
+          {rows.map((r, idx) => (
+            <tr key={String(r[keyField] ?? idx)}>
               {cols.map(([k, , cls]) => <td key={k} className={cls}>{k === pill ? <Pill text={String(r[k])} cls={priCls(String(r[k]))} /> : dash(r[k])}</td>)}
             </tr>
           ))}
@@ -394,81 +314,183 @@ function SimpleTable<T extends Record<string, unknown>>({ cols, rows, keyField, 
   );
 }
 
-function CompetitorsTab({ data, a }: { data: SeoBundle; a: Analysis }) {
-  const [pick, setPick] = useState(data.competitors[0]?.name || "");
-  const c = data.competitors.find((x) => x.name === pick);
+/* ---------------- Clusters ---------------- */
+
+function Clusters({ data }: { data: SeoBundle }) {
+  const rows = [...data.clusters].sort((a, b) => b.tier1 + b.tier2 - (a.tier1 + a.tier2));
+  const svc = rows.filter((c) => !["Off-topic", "Competitor brands", "Software and technology"].includes(c.cluster));
   return (
     <section className={s.section}>
-      <div className={s.card}>
-        <h2 className={s.h2}>Which competitors have a page for each service</h2>
-        <p className={s.muted}>From each competitor&rsquo;s sitemap and pages on 27 Nov 2026. &ldquo;Blog only&rdquo; means a blog post or bullet point, not a service page. OneFulfillCenter has a dedicated page for all 11 services shown.</p>
-        <div className={s.tableWrap}>
-          <table className={s.table}>
-            <thead><tr><th>Competitor</th>{[...SERVICES, ...EXTRA].map(([k, l]) => <th key={k}>{l}</th>)}</tr></thead>
-            <tbody>
-              <tr><td className={s.kw}>OneFulfillCenter</td>{SERVICES.map(([k]) => <td key={k}><Pill text="Yes" cls={s.yes} /></td>)}<td><Pill text="No" cls={s.no} /></td><td><Pill text="No" cls={s.no} /></td><td><Pill text="No" cls={s.no} /></td></tr>
-              {data.competitors.map((r) => (
-                <tr key={r.name}><td className={s.kw}>{shortName(r.name)}</td>{[...SERVICES, ...EXTRA].map(([k]) => <td key={k}><Pill text={covText(r[k])} cls={s[covKind(r[k])]} /></td>)}</tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
-
       <div className={s.grid2}>
         <div className={s.card}>
-          <h2 className={s.h2}>Competitors without a dedicated service page</h2>
-          <p className={s.muted}>Out of 10. The longer the bar, the less the competition has invested in that topic.</p>
-          <HBarChart bars={a.coverage} label="Number of competitors without a dedicated page per service" format={(v) => `${v} of 10`} color="#b7791f" />
+          <h2 className={s.h2}>Commercial keywords per cluster</h2>
+          <p className={s.muted}>Transactional, commercial, local and comparison keywords in each cluster.</p>
+          <HBarChart bars={svc.filter((c) => c.cluster !== "Informational logistics topics").sort((a, b) => b.commercial - a.commercial).map((c) => ({ label: c.cluster, value: c.commercial }))} label="Commercial keywords per cluster" color="#2f6fb3" />
         </div>
         <div className={s.card}>
-          <h2 className={s.h2}>Page-1 appearances in the checked keywords</h2>
-          <p className={s.muted}>How many of the {a.checked} checked keywords each competitor ranked for on page 1.</p>
-          <HBarChart bars={a.competitorPresence} label="Page-1 appearances per competitor" color="#2f6fb3" />
+          <h2 className={s.h2}>Average top bid by cluster</h2>
+          <p className={s.muted}>Mean high top-of-page bid across keywords with bid data.</p>
+          <HBarChart bars={[...svc].sort((a, b) => b.avg_bid - a.avg_bid).map((c) => ({ label: c.cluster, value: c.avg_bid }))} label="Average high bid per cluster" format={(v) => `$${v.toFixed(2)}`} color="#b7791f" />
         </div>
       </div>
-
       <div className={s.card}>
-        <h2 className={s.h2}>Competitor profile</h2>
-        <div className={s.controls}><Select id="comp-pick" label="Competitor" value={pick} onChange={setPick} options={data.competitors.map((x) => x.name)} /></div>
-        {c && (
-          <dl className={s.dl}>
-            <dt>Domain</dt><dd>{c.domain}</dd>
-            <dt>Positioning</dt><dd>{c.positioning}</dd>
-            <dt>Content patterns</dt><dd>{dash(c.patterns)}</dd>
-            <dt>Services without a dedicated page</dt><dd>{dash(c.not_found)}</dd>
-            <dt>Industries</dt><dd>{dash(c.industries)}</dd>
-            <dt>Claims (as stated on their site)</dt><dd>{dash(c.claims)}</dd>
-          </dl>
-        )}
-      </div>
-
-      <div className={s.card}>
-        <h2 className={s.h2}>Keyword gap: who is on page 1</h2>
-        <p className={s.muted}>Position held in the Google US results captured on 27 Nov 2026. A dash means not in the observed top results.</p>
+        <h2 className={s.h2}>Keyword clusters</h2>
+        <p className={s.muted}>The head term is the cluster&rsquo;s highest-volume keyword; the primary keyword is what the mapped page targets. They differ when the head term has the wrong intent (often definitional or job-seeker searches).</p>
         <div className={s.tableWrap}>
           <table className={s.table}>
-            <thead><tr><th>Keyword</th><th>Searches / mo</th>{GAP_SITES.map(([k, l]) => <th key={k}>{l}</th>)}<th>Ranked #1</th></tr></thead>
+            <thead><tr><th>Cluster</th><th className={s.num}>Keywords</th><th className={s.num}>Commercial</th><th className={s.num}>Tier 1</th><th className={s.num}>Tier 2</th><th className={s.num}>100+ searches/mo</th><th>Head term</th><th>Primary keyword</th><th>Mapped page</th><th className={s.num}>Avg high bid</th></tr></thead>
             <tbody>
-              {data.gap.map((g) => (
-                <tr key={g.keyword}>
-                  <td className={s.kw}>{g.keyword}</td><td>{g.volume}</td>
-                  {GAP_SITES.map(([k]) => { const m = String(g[k]).match(/^#\d+/); return <td key={k}>{m ? <Pill text={m[0]} cls={s.yes} /> : "—"}</td>; })}
-                  <td>{g.top1}</td>
+              {rows.map((c) => (
+                <tr key={c.cluster}>
+                  <td className={s.kw}>{c.cluster}</td><td className={s.num}>{fmt(c.total)}</td><td className={s.num}>{fmt(c.commercial)}</td><td className={s.num}>{c.tier1}</td><td className={s.num}>{c.tier2}</td><td className={s.num}>{c.high_demand}</td>
+                  <td>{c.head} ({c.head_vol})</td><td>{dash(c.primary)}</td><td>{c.page}</td><td className={s.num}>{money(c.avg_bid)}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
       </div>
+    </section>
+  );
+}
+
+/* ---------------- Page map ---------------- */
+
+function PageMapTab({ data }: { data: SeoBundle }) {
+  const [pick, setPick] = useState(data.pagemap[0]?.page || "");
+  const p = data.pagemap.find((x) => x.page === pick);
+  const op = data.onpage.find((x) => x.page === pick);
+  return (
+    <section className={s.section}>
+      <div className={s.card}>
+        <h2 className={s.h2}>One primary keyword per page</h2>
+        <p className={s.muted}>Primary keywords come from the consolidated Keyword Planner data; CPC is the top-of-page bid range. Current ranking is the Google page-1 snapshot (27 Nov 2026) where the keyword was checked.</p>
+        <div className={s.tableWrap}>
+          <table className={s.table}>
+            <thead><tr><th>Page</th><th>Primary keyword</th><th>Searches / mo</th><th>CPC range</th><th>Ads competition</th><th>Intent</th><th className={s.num}>Score</th><th className={s.num}>Keywords mapped</th><th>Current ranking</th><th>Cannibalisation watch</th></tr></thead>
+            <tbody>
+              {data.pagemap.map((r) => (
+                <tr key={r.key}><td className={s.kw}>{r.page}</td><td>{r.primary}</td><td>{r.volume}</td><td>{r.cpc}</td><td>{r.comp}</td><td>{r.intent}{r.intent2 ? ` (+ ${r.intent2})` : ""}</td><td className={s.num}>{dash(r.score)}</td><td className={s.num}>{r.kw_count}</td><td className={s.wrapCell}>{r.ranking}</td><td>{dash(r.cann)}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       <div className={s.card}>
-        <h2 className={s.h2}>What to do about each gap</h2>
-        <SimpleTable cols={[["keywords", "Keywords", s.kw], ["why", "Why it matters"], ["winning", "Who is winning", s.wrapCell], ["action", "What to build or improve", s.wrapCell], ["difficulty", "Difficulty"]]} rows={data.gapnotes} keyField="n" />
+        <h2 className={s.h2}>Page detail</h2>
+        <div className={s.controls}><Select id="pm-page" label="Page" value={pick} onChange={setPick} options={data.pagemap.map((x) => x.page)} /></div>
+        {p && (
+          <dl className={s.dl}>
+            <dt>URL</dt><dd>{p.url}</dd>
+            <dt>Purpose</dt><dd>{p.purpose}</dd>
+            <dt>Target customer</dt><dd>{p.customer}</dd>
+            <dt>Primary keyword</dt><dd>{p.primary} <span className={s.chip}>{p.volume}</span> <span className={s.chip}>{p.cpc}</span></dd>
+            <dt>Secondary keywords</dt><dd>{dash(p.secondary)}</dd>
+            <dt>Long-tail keywords</dt><dd>{dash(p.longtail)}</dd>
+            <dt>Question keywords (blog support)</dt><dd>{dash(p.questions)}</dd>
+            <dt>Related clusters</dt><dd>{p.clusters}</dd>
+            <dt>Related semantic terms</dt><dd>{p.semantic}</dd>
+            <dt>Competitor ranking / page URLs</dt><dd>{dash(p.competitor_urls)}</dd>
+            <dt>Recommended content improvements</dt><dd>{p.improvements}</dd>
+            {op && <>
+              <dt>Suggested SEO title</dt><dd>{op.title} <span className={s.chip}>{op.title_len} chars</span></dd>
+              <dt>Suggested meta description</dt><dd>{op.meta} <span className={s.chip}>{op.meta_len} chars</span></dd>
+              <dt>Suggested H1</dt><dd>{op.h1}</dd>
+              <dt>H2 / H3 outline</dt><dd><ul className={s.list}>{op.structure.split("|").map((x) => x.trim()).filter(Boolean).map((x) => <li key={x}>{x}</li>)}</ul></dd>
+              <dt>Schema</dt><dd>{op.schema}</dd>
+            </>}
+          </dl>
+        )}
+        {op && p && op.primary !== p.primary && <p className={s.muted}>The title, meta and H1 suggestions were written for “{op.primary}” in the first round; adjust them to the updated primary keyword “{p.primary}”.</p>}
+      </div>
+
+      <div className={s.card}>
+        <h2 className={s.h2}>Keyword cannibalisation decisions</h2>
+        <SimpleTable cols={[["conflict", "Overlap", s.kw], ["pages", "Pages", s.wrapCell], ["at_risk", "Commercial keywords at risk"], ["decision", "Decision"], ["assignment", "Assignment & reasoning", s.wrapCell]]} rows={data.cannibal} keyField="conflict" />
+      </div>
+      <div className={s.card}>
+        <h2 className={s.h2}>Internal links to add</h2>
+        <SimpleTable cols={[["source", "From"], ["destination", "To"], ["anchor", "Anchor text"], ["reason", "Why", s.wrapCell]]} rows={data.links} keyField="n" />
       </div>
     </section>
   );
 }
+
+/* ---------------- Competitors & gaps ---------------- */
+
+const GAP_SITES: [string, string][] = [
+  ["onefulfillcenter", "OneFulfillCenter"], ["flowspace", "Flowspace"], ["stord", "Stord"], ["shipbob", "ShipBob"], ["shipmonk", "ShipMonk"], ["dcl", "DCL"],
+  ["ryder", "Ryder"], ["saddle_creek", "Saddle Creek"], ["red_stag", "Red Stag"], ["amz_prep", "AMZ Prep"], ["prep_prime", "Prep Prime"],
+];
+
+function CompetitorsTab({ data }: { data: SeoBundle }) {
+  const [pick, setPick] = useState(data.companalysis[0]?.name || "");
+  const c = data.companalysis.find((x) => x.name === pick);
+  const m = data.compmatrix;
+  return (
+    <section className={s.section}>
+      <div className={s.card}>
+        <h2 className={s.h2}>Service and page coverage: OneFulfillCenter vs 10 competitors</h2>
+        <p className={s.muted}>From each competitor&rsquo;s sitemap and pages (27 Nov 2026). This is page coverage, not organic rankings: organic ranking data is not available.</p>
+        <div className={s.tableWrap}>
+          <table className={s.table}>
+            <thead><tr><th>Competitor</th>{m.themes.map((t) => <th key={t}>{t}</th>)}</tr></thead>
+            <tbody>
+              <tr><td className={s.kw}>OneFulfillCenter</td>{data.gaps.map((g) => <td key={g.theme}><Pill text={g.ofc.startsWith("Yes") ? "Yes" : "No"} cls={g.ofc.startsWith("Yes") ? s.yes : s.no} /></td>)}</tr>
+              {m.rows.map((r) => <tr key={r[0]}><td className={s.kw}>{r[0]}</td>{r.slice(1).map((v, i) => <td key={i}><Pill text={v} cls={covCls(v)} /></td>)}</tr>)}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div className={s.card}>
+        <h2 className={s.h2}>Keyword gap by service and page type</h2>
+        <SimpleTable cols={[["theme", "Service / page type", s.kw], ["ofc", "OneFulfillCenter"], ["yes", "Competitors with a page"], ["partial", "Blog/partial only"], ["commercial", "Commercial keywords"], ["t12", "Tier 1–2"], ["top", "Top keywords (KP range)", s.wrapCell], ["assessment", "Assessment", s.wrapCell]]} rows={data.gaps} keyField="theme" />
+      </div>
+
+      <div className={s.card}>
+        <h2 className={s.h2}>Competitor profile</h2>
+        <div className={s.controls}><Select id="ca-pick" label="Competitor" value={pick} onChange={setPick} options={data.companalysis.map((x) => x.name)} /></div>
+        {c && (
+          <dl className={s.dl}>
+            <dt>Domain</dt><dd>{c.domain}</dd>
+            <dt>Positioning</dt><dd>{c.positioning}</dd>
+            <dt>Shared service clusters</dt><dd>{dash(c.shared)}</dd>
+            <dt>Page types OneFulfillCenter lacks</dt><dd>{dash(c.lacks)}</dd>
+            <dt>Commercial terms in their titles</dt><dd>{dash(c.terms)}</dd>
+            <dt>Comparison pages</dt><dd>{dash(c.comparison)}</dd>
+            <dt>Blog topics seen</dt><dd>{dash(c.blogs)}</dd>
+            <dt>Observed Google page-1 positions</dt><dd>{c.serp}</dd>
+            <dt>Services without a dedicated page</dt><dd>{dash(c.not_found)}</dd>
+          </dl>
+        )}
+      </div>
+
+      <div className={s.card}>
+        <h2 className={s.h2}>Commercial keywords with no matching OneFulfillCenter page</h2>
+        <SimpleTable cols={[["keyword", "Keyword", s.kw], ["volume", "Searches / mo"], ["bid_range", "Bid range"], ["competition", "Ads competition"], ["intent", "Intent"], ["score", "Score"], ["page", "Proposed page"]]} rows={data.kwgap.slice(0, 80)} keyField="keyword" />
+      </div>
+
+      <div className={s.card}>
+        <h2 className={s.h2}>Who is on Google page 1 (checked keywords)</h2>
+        <p className={s.muted}>Observed positions on Google US, 27 Nov 2026. A dash means not in the observed top results.</p>
+        <div className={s.tableWrap}>
+          <table className={s.table}>
+            <thead><tr><th>Keyword</th><th>Searches / mo</th>{GAP_SITES.map(([k, l]) => <th key={k}>{l}</th>)}<th>Ranked #1</th></tr></thead>
+            <tbody>
+              {data.gap.map((g) => (
+                <tr key={g.keyword}><td className={s.kw}>{g.keyword}</td><td>{g.volume}</td>{GAP_SITES.map(([k]) => { const mm = String(g[k]).match(/^#\d+/); return <td key={k}>{mm ? <Pill text={mm[0]} cls={s.yes} /> : "—"}</td>; })}<td>{g.top1}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------------- Google results ---------------- */
 
 function SerpTab({ data }: { data: SeoBundle }) {
   const kws = useMemo(() => [...new Set(data.serp.map((r) => r.keyword))], [data]);
@@ -476,16 +498,13 @@ function SerpTab({ data }: { data: SeoBundle }) {
   const rows = data.serp.filter((r) => r.keyword === k);
   const first = rows[0];
   const paa = first?.paa ? first.paa.split(";").map((x) => x.trim()).filter(Boolean) : [];
-  const types = new Map<string, number>();
-  rows.forEach((r) => types.set(r.page_type, (types.get(r.page_type) || 0) + 1));
   return (
     <section className={s.section}>
       <div className={s.card}>
         <h2 className={s.h2}>Live Google results (US)</h2>
-        <p className={s.muted}>Captured from Google.com on 27 Nov 2026 with personalization off. A snapshot: results move, and the browser&rsquo;s location can affect them.</p>
+        <p className={s.muted}>Captured from Google.com on 27 Nov 2026 with personalization off. A snapshot: results move.</p>
         <div className={s.controls}><Select id="serp-kw" label="Keyword" value={k} onChange={setK} options={kws} /></div>
         {first?.rewards && <p><b>What Google rewards here:</b> {first.rewards}</p>}
-        <p className={s.muted}>Page types on page 1: {[...types.entries()].map(([t, n]) => `${t} (${n})`).join(" · ")}</p>
         <div className={s.grid2}>
           <div className={s.tableWrap}>
             <table className={s.table}>
@@ -504,48 +523,27 @@ function SerpTab({ data }: { data: SeoBundle }) {
   );
 }
 
+/* ---------------- Site audit ---------------- */
+
 function SiteTab({ data }: { data: SeoBundle }) {
   const [flag, setFlag] = useState("");
-  const [type, setType] = useState("");
-  const types = useMemo(() => [...new Set(data.site.map((r) => r.type))].sort(), [data]);
-  const rows = data.site.filter((r) => (!flag || r.flag === flag) && (!type || r.type === type));
-  const byType = types.map((t) => ({ label: t, value: data.site.filter((r) => r.type === t).length, overlay: data.site.filter((r) => r.type === t && r.flag === "Issue").length }));
+  const rows = data.site.filter((r) => !flag || r.flag === flag);
   return (
     <section className={s.section}>
-      <div className={s.grid2}>
-        <div className={s.card}>
-          <h2 className={s.h2}>URLs by type, with issues</h2>
-          <div className={s.legend}><span><i className={s.swatch} style={{ background: "#b42318", opacity: 0.3 }} />All URLs</span><span><i className={s.swatch} style={{ background: "#b42318" }} />With an issue</span></div>
-          <HBarChart bars={byType.map((b) => ({ ...b, note: `(${b.overlay} with issues)` }))} label="URLs per page type with issue count" color="#b42318" />
-        </div>
-        <div className={s.card}>
-          <h2 className={s.h2}>Fix first</h2>
-          <ul className={s.findings}>
-            <li>Remove the 3 redirecting URLs from <code>sitemap.ts</code>: /inventory-management/, /temperature-controlled-storage/, /kitting-assembly/.</li>
-            <li>301 the two thin <code>/solutions/</code> pages to /warehousing/ and /b2b-fulfillment/.</li>
-            <li>Rewrite the homepage title and H1 to target &ldquo;3pl services&rdquo;.</li>
-            <li>Add an About page and a real Contact page (/contact-us/ currently redirects to a newsletter form), and an H1 on /request-demo/.</li>
-            <li>Refresh outdated posts (a 2024 &ldquo;future&rdquo; post, UK spelling, grammar in titles).</li>
-          </ul>
-        </div>
-      </div>
       <div className={s.card}>
         <h2 className={s.h2}>Website SEO inventory</h2>
         <div className={s.controls}>
           <label className={s.label} htmlFor="site-flag">Show
             <select id="site-flag" className={s.select} value={flag} onChange={(e) => setFlag(e.target.value)}><option value="">All URLs</option><option value="Issue">Only URLs with an issue</option></select>
           </label>
-          <Select id="site-type" label="Page type" value={type} onChange={setType} options={types} all="All types" />
         </div>
         <div className={s.tableWrap}>
           <table className={s.table}>
-            <thead><tr><th>Path</th><th>Type</th><th>HTTP</th><th>Status</th><th>Title (live)</th><th>H1 (live)</th><th className={s.num}>Words</th><th>Recommended primary keyword</th><th>Issue / note</th></tr></thead>
+            <thead><tr><th>Path</th><th>Type</th><th>HTTP</th><th>Status</th><th>Title (live)</th><th>H1 (live)</th><th className={s.num}>Words</th><th>Issue / note</th></tr></thead>
             <tbody>
               {rows.map((r) => (
-                <tr key={r.url}>
-                  <td className={s.kw}>{r.path}</td><td>{r.type}</td><td>{r.status}</td><td><Pill text={r.flag} cls={r.flag === "Issue" ? s.warn : s.yes} /></td>
-                  <td className={s.wrapCell}>{dash(r.title).replace(/&amp;/g, "&")}</td><td className={s.wrapCell}>{dash(r.h1).replace(/&amp;/g, "&")}</td><td className={s.num}>{dash(r.words)}</td><td>{dash(r.primary)}</td><td className={s.wrapCell}>{dash(r.issue)}</td>
-                </tr>
+                <tr key={r.url}><td className={s.kw}>{r.path}</td><td>{r.type}</td><td>{r.status}</td><td><Pill text={r.flag} cls={r.flag === "Issue" ? s.warn : s.yes} /></td>
+                  <td className={s.wrapCell}>{dash(r.title).replace(/&amp;/g, "&")}</td><td className={s.wrapCell}>{dash(r.h1).replace(/&amp;/g, "&")}</td><td className={s.num}>{dash(r.words)}</td><td className={s.wrapCell}>{dash(r.issue)}</td></tr>
               ))}
             </tbody>
           </table>
@@ -556,82 +554,50 @@ function SiteTab({ data }: { data: SeoBundle }) {
   );
 }
 
+/* ---------------- Action plan ---------------- */
+
 function PlanTab({ data }: { data: SeoBundle }) {
   const [stage, setStage] = useState("");
   const stages = useMemo(() => [...new Set(data.roadmap.map((r) => r.stage))], [data]);
+  const [geoFilter, setGeoFilter] = useState("");
+  const geoStatuses = useMemo(() => [...new Set(data.geo.map((g) => g.status))], [data]);
   return (
     <section className={s.section}>
-      <div className={s.grid3}>
-        {stages.filter((x) => x.startsWith("Days")).map((st) => (
-          <div key={st} className={s.card}>
-            <span className={s.eyebrow}>{st}</span>
-            <span className={s.kpiValue}>{data.roadmap.filter((r) => r.stage === st).length}</span>
-            <span className={s.muted}>actions planned</span>
-          </div>
-        ))}
-      </div>
       <div className={s.card}>
-        <h2 className={s.h2}>90-day roadmap</h2>
+        <h2 className={s.h2}>90-day SEO roadmap</h2>
         <div className={s.controls}><Select id="rm-stage" label="Stage" value={stage} onChange={setStage} options={stages} all="All stages" /></div>
         <SimpleTable cols={[["stage", "Stage", s.kw], ["workstream", "Workstream"], ["action", "Action", s.wrapCell], ["owner", "Owner"], ["kpi", "How to measure it", s.wrapCell]]} rows={data.roadmap.filter((r) => !stage || r.stage === stage)} keyField="step" />
         <p className={s.muted}>No first-page or #1 ranking is promised within 90 days.</p>
       </div>
       <div className={s.card}>
-        <h2 className={s.h2}>New pages to create</h2>
-        <SimpleTable cols={[["url", "Proposed URL", s.kw], ["primary", "Primary keyword"], ["volume", "Searches / mo"], ["bid_range", "Bid range"], ["priority", "Priority"], ["evidence", "Why", s.wrapCell], ["structure", "Content outline", s.wrapCell], ["competitors", "Competitor pages", s.wrapCell]]} rows={data.newpages} keyField="url" pill="priority" />
+        <h2 className={s.h2}>New landing page opportunities</h2>
+        <SimpleTable cols={[["name", "Page", s.kw], ["url", "Proposed URL"], ["primary", "Primary keyword"], ["volume", "Searches / mo"], ["bid_range", "Bid range"], ["competition", "Ads competition"], ["intent", "Intent"], ["priority", "Priority"], ["kw_count", "Commercial keywords mapped"], ["competitors", "Competitor examples", s.wrapCell], ["content", "Content recommendations", s.wrapCell]]} rows={data.newpages} keyField="url" pill="priority" />
       </div>
       <div className={s.card}>
-        <h2 className={s.h2}>Blog posts to publish</h2>
-        <SimpleTable cols={[["keyword", "Target keyword", s.kw], ["volume", "Searches / mo"], ["title", "Proposed title", s.wrapCell], ["url", "URL"], ["service_page", "Links to"], ["priority", "Priority"], ["notes", "Notes", s.wrapCell]]} rows={data.blog} keyField="keyword" pill="priority" />
+        <h2 className={s.h2}>Blog content priorities</h2>
+        <SimpleTable cols={[["title", "Blog title", s.wrapCell], ["keyword", "Target keyword"], ["volume", "Searches / mo"], ["related", "Related keywords", s.wrapCell], ["problem", "Customer problem"], ["page", "Service page"], ["cta", "Suggested CTA"], ["priority", "Priority"]]} rows={data.blog} keyField="keyword" pill="priority" />
       </div>
-    </section>
-  );
-}
-
-function ExplorerTab() {
-  const [rows, setRows] = useState<KpRaw[] | null>(null);
-  const [err, setErr] = useState("");
-  const [q, setQ] = useState("");
-  const [theme, setTheme] = useState("");
-  const [min, setMin] = useState("0");
-  useEffect(() => {
-    fetch("/seo-dashboard/kp-raw.json").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).then(setRows).catch(() => setErr("The Keyword Planner file failed to load. Reload the page to try again."));
-  }, []);
-  const themes = useMemo(() => (rows ? [...new Set(rows.map((r) => r.theme))].filter(Boolean).sort() : []), [rows]);
-  const filtered = useMemo(() => {
-    if (!rows) return [];
-    const n = q.trim().toLowerCase(), m = Number(min);
-    return rows.filter((r) => (!n || r.keyword.includes(n)) && (!theme || r.theme === theme) && (Number(r.kp_value) || 0) >= m);
-  }, [rows, q, theme, min]);
-  return (
-    <section className={s.section}>
-      <div className={s.card}>
-        <h2 className={s.h2}>All Keyword Planner ideas</h2>
-        <p className={s.muted}>Every idea from the 16 exports that matched a service theme (5,431 of 8,841). Theme and intent here were assigned automatically from word patterns, so check before relying on them. The Keywords tab holds the reviewed list.</p>
-        <div className={s.controls}>
-          <label className={s.label} htmlFor="ex-q">Search<input id="ex-q" className={s.input} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="e.g. prep center" /></label>
-          <Select id="ex-theme" label="Theme" value={theme} onChange={setTheme} options={themes} all="All themes" />
-          <label className={s.label} htmlFor="ex-min">Minimum searches
-            <select id="ex-min" className={s.select} value={min} onChange={(e) => setMin(e.target.value)}>
-              <option value="0">Any</option><option value="50">10–100 or more</option><option value="500">100–1K or more</option><option value="5000">1K–10K or more</option>
-            </select>
-          </label>
+      <div className={s.grid2}>
+        <div className={s.card}>
+          <h2 className={s.h2}>Strong bids + commercial intent</h2>
+          <p className={s.muted}>Relevant commercial keywords with a high bid of $40 or more.</p>
+          <SimpleTable cols={[["k", "Keyword", s.kw], ["v", "Searches / mo"], ["bh", "Bid high"], ["c", "Competition"], ["p", "Page"]]} rows={data.bids.map((b) => ({ ...b, bh: money(b.bh) }))} keyField="k" />
         </div>
-        {err && <p className={s.note}>{err}</p>}
-        {!rows && !err && <p className={s.muted}>Loading 5,431 keyword ideas…</p>}
-        {rows && <p className={s.muted}>{fmt(filtered.length)} of {fmt(rows.length)} ideas match{filtered.length > 300 ? " · showing the 300 with the most searches" : ""}</p>}
-        {rows && (
-          <div className={s.tableWrap}>
-            <table className={s.table}>
-              <thead><tr><th>Keyword</th><th>Searches / mo</th><th>3-mo</th><th>YoY</th><th>Ads competition</th><th className={s.num}>Bid low</th><th className={s.num}>Bid high</th><th>Theme (auto)</th><th>Intent (auto)</th><th>Seed group</th></tr></thead>
-              <tbody>
-                {filtered.slice(0, 300).map((r) => (
-                  <tr key={r.keyword}><td className={s.kw}>{r.keyword}</td><td>{r.volume}</td><td>{dash(r.change_3m)}</td><td>{dash(r.change_yoy)}</td><td>{dash(r.competition)}</td><td className={s.num}>{money(r.bid_low)}</td><td className={s.num}>{money(r.bid_high)}</td><td>{r.theme}</td><td>{r.intent}</td><td>{r.seed_groups}</td></tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        )}
+        <div className={s.card}>
+          <h2 className={s.h2}>Highest-value long-tail keywords</h2>
+          <SimpleTable cols={[["k", "Keyword", s.kw], ["v", "Searches / mo"], ["bh", "Bid high"], ["s", "Score"], ["p", "Page"]]} rows={data.longtail.map((b) => ({ ...b, bh: money(b.bh) }))} keyField="k" />
+        </div>
+      </div>
+      <div className={s.card}>
+        <h2 className={s.h2}>Geographic keyword opportunities</h2>
+        <p className={s.muted}>Build location pages only for facilities OneFulfillCenter operates. Kissimmee, FL is the only verified address.</p>
+        <div className={s.controls}><Select id="geo-st" label="Facility status" value={geoFilter} onChange={setGeoFilter} options={geoStatuses} all="All" /></div>
+        <SimpleTable cols={[["k", "Keyword", s.kw], ["v", "Searches / mo"], ["bh", "Bid high"], ["loc", "Location"], ["status", "Facility status", s.wrapCell], ["s", "Score"]]} rows={data.geo.filter((g) => !geoFilter || g.status === geoFilter).map((g) => ({ ...g, bh: money(g.bh) }))} keyField="k" />
+      </div>
+      <div className={s.card}>
+        <h2 className={s.h2}>Keywords that should not be targeted</h2>
+        <p className={s.muted}>High-volume keywords that look related but bring the wrong visitors (100+ searches/mo).</p>
+        <SimpleTable cols={[["k", "Keyword", s.kw], ["v", "Searches / mo"], ["cl", "Cluster"], ["x", "Reason", s.wrapCell]]} rows={data.notarget.map((k) => ({ ...k, x: k.x || (k.cl === "Software and technology" ? "Software buyers - different audience" : "Competitor brand (navigational)") }))} keyField="k" />
       </div>
     </section>
   );

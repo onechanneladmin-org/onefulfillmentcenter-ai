@@ -1,0 +1,3240 @@
+[
+  {
+    "domain": "shipbob.com",
+    "business_model": "Tech-enabled ecommerce 3PL running its own global fulfillment network (US, UK, EU, AU) plus a WMS sold separately to brands that run their own warehouses.",
+    "main_services": [
+      "Ecommerce/DTC order fulfillment",
+      "Inventory distribution / placement",
+      "2-day express shipping",
+      "B2B / retail (EDI) fulfillment",
+      "Amazon FBA prep & replenishment / MCF",
+      "International & global fulfillment",
+      "Freight",
+      "Kitting & assembly",
+      "Subscription box fulfillment",
+      "Returns management",
+      "Warehouse management software (WMS)",
+      "Customized unboxing"
+    ],
+    "target_customers": [
+      "DTC ecommerce brands (SMB to mid-market)",
+      "ShipBob Plus / mid-market brands",
+      "Brands selling on Amazon, Walmart, TikTok Shop",
+      "Brands with in-house warehouses (WMS)"
+    ],
+    "industry_focus": [
+      "Health & wellness / supplements",
+      "Beauty",
+      "Apparel & accessories",
+      "Food & beverage",
+      "Home goods",
+      "Pet",
+      "Sports, toys & games",
+      "50+ niche /industry/ pages (e.g. books, CBD, coffee, furniture)"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://www.shipbob.com/ecommerce-fulfillment/",
+        "title_or_topic": "Ecommerce Fulfillment 101: Definition + How the Fulfillment Process Works",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/product/",
+        "title_or_topic": "ShipBob's Product: Tech, Fulfillment Services, & Warehouses",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/product/amazon/",
+        "title_or_topic": "Maximize Sales with ShipBob's Amazon Fulfillment Suite",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/amazon-fulfillment/",
+        "title_or_topic": "Best Amazon Fulfillment Services for Sellers | ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/amazon-to-shipbob/",
+        "title_or_topic": "Moving from Amazon to ShipBob | Fulfill Amazon FBM Orders",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipbob.com/product/retail-distribution/",
+        "title_or_topic": "Retail Distribution: EDI Solutions from ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/edi-fulfillment/",
+        "title_or_topic": "EDI Fulfillment: EDI Order Processing & Ecommerce Integrations",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/edi-fulfillment/walmart/",
+        "title_or_topic": "Walmart EDI & B2B Fulfillment Solution - ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/edi-fulfillment/target/",
+        "title_or_topic": "Target EDI & B2B Fulfillment Solution - ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/returns-management/",
+        "title_or_topic": "Returns Management Services | ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/ecommerce-fulfillment/kitting-assembly/",
+        "title_or_topic": "Kitting & Assembly Services For Ecommerce Brands",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/product-kitting-services/",
+        "title_or_topic": "Product Kitting and Assembly Services | ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/ecommerce-fulfillment/subscription-box-fulfillment/",
+        "title_or_topic": "Subscription Box Fulfillment Services Explained | ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/ecommerce-fulfillment/pick-pack-fulfillment/",
+        "title_or_topic": "Pick & Pack Warehouse Fulfillment: What is Pick & Pack?",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/ecommerce-fulfillment/omnichannel-fulfillment/",
+        "title_or_topic": "Omnichannel Fulfillment Guide: What It Is & How To Do It",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/ecommerce-fulfillment/international-fulfillment/",
+        "title_or_topic": "International Fulfillment: Global Ecommerce Fulfillment Services -",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/warehousing-services/",
+        "title_or_topic": "Warehousing Services for Ecommerce Businesses | ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/warehousing-and-distribution-services/",
+        "title_or_topic": "Warehousing and Distribution Services for Ecommerce Shops",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/third-party-fulfillment-services/",
+        "title_or_topic": "Third-Party Fulfillment Service for Ecommerce | ShipBob",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/product/freight/",
+        "title_or_topic": "ShipBob Freight for Inbound & Outbound Shipments",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/product/wms/",
+        "title_or_topic": "ShipBob WMS: The Best Warehouse Management System",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipbob.com/pricing/",
+        "title_or_topic": "ShipBob Pricing: ShipBob's Outsourced Fulfillment Service Costs",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://www.shipbob.com/wms-pricing/",
+        "title_or_topic": "ShipBob WMS Pricing: Request a Quote for Your Warehouse",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://www.shipbob.com/ecommerce-fulfillment/fulfillment-costs/",
+        "title_or_topic": "Fulfillment Costs 101: How to Calculate & Reduce Fulfillment Costs",
+        "page_type": "guide"
+      },
+      {
+        "url": "https://www.shipbob.com/3pl/",
+        "title_or_topic": "3PL Services: How Do Third-Party Logistics Work?",
+        "page_type": "guide"
+      },
+      {
+        "url": "https://www.shipbob.com/3pl/companies/",
+        "title_or_topic": "11 Best 3PL Shipping Companies in 2025",
+        "page_type": "guide"
+      },
+      {
+        "url": "https://www.shipbob.com/3pl/vs-4pl/",
+        "title_or_topic": "3PL vs 4PL: What is a 4PL & How They Differ From 3PLs",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipbob.com/best-fulfillment-company/",
+        "title_or_topic": "Best Fulfillment Company | #1 Top Fulfillment Center for Ecommerce",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipbob.com/self-fulfillment-to-shipbob/",
+        "title_or_topic": "Self Order Fulfillment | From Packing Boxes to Partnering with ShipBob",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipbob.com/shipbob-shipstation-review/",
+        "title_or_topic": "ShipBob vs. ShipStation: Ecommerce Shipping Solutions Review [2022]",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipbob.com/shipbob-locations/",
+        "title_or_topic": "ShipBob Locations: Where Are ShipBob’s Fulfillment Centers?",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.shipbob.com/shipbob-locations/usa/pennsylvania/philadelphia/",
+        "title_or_topic": "Philadelphia 3PL & Ecommerce Fulfillment Services [#1]",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.shipbob.com/industry/",
+        "title_or_topic": "How ShipBob Serves Industries & Verticals",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipbob.com/categories/health-and-wellness/",
+        "title_or_topic": "Fulfillment for Health and Wellness Brands",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipbob.com/industry/supplements/",
+        "title_or_topic": "Supplement Fulfillment: 3PL Services for Vitamins & Health Products",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipbob.com/industry/apparel/",
+        "title_or_topic": "Apparel Fulfillment Services: 3PL for Clothing & Fashion Brands",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipbob.com/food-and-beverage-fulfillment/",
+        "title_or_topic": "Food and Beverage Fulfillment | FDA Approved | ShipBob",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipbob.com/partners/shopify/",
+        "title_or_topic": "Shopify | ShipBob Partner Ecosystem & Integration Directory",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipbob.com/partners/netsuite/",
+        "title_or_topic": "NetSuite | ShipBob Partner Ecosystem & Integration Directory",
+        "page_type": "integration"
+      }
+    ],
+    "has_page": {
+      "pricing": "https://www.shipbob.com/pricing/",
+      "integrations": "https://www.shipbob.com/partners/shopify/ (partner/integration pages under /partners/, 160+ in sitemap)",
+      "locations": "https://www.shipbob.com/shipbob-locations/",
+      "industries": "https://www.shipbob.com/industry/",
+      "comparison_or_alternatives": "https://www.shipbob.com/amazon-to-shipbob/ ; https://www.shipbob.com/best-fulfillment-company/ ; https://www.shipbob.com/shipbob-shipstation-review/",
+      "amazon_fba_prep": "https://www.shipbob.com/product/amazon/",
+      "b2b_retail_edi": "https://www.shipbob.com/edi-fulfillment/",
+      "returns": "https://www.shipbob.com/returns-management/",
+      "kitting": "https://www.shipbob.com/ecommerce-fulfillment/kitting-assembly/",
+      "cross_docking": "not found",
+      "subscription_box": "https://www.shipbob.com/ecommerce-fulfillment/subscription-box-fulfillment/",
+      "shopify": "https://www.shipbob.com/partners/shopify/",
+      "cost_calculator": "not found",
+      "b2b_wholesale": "https://www.shipbob.com/product/retail-distribution/"
+    },
+    "blog": {
+      "blog_root_url": "https://www.shipbob.com/blog/",
+      "blog_categories": [
+        "3PL / third-party logistics",
+        "Amazon",
+        "Case studies (many sub-categories)",
+        "Distribution",
+        "Ecommerce tips",
+        "Fulfillment",
+        "Inventory",
+        "Logistics",
+        "News",
+        "Order management",
+        "Thought leadership",
+        "Shipping",
+        "Supply chain",
+        "Warehouse management"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://www.shipbob.com/blog/choose-order-fulfillment-center-location-outsourcing-3pl/",
+          "title": "How to Choose a Fulfillment Center Location | Outsourcing to a 3PL"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/alternative-to-amazon-fba/",
+          "title": "Amazon FBA Alternatives: The Best Alternative to FBA [2025]"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/what-is-amazon-fba/",
+          "title": "How Does Amazon FBA Work? Beginner Guide + How to Earn More Revenue"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/amazon-fba-fees/",
+          "title": "Calculate Full Amazon FBA Fees & Costs for Brands [2026]"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/how-to-choose-a-3pl-provider/",
+          "title": "How to Choose a 3PL Provider in 2025: Evaluation & Selection Tips"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/3pl-or-invest-warehouse-fulfillment/",
+          "title": "3PL vs. Internal Warehouse: How to Make the Right Choice"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/amazon-fulfilled-by-merchant-fbm/",
+          "title": "Amazon Fulfilled by Merchant FBM: How it Works in 2025"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/choose-best-packaging-business/",
+          "title": "11 Ecommerce Packaging Ideas: Ecommerce Boxes & Packages"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/own-warehouse-to-3pl/",
+          "title": "How a $20 M Brand Scaled from Their Warehouse to ShipBob"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/wholesale-vs-retail/",
+          "title": "Wholesale vs. Retail: Can You Do Both? | ShipBob"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/hidden-costs-self-fulfillment-beyond-shipping-postage/",
+          "title": "Beyond Postage: The Hidden Costs of Ecommerce Self-Fulfillment"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/3pl-warehouse-management-system/",
+          "title": "What is a 3PL Warehouse Management System? 2026 Guide"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/fba-returns/",
+          "title": "Amazon FBA Returns: Policies, Common Issues, Fixes [Alternatives]"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/inventory-vs-stock/",
+          "title": "Inventory vs. Stock: Why The Difference Doesn't Really Matter"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/shipping-vs-delivery/",
+          "title": "Shipping vs Delivery: Differences, Use Cases, & Examples"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/3pl-best-practices/",
+          "title": "7 3PL Best Practices to Fulfill Smarter, Perform Better, & Win Every Time"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/warehouse-costs/",
+          "title": "ShipBob's Expert Guide to Managing & Reducing Warehouse Costs"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/wholesale-shipping/",
+          "title": "Wholesale Shipping: Definition, Costs, & Outlook for 2022"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/shipping-with-amazon-swa/",
+          "title": "What is Amazon SWA? Fulfillment Solutions For The Future"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/inventory-cost/",
+          "title": "Inventory Costs: Inventory Expenses Formula And Guide"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/warehouse-pick-path/",
+          "title": "What is a Warehouse Pick Path? Optimization Guide & Tips"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/inventory-carrying-costs/",
+          "title": "Inventory Carrying Cost Formula: Calculate Carrying Cost [2025]"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/warehouse-case-picking/",
+          "title": "How to Optimize Case Picking in Your Warehouses for Faster Fulfillment and Happier Customers - ShipBob"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/fulfillment-vs-fulfilment/",
+          "title": "Fulfillment vs Fulfilment: American vs British Spelling"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/shipbob-shipping-costs/",
+          "title": "How ShipBob Helps Brands Reduce Shipping Costs"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/pickface-in-warehousing/",
+          "title": "Why Your Warehouse Needs Optimized Pickfaces: Insights from ShipBob"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/amazon-seller-fees/",
+          "title": "Amazon Seller Fees Explained + How to Minimize Them"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/amazon-inventory-management/",
+          "title": "Amazon Inventory Management Strategies and Tips: Complete Seller Guide"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/wholesale-inventory-management/",
+          "title": "Wholesale Inventory Management: How to Do it Right?"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/b2b-crossborder-shipping/",
+          "title": "Scaling B2B Globally: How to Achieve Smarter Cross-Border Fulfillment"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/theres-no-thing-free-shipping-right-ecommerce-pricing-strategy/",
+          "title": "Is Free Shipping Really Free? Truths Behind Free Shipping"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/3pls-from-a-to-z-definitions-for-e-commerce-order-fulfillment/",
+          "title": "3PLs from A to Z: Definitions for Ecommerce Fulfillment"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/3pl-get-started-quickly-need-ecommerce-fulfillment-asap/",
+          "title": "Need Last-Minute Fulfillment Help? Get Started Quickly With a 3PL"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/holiday-inventory-preparation/",
+          "title": "Holiday Inventory Preparation: 10 Best Practices for Online Stores"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/calculating-cost-per-order/",
+          "title": "Cost Per Order: Formula, Calculator, & How To Reduce It"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/automated-warehouse-picking/",
+          "title": "Automated Warehouse Picking Systems: 101 Guide (2025)"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/how-to-cut-costs-and-production-lead-times/",
+          "title": "What is Production Lead Time? How to Cut Production Time & Costs"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/amazon-direct-fulfillment/",
+          "title": "What is Amazon Direct Fulfillment & How to Get Started"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/cross-docking/",
+          "title": "What is Cross-Docking? Warehousing Benefits & Strategies"
+        },
+        {
+          "url": "https://www.shipbob.com/blog/what-is-inventory-financing/",
+          "title": "Inventory Financing: Getting Inventory Loans to Help Grow Your Business"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog posts",
+      "Long-form evergreen guide hubs (/3pl/, /inventory-management/, /warehouse-management/, /inventory-kpis/, /ecommerce-shipping/)",
+      "Glossary-style definition pages",
+      "Case studies",
+      "eBooks/guides (tag: ebook, guide)",
+      "Recorded webinars",
+      "Shipping-from-country guides (/shipping-from-us/to-*)",
+      "Programmatic city/state location pages (~620 URLs)",
+      "Tool reviews (ShipBob vs ShipStation/EasyPost/Shippo review)",
+      "Trend/data pages (/data/, /trends/)",
+      "Release notes"
+    ],
+    "internal_linking_notes": "Service pages link heavily into the blog in body copy (e.g. kitting page had 14 in-body /blog/ links); evergreen hub pages sit between service pages and the blog. No industry or integration links seen in the kitting page body.",
+    "notes": "All fetched fine (homepage, robots, sitemap_index with page/blog/category sitemaps). Separate UK/AU/ES sitemaps exist (not analysed). https://www.shipbob.com/partners/amazon/ is linked from homepage but returned 404 at fetch time. No cross-docking page or cost calculator URL found in sitemap.",
+    "fetched_at": "2026-11-28"
+  },
+  {
+    "domain": "shipmonk.com",
+    "business_model": "Owned-warehouse 3PL for D2C and B2B ecommerce brands (US, Canada, UK, EU) with its own fulfillment software platform and quote-based pricing.",
+    "main_services": [
+      "Ecommerce (D2C) fulfillment",
+      "B2B / retail fulfillment with retail chargeback protection",
+      "Marketplace fulfillment incl. Amazon FBA prep",
+      "Reverse logistics / returns",
+      "Customizations / kitting",
+      "Cross-border, DDP, EU & UK fulfillment",
+      "Bonded warehouses",
+      "Crowdfunding fulfillment",
+      "Hazmat fulfillment",
+      "2-day shipping / virtual carrier network",
+      "Inventory management platform & integrations"
+    ],
+    "target_customers": [
+      "D2C ecommerce brands",
+      "Brands moving from in-house fulfillment or another 3PL",
+      "Wholesale/retail-selling brands",
+      "International brands entering the US"
+    ],
+    "industry_focus": [
+      "Apparel",
+      "Health, supplements & nutrition",
+      "Beauty & personal care",
+      "Electronics",
+      "Food & beverage",
+      "Gifts & novelty",
+      "Home & household",
+      "Pets",
+      "Sports & outdoors",
+      "Toys & games"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions",
+        "title_or_topic": "Fulfillment Solutions - ShipMonk | Fulfillment Center | Order Fulfillment Services",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/3pl-ecommerce-fulfillment",
+        "title_or_topic": "3PL Fulfillment Services for D2C Ecommerce Brands | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/b2b-fulfillment",
+        "title_or_topic": "B2B Fulfillment Services | ShipMonk Fulfillment Center",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/b2b-fulfillment/retail-chargeback-protection",
+        "title_or_topic": "Retail Chargeback Penalties & Protection | ShipMonk B2B",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/marketplace-fulfillment",
+        "title_or_topic": "Marketplace Fulfillment Solutions for Your Business | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/marketplace-fulfillment/fba-prep-services",
+        "title_or_topic": "FBA Prep Services | ShipMonk Fulfillment Center",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/reverse-logistics",
+        "title_or_topic": "Reverse Logistics Fulfillment for Customer Satisfaction | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/customizations",
+        "title_or_topic": "Customization Fulfillment: Elevate Brand Experience | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/cross-border",
+        "title_or_topic": "Cross-Border Fulfillment for D2C Brands | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/bonded-warehouses",
+        "title_or_topic": "Bonded Warehouses Fulfillment: Save Money Today | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/crowd-funding-fulfillment",
+        "title_or_topic": "Crowd Funding Fulfillment: Key Strategies Explained | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/hazardous-materials",
+        "title_or_topic": "Hazardous Materials Fulfillment Services | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/shipmonk-2-day",
+        "title_or_topic": "ShipMonk 2-Day Shipping: Affordable and Fast Delivery",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-solutions/shipping",
+        "title_or_topic": "Cost-Effective Shipping Strategies for Your Business | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/platform/3pl-inventory-management",
+        "title_or_topic": "3PL Inventory Management for Ecommerce Brands | ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/platform/wholesale-order-tracking",
+        "title_or_topic": "Wholesale Order Tracking Made Simple with ShipMonk",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipmonk.com/pricing",
+        "title_or_topic": "3PL Fulfillment Pricing for D2C Brands | ShipMonk",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://www.shipmonk.com/get-a-quote",
+        "title_or_topic": "Get a Fulfillment Quote for Ecommerce Success | ShipMonk",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://www.shipmonk.com/platform/integrations",
+        "title_or_topic": "3PL Integrations: Shopify, Amazon & 100+ Apps | ShipMonk",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipmonk.com/platform/integrations/shopping-carts/shopify",
+        "title_or_topic": "ShipMonk's Integrations, API and Apps",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipmonk.com/platform/integrations/retailers",
+        "title_or_topic": "Retailers Archives - ShipMonk | Order Fulfillment Services",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipmonk.com/platform/integrations/tools/spscommerce",
+        "title_or_topic": "Connect SPS Commerce with ShipMonk | ShipMonk Integrations",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipmonk.com/industries",
+        "title_or_topic": "3PL Fulfillment by Industry | Apparel, Beauty & Supplements | ShipMonk",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipmonk.com/industries/health-supplement-nutrition",
+        "title_or_topic": "FDA-Registered Supplement Fulfillment for D2C Brands | ShipMonk",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipmonk.com/industries/beauty-and-personal-care",
+        "title_or_topic": "Health & Beauty Fulfillment for D2C Brands | ShipMonk",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipmonk.com/apparel-fulfillment",
+        "title_or_topic": "Apparel Fulfillment Solutions for Apparel & Accessory Brands",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipmonk.com/supplement-fulfillment-services",
+        "title_or_topic": "FDA-Registered Supplement Fulfillment for D2C Brands | ShipMonk",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipmonk.com/resources/fulfillment-locations",
+        "title_or_topic": "ShipMonk Fulfillment Centers | Locations Across US, UK & Europe",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.shipmonk.com/resources/fulfillment-locations/dallas-fort-worth-texas",
+        "title_or_topic": "Dallas - Fort Worth, Texas Fulfillment Center | ShipMonk",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/compare-to-shipmonk",
+        "title_or_topic": "Compare ShipMonk to Other 3PLs | Best Fulfillment Solution",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/shipmonk-vs-shipbob",
+        "title_or_topic": "Compare ShipMonk to Other 3PLs | Best Fulfillment Solution",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/shipmonk-vs-shiphero",
+        "title_or_topic": "Compare ShipMonk to Other 3PLs | Best Fulfillment Solution",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/shipmonk-vs-flexport",
+        "title_or_topic": "Compare ShipMonk to Other 3PLs | Best Fulfillment Solution",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/shipmonk-vs-stord",
+        "title_or_topic": "Compare ShipMonk to Other 3PLs | Best Fulfillment Solution",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/shipmonk-vs-ware2go",
+        "title_or_topic": "Compare ShipMonk to Other 3PLs | Best Fulfillment Solution",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/shipmonk-vs-flexe",
+        "title_or_topic": "Compare ShipMonk to Other 3PLs | Best Fulfillment Solution",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/fulfillment-alternative",
+        "title_or_topic": "ShipMonk: The 3PL Alternative D2C Brands Actually Switch To",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipmonk.com/resources/dimensional-weight-calculator",
+        "title_or_topic": "Dimensional Weight Calculator | ShipMonk Fulfillment Services",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://www.shipmonk.com/resources/shipping-zone-locator",
+        "title_or_topic": "Shipping Zone Locator | ShipMonk Fulfillment Services",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://www.shipmonk.com/lp/3pl-warehousing",
+        "title_or_topic": "Warehousing - ShipMonk | Fulfillment Center | Order Fulfillment Services",
+        "page_type": "landing"
+      }
+    ],
+    "has_page": {
+      "pricing": "https://www.shipmonk.com/pricing",
+      "integrations": "https://www.shipmonk.com/platform/integrations",
+      "locations": "https://www.shipmonk.com/resources/fulfillment-locations",
+      "industries": "https://www.shipmonk.com/industries",
+      "comparison_or_alternatives": "https://www.shipmonk.com/lp/compare-to-shipmonk (plus /lp/shipmonk-vs-shipbob, -shiphero, -flexport, -stord, -ware2go, -flexe, -flowspace; /fulfillment-alternative)",
+      "amazon_fba_prep": "https://www.shipmonk.com/fulfillment-solutions/marketplace-fulfillment/fba-prep-services",
+      "b2b_retail_edi": "https://www.shipmonk.com/fulfillment-solutions/b2b-fulfillment",
+      "returns": "https://www.shipmonk.com/fulfillment-solutions/reverse-logistics",
+      "kitting": "https://www.shipmonk.com/fulfillment-solutions/customizations",
+      "cross_docking": "not found",
+      "subscription_box": "not found",
+      "shopify": "https://www.shipmonk.com/platform/integrations/shopping-carts/shopify",
+      "cost_calculator": "https://www.shipmonk.com/resources/dimensional-weight-calculator (dim weight calculator; no fulfillment cost calculator found)",
+      "b2b_wholesale": "https://www.shipmonk.com/platform/wholesale-order-tracking"
+    },
+    "blog": {
+      "blog_root_url": "https://www.shipmonk.com/resources/content-hub",
+      "blog_categories": [
+        "3PL provider",
+        "Awards",
+        "Company culture",
+        "Ecommerce",
+        "Fulfillment",
+        "Fulfillment center",
+        "Growth",
+        "Industry insights",
+        "International",
+        "Inventory",
+        "Migration and onboarding",
+        "News",
+        "Onboarding",
+        "Packaging",
+        "Peak season",
+        "Robotics and automation",
+        "Shipping",
+        "Supply chain",
+        "Tariffs",
+        "Technology",
+        "Thought leadership",
+        "Warehouse management",
+        "Other"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/fbm-vs-fba-for-ecommerce-brands-which-fulfillment-strategy-is-best-for-your-brand-fulfilled-by-amazon-vs-fulfilled-by-merchant-or-merchant-fulfilled-network",
+          "title": "FBM vs FBA for Ecommerce Brands |Which is Best for Your Brand?"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/fba-vs-fbm-how-to-choose",
+          "title": "FBA vs. FBM: How to Choose - ShipMonk"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/ecommerce-fulfillment-centers-3pl-partner-choosing-fulfillment-center-locations-for-lower-shipping-costs-better-shipping-speeds-and-better-order-fulfillment",
+          "title": "7 Keys to Choosing Your Fulfillment Center Locations | 3PL Partner"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/ecommerce-business-models-b2c-dtc-b2b-d2c-many-paths-to-success-wholesale-dropshipping-3pl-ecommerce-fulfillment-ecommerce-business-tips",
+          "title": "Ecommerce Business Models | Business Tips & Paths to Success"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/what-is-b2b-fulfillment-ecommerce-3pl-with-b2b-fulfillment-capabilities-retail-fulfillment-wholesale-distribution",
+          "title": "What is B2B Fulfillment? | Ecommerce 3PL with B2B Capabilities"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/benefits-of-outsourcing-order-fulfillment-ecommerce-brands-ecommerce-order-fulfillment-centers-3pl-inventory-shipping",
+          "title": "Benefits of Outsourcing Order Fulfillment | Ecommerce Brand 3PL"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/how-to-reduce-2-day-shipping-costs-2-day-delivery-3pl-partner-fulfillment-center",
+          "title": "How to Reduce 2-Day Shipping Costs | 3PL Fulfillment Centers"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/ecommerce-merchant-guide-for-ecommerce-growth-lessons-from-ecommerce-peak-season-ecommerce-merchant-inventory-shipping-and-order-fulfillment-tips-from-best-3pl-part-1",
+          "title": "Ultimate Ecommerce Merchant Guide | Owning Your Ops PART 1"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/ecommerce-merchant-guide-for-ecommerce-growth-lessons-from-ecommerce-peak-season-ecommerce-merchant-inventory-shipping-and-order-fulfillment-tips-from-best-3pl-part-2",
+          "title": "Ultimate Ecommerce Merchant Guide | Owning Your Ops PART 2"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/picking-packing-ecommerce-fulfillment-services-3pl-fulfillment-warehouse-management",
+          "title": "Picking and Packing | Ecommerce Fulfillment Tips | 3PL Fulfillment"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/3pl-automation-vs-3pl-technology-what-is-difference-ecommerce-fulfillment",
+          "title": "Difference Between 3PL Automation & Technology | 3PL Fulfillment"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/reorder-points-how-to-calculate-reorder-points-ecommerce-inventory-3pl-fulfillment",
+          "title": "How to Calculate Reorder Points | Ecommerce Inventory | 3PL Tips"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/amazon-fba-prep",
+          "title": "FBA Prep Strategies for Merchants Post-2026"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/how-to-calculate-shipping-costs-ecommerce-fulfillment",
+          "title": "How to Calculate Shipping Costs | 3PL | Ecommerce Fulfillment"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/3pls-vs-freight-forwarders-ecommerce-shipping-and-logistics",
+          "title": "3PLs vs Freight Forwarders | Ecommerce Shipping and Logistics"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/selling-on-amazon-ecommerce-brands-amazon-ecommerce-how-to-sell-on-amazon-make-the-most-out-of-selling-on-amazon-fulfillment-center-amazon-fba-fulfillment-by-amazon",
+          "title": "Make the Most Out of Selling on Amazon | Ecommerce Solutions"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/ecommerce-returns-reverse-logistics-ecommerce-fullfillment-3pl-logistics-ecommerce-shipping-reverse-logistics-best-practices",
+          "title": "Ecommerce Returns: How to Stay Ahead of Reverse Logistics"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/freight-shipping-for-ecommerce-businesses-floor-loaded-shipping-vs-palletized-shipping-3pl-shipping-services",
+          "title": "Floor-Loaded Shipping vs Palletized Shipping | Freight Shipping"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/inventory-outsourcing-reasons-to-outsource-inventory-fulfillment-to-a-3pl-order-fulfillment-center",
+          "title": "7 Reasons to Outsource Inventory Fulfillment | 3PL Ecommerce"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/special-handling-for-ecommerce-inventory-and-3pl-order-fulfillment-special-handling-fragile-items-special-handling-temperature-control-ecommerce-shipping-special-handling-shipping",
+          "title": "Special Handling for Ecommerce Inventory & 3PL Order Fulfillment"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/what-is-a-3pl-how-third-party-logistics-provider-benefit-ecommerce-brands-logistics-providers",
+          "title": "What is a 3PL? | Ecommerce Third-Party Logistics Provider | 3PL"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/peak-season-prep-how-to-reduce-shipping-costs-ecommerce-shipping",
+          "title": "Peak Season Prep: Reduce Shipping Costs | Ecommerce 3PL"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/3pl-vs-4pl-what-matters-in-a-fulfillment-partner-3pls-vs-4pls-ecommerce-brand",
+          "title": "3PL vs. 4PL - What Matters in an Ecommerce Fulfillment Partner"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/how-to-avoid-fulfillment-mispicks-ecommerce-order-fulfillment-process-3pl",
+          "title": "How to Avoid Fulfillment Mispicks | 3PL Ecommerce Fulfillment"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/ecommerce-delivery-management-101-ecommerce-lower-delivery-costs-shipping-carriers-shipping-services-3pl-delivery",
+          "title": "Ecommerce Delivery Management | Ecommerce Order Fulfillment"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/landed-costs-what-is-landed-cost-how-landed-cost-affects-ecommerce-profitability-international-shipping-ecommerce-shipping-ecommerce-fulfillment",
+          "title": "How Landed Cost Affects Profitability | Ecommerce Shipping | 3PL"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/heavy-item-shipping-costs-3pl-shipping-services",
+          "title": "Shipping Heavy Items | eCommerce Shipping Costs & Solutions"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/when-should-i-use-a-fulfillment-center-for-fba-prep-services",
+          "title": "When Should I Use a Fulfillment Center for FBA Prep Services? - ShiMonk"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/how-to-choose-a-supplement-3pl",
+          "title": "How to Choose a Supplement 3PL for Your Brand"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/in-house-fulfillment-vs-3pl",
+          "title": "In-House Fulfillment vs. 3PL: Which Is Right for Your Brand?"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/warehouse-automation-inside-a-world-class-fulfillment-center-modern-fulfillment-center-technology-3pl-technology-automation",
+          "title": "Warehouse Automation: Inside a World-Class Fulfillment Center"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/wholesale-fulfillment-3pl",
+          "title": "Wholesale Fulfillment 3PL for Mid-Market Brands"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/outsourcing-order-fulfillment-outsourcing-myths-order-fulfillment-for-ecommerce-brands-order-fulfillment-ecommerce-brands-3pl",
+          "title": "Outsourcing Order Fulfillment | Debunking 3PL Outsourcing Myths"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/direct-fulfillment-vs-amazon-direct-fulfillment",
+          "title": "Direct Fulfillment vs. Amazon Direct Fulfillment | Ecommerce 3PL"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/kitting-and-assembly-services-ecommerce-fulfillment-warehouse-fulfillment",
+          "title": "Warehouse Kitting and Assembly Services | Ecommerce Fulfillment"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/what-is-a-sku-3pl-ecommerce-inventory-management",
+          "title": "What is a SKU? | 3PL Advice | eCommerce Inventory Management"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/how-to-estimate-shipping-costs-for-ecommerce-fulfillment",
+          "title": "How to Estimate Shipping Costs for Fulfillment | ShipMonk"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/comparing-different-shipping-services-shipping-costs-and-shipping-solutions-usps-ups-fedex-dhl",
+          "title": "Compare eCommerce Shipping Services | DTC Shipping Solutions"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/warehouse-solutions-vs-fulfillment-center-solutions",
+          "title": "Warehouse vs Fulfillment Center: What’s the Difference? | 3PL Blog"
+        },
+        {
+          "url": "https://www.shipmonk.com/resources/content-hub/in-house-vs-outsourcing-fulfillment",
+          "title": "In-House vs. Outsourcing Fulfillment - ShipMonk"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog (content hub, ~525 posts)",
+      "Head-to-head competitor comparison landing pages",
+      "Case studies",
+      "eBooks",
+      "Calculators/tools (dimensional weight calculator, shipping zone locator)",
+      "Location pages per fulfillment center",
+      "Reports (State of Peak)",
+      "Trustpilot review pages",
+      "PPC-style /lp/ landing pages"
+    ],
+    "internal_linking_notes": "Could not see in-body links from service pages to the content hub in server-rendered HTML (B2B page body had none outside nav/footer); blog posts include state fulfillment-center posts that support location intent.",
+    "notes": "Homepage, robots and Yoast sitemap_index fetched fine. Blog post URLs are long keyword-stuffed slugs. Some page content may be client-rendered so internal link observations are partial.",
+    "fetched_at": "2026-11-28"
+  },
+  {
+    "domain": "redstagfulfillment.com",
+    "business_model": "Owned-warehouse US 3PL (Knoxville TN, Salt Lake City UT and other sites) positioned on accuracy guarantees and on big, heavy & bulky products for enterprise and fast-growing brands.",
+    "main_services": [
+      "Ecommerce order fulfillment / pick and pack",
+      "Warehousing & pallet storage",
+      "Amazon FBA prep, Amazon fulfillment, Seller Fulfilled Prime",
+      "B2B and retail fulfillment (per-retailer pages: Walmart, Home Depot, Target, Costco, etc.)",
+      "Kitting & assembly",
+      "Returns management",
+      "Inventory management & planning",
+      "LTL shipping",
+      "Omnichannel / D2C fulfillment",
+      "Big, heavy & bulky fulfillment",
+      "Custom services, tracking & traceability"
+    ],
+    "target_customers": [
+      "Enterprise and fast-growing ecommerce brands",
+      "Big/heavy/bulky product sellers",
+      "Amazon sellers",
+      "Brands selling into big-box retailers",
+      "Crowdfunded brands (Kickstarter/Indiegogo)"
+    ],
+    "industry_focus": [
+      "Furniture",
+      "Fitness equipment",
+      "Appliances",
+      "Supplements",
+      "E-bikes / rideables",
+      "Mattresses",
+      "Outdoor & sporting goods",
+      "~80 niche product pages (saunas, cold plunges, grills, tires, etc.)"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://redstagfulfillment.com/our-services/",
+        "title_or_topic": "Our Services | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/order-fulfillment/",
+        "title_or_topic": "Order fulfillment services for ecommerce brands",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/pick-and-pack/",
+        "title_or_topic": "Pick & Pack Services | #1 Fulfillment Company For Online Sellers",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/warehouse-services/",
+        "title_or_topic": "Ecommerce Warehousing Services | #1 3PL Fulfillment Company",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/pallet-storage-warehouse/",
+        "title_or_topic": "Pallet Storage Warehouse | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/amazon-fba-prep-services/",
+        "title_or_topic": "Amazon FBA Prep Services",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/amazon-fulfillment-services/",
+        "title_or_topic": "Amazon Fulfillment Services | FBA Prep & FBM | Red Stag",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/amazon-seller-fulfilled-prime-services/",
+        "title_or_topic": "Amazon Seller Fulfilled Prime Services | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/b2b-fulfillment-services/",
+        "title_or_topic": "B2B Fulfillment Services for Omnichannel Brands | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/retail-fulfillment-services/",
+        "title_or_topic": "Retail 3PL & Fulfillment Services | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/walmart-3pl-fulfillment-services/",
+        "title_or_topic": "Walmart 3PL & Fulfillment Services | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/home-depot-3pl-fulfillment-services/",
+        "title_or_topic": "Home Depot 3PL & Fulfillment Services | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/kitting-assembly-services/",
+        "title_or_topic": "Kitting Services | #1 Assembly & Fulfillment Company",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/returns-management-services/",
+        "title_or_topic": "Returns Management 3PL & Fulfillment Services",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/inventory-management-services/",
+        "title_or_topic": "Inventory Management: Get Real-Time Inventory Visibility",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/ltl-shipping-services/",
+        "title_or_topic": "LTL Shipping Services for Omnichannel Brands | Red Stag Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/omnichannel-fulfillment/",
+        "title_or_topic": "Omnichannel Fulfillment Services | Top 3PL For Retailers",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/d2c-fulfillment/",
+        "title_or_topic": "Direct to Consumer (DTC / D2C) 3PL & Fulfillment Services",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/big-heavy-bulky-3pl-fulfillment/",
+        "title_or_topic": "Big, Heavy, and Bulky 3PL Fulfillment Services | Red Stag",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/fulfillment-service-guarantees/",
+        "title_or_topic": "Why Red Stag Fulfillment? | Fulfillment Service Guarantees",
+        "page_type": "service"
+      },
+      {
+        "url": "https://redstagfulfillment.com/get-pricing/",
+        "title_or_topic": "Red Stag Fulfillment Pricing - 3PL & Warehousing Services",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://redstagfulfillment.com/products-we-handle-best/",
+        "title_or_topic": "Products We Handle Best | Red Stag Fulfillment",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://redstagfulfillment.com/furniture-3pl-fulfillment-services/",
+        "title_or_topic": "Furniture 3PL & Fulfillment: #1 Third Party Logistics For Furniture",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://redstagfulfillment.com/supplement-3pl-fulfillment-services/",
+        "title_or_topic": "Supplement Fulfillment & 3PL Services | Red Stag Fulfillment",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://redstagfulfillment.com/fitness-equipment-3pl-fulfillment-services/",
+        "title_or_topic": "Fitness Equipment 3PL | Heavy & Bulky Fulfillment Provider",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://redstagfulfillment.com/kickstarter-3pl-fulfillment-services/",
+        "title_or_topic": "Kickstarter 3PL & Fulfillment Services",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://redstagfulfillment.com/integrations/shopify-fulfillment-services/",
+        "title_or_topic": "Shopify 3PL & Fulfillment Services | #1 Partner For E-commerce Stores",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://redstagfulfillment.com/integrations/bigcommerce-fulfillment-services/",
+        "title_or_topic": "Bigcommerce Fulfillment Services - Best 3PL Order Integration",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://redstagfulfillment.com/integrations/woocommerce-fulfillment-services/",
+        "title_or_topic": "WooCommerce Fulfillment Services | Best 3PL Order Integration",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://redstagfulfillment.com/tiktok-shop-3pl-fulfillment-services/",
+        "title_or_topic": "TikTok Shop 3PL & Fulfillment Services",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://redstagfulfillment.com/our-locations/",
+        "title_or_topic": "Red Stag Fulfillment: East + West Warehouse Locations",
+        "page_type": "location"
+      },
+      {
+        "url": "https://redstagfulfillment.com/tennessee-3pl-fulfillment-services/",
+        "title_or_topic": "Tennessee 3PL & Fulfillment Services",
+        "page_type": "location"
+      },
+      {
+        "url": "https://redstagfulfillment.com/utah-3pl-fulfillment-services/",
+        "title_or_topic": "Utah 3PL & Fulfillment Services",
+        "page_type": "location"
+      },
+      {
+        "url": "https://redstagfulfillment.com/california-3pl-fulfillment/",
+        "title_or_topic": "California 3PL Fulfillment | Lower Costs, 2-Day Shipping",
+        "page_type": "location"
+      },
+      {
+        "url": "https://redstagfulfillment.com/new-jersey-3pl-fulfillment/",
+        "title_or_topic": "New Jersey 3PL Warehouse & Fulfillment Services | Red Stag",
+        "page_type": "location"
+      },
+      {
+        "url": "https://redstagfulfillment.com/east-coast-fulfillment-services/",
+        "title_or_topic": "East Coast 3PL Warehouse & Fulfillment Services | Red Stag",
+        "page_type": "location"
+      },
+      {
+        "url": "https://redstagfulfillment.com/dimensional-weight-calculator/",
+        "title_or_topic": "Dimensional Weight Calculator | Red Stag Fulfillment",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://redstagfulfillment.com/ups-fedex-ahs-oversize-surcharge-calculator/",
+        "title_or_topic": "UPS & FedEx Oversize Surcharge Calculator",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://redstagfulfillment.com/inventory-shrinkage-cost-calculator-aov/",
+        "title_or_topic": "Inventory Shrinkage Cost Calculator | Red Stag Fulfillment",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://redstagfulfillment.com/research/",
+        "title_or_topic": "Red Stag Fufillment's Industry Research & Data Studies",
+        "page_type": "research"
+      }
+    ],
+    "has_page": {
+      "pricing": "https://redstagfulfillment.com/get-pricing/",
+      "integrations": "https://redstagfulfillment.com/integrations/shopify-fulfillment-services/ (9 /integrations/ pages)",
+      "locations": "https://redstagfulfillment.com/our-locations/",
+      "industries": "https://redstagfulfillment.com/products-we-handle-best/",
+      "comparison_or_alternatives": "https://redstagfulfillment.com/amazon-fulfillment-alternative/ (also blog comparisons e.g. /shipbob-vs-amazon-fba/, /shipmonk-vs-amazon-fba/)",
+      "amazon_fba_prep": "https://redstagfulfillment.com/amazon-fba-prep-services/",
+      "b2b_retail_edi": "https://redstagfulfillment.com/b2b-fulfillment-services/ ; https://redstagfulfillment.com/retail-fulfillment-services/",
+      "returns": "https://redstagfulfillment.com/returns-management-services/",
+      "kitting": "https://redstagfulfillment.com/kitting-assembly-services/",
+      "cross_docking": "not found as service page (blog post: https://redstagfulfillment.com/what-is-cross-docking/)",
+      "subscription_box": "not found",
+      "shopify": "https://redstagfulfillment.com/integrations/shopify-fulfillment-services/",
+      "cost_calculator": "https://redstagfulfillment.com/dimensional-weight-calculator/ ; https://redstagfulfillment.com/ups-fedex-ahs-oversize-surcharge-calculator/ ; https://redstagfulfillment.com/demand-surcharge-calculator/",
+      "b2b_wholesale": "https://redstagfulfillment.com/b2b-fulfillment-services/"
+    },
+    "blog": {
+      "blog_root_url": "https://redstagfulfillment.com/blog/",
+      "blog_categories": [
+        "Warehousing",
+        "Shipping & logistics",
+        "Red Stag",
+        "Order fulfillment",
+        "Ecommerce",
+        "Newsletter"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://redstagfulfillment.com/amazon-fbm-vs-fba/",
+          "title": "Amazon FBM vs. FBA: A complete comparison"
+        },
+        {
+          "url": "https://redstagfulfillment.com/dropshipping-vs-amazon-fba/",
+          "title": "Dropshipping vs. Amazon FBA: Which Is Right for You?"
+        },
+        {
+          "url": "https://redstagfulfillment.com/amazon-awd-vs-fba/",
+          "title": "Amazon AWD vs. FBA: Which option is best for you? | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/shipmonk-vs-amazon-fba/",
+          "title": "ShipMonk vs. Amazon FBA: Fulfillment Services Comparison"
+        },
+        {
+          "url": "https://redstagfulfillment.com/shipbob-vs-amazon-fba/",
+          "title": "ShipBob vs. Amazon FBA: A complete comparison"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-fba-prep-services/",
+          "title": "Best FBA Prep Services 2026: 17 Amazon Prep Centers Compared"
+        },
+        {
+          "url": "https://redstagfulfillment.com/amazon-fba-oversized-fees/",
+          "title": "Amazon FBA Oversized Fees Explained [2026 Complete Guide]"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-for-kitting/",
+          "title": "13 Best 3PLs for Kitting Services | Comparison For 2026"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pl-for-amazon/",
+          "title": "Best 3PL for Amazon Sellers 2026: SFP Third-Party Logistics"
+        },
+        {
+          "url": "https://redstagfulfillment.com/how-to-choose-a-3pl/",
+          "title": "How to Choose a 3PL: 6-Dimension Framework (2026 Guide)"
+        },
+        {
+          "url": "https://redstagfulfillment.com/how-to-calculate-shipping-costs/",
+          "title": "How to Calculate Shipping Costs | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/hidden-fulfillment-costs/",
+          "title": "Understanding and avoiding hidden fulfillment costs | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/amazon-pick-and-pack-fee-explained/",
+          "title": "Amazon pick and pack fee explained | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/issue-9-cro-insourcing-vs-outsourcing-fulfillment-and-sfp/",
+          "title": "Issue 9 : CRO, insourcing vs. outsourcing fulfillment, and SFP | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/amazon-fulfillment-alternative/",
+          "title": "3 best Amazon FBA alternatives for ecommerce companies"
+        },
+        {
+          "url": "https://redstagfulfillment.com/fulfillment-center-vs-warehouse/",
+          "title": "Fulfillment center vs. warehouse | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/3pl-vs-freight-forwarder/",
+          "title": "3PL vs. Freight Forwarder: Explained by Examples | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/choosing-location-fulfillment-warehouse/",
+          "title": "How the right warehouse locations improve fulfillment | Red Stag"
+        },
+        {
+          "url": "https://redstagfulfillment.com/what-makes-3pl-fulfillment-warehouse-different/",
+          "title": "What makes a 3PL fulfillment warehouse different from other warehouses? | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-for-furniture-fulfillment/",
+          "title": "4 Best 3PLs for Furniture Fulfillment [2026 Comparison]"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-appliance-fulfillment/",
+          "title": "4 Best 3PLs for Appliance Fulfillment [2026 Comparison]"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-trampoline-fulfillment/",
+          "title": "4 best 3PLs for trampoline fulfillment | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-grills-outdoor-cooking-equipment-fulfillment/",
+          "title": "4 Best 3PLs for Grills & Outdoor Cooking Equipment Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-luggage-travel-gear-fulfillment/",
+          "title": "4 Best 3PLs for Luggage and Travel Gear Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-musical-instrument-fulfillment/",
+          "title": "4 Best 3PLs for Musical Instrument Fulfillment [2025 Comparison]"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-3pls-tire-rim-fulfillment/",
+          "title": "4 Best 3PLs for Tire and Rim Fulfillment [2026 Comparison]"
+        },
+        {
+          "url": "https://redstagfulfillment.com/3pl-vs-in-house-logistics/",
+          "title": "3PL vs. in-house logistics: Which is best? | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/amazon-low-inventory-level-fee/",
+          "title": "Amazon low-inventory-level fee explained [with steps to avoid it] | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/contract-logistics-vs-3pl/",
+          "title": "Contract Logistics vs. 3PL: Key Differences, Costs & How To Choose"
+        },
+        {
+          "url": "https://redstagfulfillment.com/asset-vs-non-asset-based-3pl/",
+          "title": "Asset vs. Non-Asset-Based 3PL: Differences, Pros, Cons & How to Choose"
+        },
+        {
+          "url": "https://redstagfulfillment.com/2pl-vs-3pl/",
+          "title": "2PL vs. 3PL: What’s the difference? | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/7-pitfalls-amazon-fba/",
+          "title": "7 Pitfalls of Fulfillment by Amazon (FBA) | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/3pl-pricing-explained/",
+          "title": "3PL Pricing Guide 2026: Real Costs, Fee Breakdown & Savings"
+        },
+        {
+          "url": "https://redstagfulfillment.com/best-retail-b2b-fulfillment-companies/",
+          "title": "6 Best Retail & B2B Fulfillment Companies [2026 Comparison]"
+        },
+        {
+          "url": "https://redstagfulfillment.com/is-amazon-a-3pl/",
+          "title": "Is Amazon a 3PL? A Clear Answer for Ecommerce Brands"
+        },
+        {
+          "url": "https://redstagfulfillment.com/how-to-pick-warehouse-provider/",
+          "title": "How to pick a warehouse provider | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/what-is-cross-docking/",
+          "title": "What is Cross-Docking? Ultimate Distribution Strategy Guide"
+        },
+        {
+          "url": "https://redstagfulfillment.com/depot-vs-warehouse/",
+          "title": "Depot vs. Warehouse: Key Differences, Uses & How To Choose"
+        },
+        {
+          "url": "https://redstagfulfillment.com/fba-returns-policy/",
+          "title": "FBA returns policy information for sellers | Red Stag Fulfillment"
+        },
+        {
+          "url": "https://redstagfulfillment.com/shipping-vs-freight/",
+          "title": "Shipping vs. freight: what’s the difference? | Red Stag Fulfillment"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog posts at root-level slugs (~520)",
+      "'Best 3PLs for X' listicles",
+      "Competitor-vs comparison posts",
+      "Calculators (dim weight, AHS oversize surcharge, demand surcharge, shrinkage cost, Jan 2026 surcharge)",
+      "~100 statistic/answer pages (e.g. /how-many-3pls-are-there/, /warehousing-rates-per-square-foot-in-us/)",
+      "Programmatic state/city 3PL pages (~150)",
+      "Per-retailer 3PL pages",
+      "Case studies",
+      "Reports (State of Big, Heavy & Bulky)",
+      "Newsletter"
+    ],
+    "internal_linking_notes": "The FBA prep service page links to integration pages, case studies and a location page in body; no blog links were seen on it. Blog posts live at root so URLs don't reveal the section.",
+    "notes": "All fetched fine (Yoast sitemap_index: post, page, testimonial, local sitemaps).",
+    "fetched_at": "2026-11-28"
+  },
+  {
+    "domain": "shiphero.com",
+    "business_model": "SaaS warehouse management system (WMS) for ecommerce brands running their own warehouses and for 3PLs; this sitemap shows software, not an outsourced fulfillment service.",
+    "main_services": [
+      "Warehouse management software (WMS)",
+      "WMS for 3PLs (multi-client, 3PL billing, client portal)",
+      "Order management",
+      "Inventory management",
+      "Returns management software",
+      "Pick/pack/receive-to-light hardware",
+      "B2B fulfillment via SPS Commerce integration",
+      "Work orders (kitting)",
+      "Rate shopping / shipping",
+      "Professional services & implementation"
+    ],
+    "target_customers": [
+      "3PL warehouse operators",
+      "Ecommerce brands with in-house warehouses",
+      "NetSuite users"
+    ],
+    "industry_focus": [
+      "not found (no industry pages in sitemap)"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://shiphero.com/warehouse-management-software",
+        "title_or_topic": "Warehouse Management Software for Brands & 3PLs | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/warehouse-management-software-for-3pls",
+        "title_or_topic": "3PL WMS: Multi-Client Inventory & Billing | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/order-management",
+        "title_or_topic": "Order Management Software | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/pick-and-pack",
+        "title_or_topic": "Pick and Pack Software: Double Your Picks Per Shift | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/software/returns-management",
+        "title_or_topic": "Returns Management | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/software/inventory",
+        "title_or_topic": "Inventory Management Software for 3PLs & Brands | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/software/sps-commerce-b2b-fulfillment",
+        "title_or_topic": "B2B Wholesale Fulfillment | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/software-features/3pl-billing",
+        "title_or_topic": "3PL Billing Software: Automated Client Billing | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/software-features/work-orders",
+        "title_or_topic": "3PL work orders and value-added services | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/software-features/picking-methods",
+        "title_or_topic": "Batch, Wave, Bulk Ship and DirectPack Picking | ShipHero WMS",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/wms-for-netsuite",
+        "title_or_topic": "ShipHero WMS Built for Oracle NetSuite | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/pick-to-light",
+        "title_or_topic": "Pick-to-Light | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/professional-services",
+        "title_or_topic": "Professional Services | ShipHero",
+        "page_type": "service"
+      },
+      {
+        "url": "https://shiphero.com/pricing",
+        "title_or_topic": "WMS Pricing | Plans Start at $15,000/Year | ShipHero",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://shiphero.com/compare",
+        "title_or_topic": "WMS Comparisons: ShipHero vs Other Platforms | ShipHero",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://shiphero.com/compare/shiphero-vs-extensiv",
+        "title_or_topic": "ShipHero vs Extensiv: 2026 WMS Comparison for 3PLs",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://shiphero.com/compare/shiphero-vs-packiyo",
+        "title_or_topic": "ShipHero vs Packiyo: 2026 WMS Comparison for 3PLs",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://shiphero.com/integrations",
+        "title_or_topic": "Integrations | ShipHero",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://shiphero.com/integrations/shopify",
+        "title_or_topic": "Shopify WMS Integration: Inventory & Order Sync | ShipHero",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://shiphero.com/integrations/amazon",
+        "title_or_topic": "Amazon | ShipHero",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://shiphero.com/integrations/walmart",
+        "title_or_topic": "Walmart | ShipHero",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://shiphero.com/integrations/sps-commerce",
+        "title_or_topic": "SPS Commerce | ShipHero",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://shiphero.com/integrations/tiktok",
+        "title_or_topic": "TikTok Shop | ShipHero",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://shiphero.com/case-studies",
+        "title_or_topic": "Case Studies | ShipHero",
+        "page_type": "resource"
+      },
+      {
+        "url": "https://shiphero.com/academy",
+        "title_or_topic": "ShipHero Academy: Free Warehouse Team Training | ShipHero",
+        "page_type": "resource"
+      }
+    ],
+    "has_page": {
+      "pricing": "https://shiphero.com/pricing",
+      "integrations": "https://shiphero.com/integrations",
+      "locations": "not found",
+      "industries": "not found",
+      "comparison_or_alternatives": "https://shiphero.com/compare (shiphero-vs-extensiv, shiphero-vs-packiyo)",
+      "amazon_fba_prep": "not found (Amazon integration only: https://shiphero.com/integrations/amazon)",
+      "b2b_retail_edi": "https://shiphero.com/software/sps-commerce-b2b-fulfillment",
+      "returns": "https://shiphero.com/software/returns-management",
+      "kitting": "https://shiphero.com/software-features/work-orders (work orders; no dedicated kitting service page)",
+      "cross_docking": "not found",
+      "subscription_box": "not found",
+      "shopify": "https://shiphero.com/integrations/shopify",
+      "cost_calculator": "not found",
+      "b2b_wholesale": "https://shiphero.com/software/sps-commerce-b2b-fulfillment"
+    },
+    "blog": {
+      "blog_root_url": "https://shiphero.com/blog",
+      "blog_categories": [
+        "3PL warehouse management",
+        "Warehouse operations",
+        "WMS"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://www.shiphero.com/blog/amazon-fba-vs-fbm",
+          "title": "Shipping Methods Explained: FBA & FBM Made Simple"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/how-to-choose-the-best-3pl-consultants",
+          "title": "How to Choose the Best 3PL Consultants"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/top-10-best-3pl-for-small-business-third-party-logistics-shiphero",
+          "title": "Top 10 Best 3PL for Small Business (third-party logistics) | ShipHero"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/what-is-a-3pl-system-third-party-logistics-definition-and-process",
+          "title": "What Is 3PL? A Guide to Understand Third Party Logistics Providers"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-amazon-sellers",
+          "title": "Top 10 best 3PL for Amazon Sellers"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/how-to-choose-a-3pl",
+          "title": "How to Choose a 3PL That's Right for You"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/inventory-management-vs-warehouse-management",
+          "title": "Inventory Management vs. Warehouse Management: What is the Difference?"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/2pl-vs-3pl-vs-4pl",
+          "title": "What Is the Difference Between 2PL, 3PL and 4PL?"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/3pl-vs-4pl-an-in-depth-look-at-3pls-4pls",
+          "title": "3PL vs. 4PL: An In-Depth Look at 3PLs & 4PLs"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/3pl-vs-4pl-logistics-whats-the-difference",
+          "title": "3PL vs 4PL Logistics: What's the Difference?"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-fulfillment-companies",
+          "title": "Top 10 Best 3PL Fulfillment Companies"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-fulfillment-etsy",
+          "title": "Top 10 Best 3PL for Etsy (third-party logistics) | ShipHero"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/calculating-shipping-costs-calculators-discounts-more",
+          "title": "Calculating Shipping Costs: Calculators, Discounts & More"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/choose-canadian-3pl",
+          "title": "Should You Use a Canadian 3PL?"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/choosing-3pl-software",
+          "title": "The Crucial Elements in Selecting 3PL Software"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/linnworks-alternative-which-one-should-i-choose-shiphero",
+          "title": "Compare ShipHero vs. Linnworks | Which eCommerce Solution Is Best for Your Business?"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/picking-in-a-warehouse-what-is-order-picking",
+          "title": "Picking in a Warehouse: What is Order Picking?"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/shipheros-guide-to-3pls-third-party-logistics",
+          "title": "ShipHero’s Guide to 3PLs (Third-Party Logistics)"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/what-is-warehouse-automation-types-benefits-best-practices",
+          "title": "What is Warehouse Automation? Types, Benefits & Best Practices"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/what-you-need-to-consider-when-choosing-a-3pl-software",
+          "title": "The 6 Things to Consider When Choosing 3PL Software"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/3pl-pricing-template",
+          "title": "Understanding the 3PL Pricing Template + Free Download"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/3pl-warehouse-contract-template",
+          "title": "Understanding the 3PL Warehouse Contract Template + Free Samples"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-amazon-order-fulfillment-companies",
+          "title": "Top 10 Best Order Fulfillment for Amazon"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/how-to-compete-with-amazon-shipping-and-win-our-tips-featured-on-startup-nation",
+          "title": "How To Compete with Amazon Shipping (and Win) - our tips featured on Startup Nation"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/optimizing-kitting-strategies-for-peak-season-warehouse-operations",
+          "title": "Optimizing Kitting Strategies for Peak Season | Warehouse Operations"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/shiphero-pick-and-pack-guide-for-warehouses",
+          "title": "ShipHero: Pick and Pack Guide for Warehouses"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/shipheros-guide-to-picking-packing-in-an-ecommerce-warehouse",
+          "title": "ShipHero’s Guide to Picking &amp; Packing in an eCommerce Warehouse"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/what-are-3pl-warehouse-automation-solutions",
+          "title": "What are 3PL Warehouse Automation Solutions?"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/what-is-expedited-shipping-and-how-long-does-it-take",
+          "title": "Understanding Expedited Shipping"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-companies-ecommerce",
+          "title": "Top 10 Best 3PL Companies for eCommerce"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-consumer-electronics",
+          "title": "Top 10 Best 3PL for Consumer Electronics (third-party logistics) | ShipHero"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-ebay",
+          "title": "Top 10 Best 3PL for eBay (third-party logistics) | ShipHero"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-services-auto-parts",
+          "title": "Top 10 Best 3PL for Auto Parts (third-party logistics) | ShipHero"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-shopify",
+          "title": "Top 10 Best 3PL for Shopify (third-party logistics)"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-wms",
+          "title": "Top 5 Best 3PL WMS Software"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/best-3pl-woocommerce",
+          "title": "Top 10 Best 3PL for WooCommerce (third-party logistics) | ShipHero"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/how-to-offer-expedited-shipping-to-your-customers",
+          "title": "How To Offer Expedited Shipping To Your Customers"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/how-to-optimize-your-warehouse-layout-for-order-fulfillment",
+          "title": "How To Optimize Your Warehouse Layout For Order Fulfillment"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/inventory-control-vs-inventory-management",
+          "title": "Inventory Control vs Inventory Management: Key Comparisons"
+        },
+        {
+          "url": "https://www.shiphero.com/blog/inventory-management-3pl",
+          "title": "Inventory Management + 3PL: What is a 3PL Inventory System?"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog (~390 posts)",
+      "Videos (~90)",
+      "Case studies",
+      "Comparison pages",
+      "ShipHero Academy",
+      "Feature/documentation pages",
+      "Newsroom",
+      "G2 reports"
+    ],
+    "internal_linking_notes": "The WMS-for-3PLs page body linked only to the case studies index; no blog links seen in server-rendered body.",
+    "notes": "Fetched fine. Sitemap (shiphero.com/sitemap.xml) is WMS-focused; no outsourced fulfillment service pages found, so it competes with us mainly on informational 3PL/warehouse keywords, not as a 3PL.",
+    "fetched_at": "2026-11-28"
+  },
+  {
+    "domain": "flexport.com",
+    "business_model": "Global freight forwarder and supply chain platform (ocean, air, trucking, customs) that also sells ecommerce/B2B fulfillment, a warehouse network, Amazon/Walmart prep & replenishment and parcel.",
+    "main_services": [
+      "Ocean, air, LCL freight & trucking",
+      "Customs brokerage, duty drawback, tariff tools",
+      "Ecommerce fulfillment",
+      "B2B fulfillment",
+      "Warehouse network",
+      "Prep (marketplace prep)",
+      "Replenishment (Amazon/marketplace)",
+      "Returns",
+      "Parcel",
+      "Walmart fulfillment",
+      "Order management",
+      "Trade finance (Capital), cargo insurance"
+    ],
+    "target_customers": [
+      "Importers and growing brands",
+      "Marketplace sellers (Amazon/Walmart)",
+      "Enterprise & multinationals",
+      "Wholesale distributors",
+      "Nonprofits"
+    ],
+    "industry_focus": [
+      "Automotive",
+      "Beauty",
+      "Consumer electronics / electronics",
+      "Data center, energy, semiconductor",
+      "Fashion & apparel, footwear",
+      "Furniture & home",
+      "Pharmaceutical",
+      "Toys & games"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://www.flexport.com/products/ecommerce-fulfillment/",
+        "title_or_topic": "eCommerce Order Fulfillment Services | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/b2b-fulfillment/",
+        "title_or_topic": "Flexport B2B Fulfillment | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/warehouse-network/",
+        "title_or_topic": "Fulfillment & Warehouse Network | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/prep/",
+        "title_or_topic": "Flexport Prep | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/replenishment/",
+        "title_or_topic": "AI Inventory Replenishment Software | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/returns/",
+        "title_or_topic": "Returns Management | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/parcel/",
+        "title_or_topic": "Parcel | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/walmart/",
+        "title_or_topic": "Walmart Order Fulfillment | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/order-management/",
+        "title_or_topic": "Order Management | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/ocean-freight/",
+        "title_or_topic": "Ocean Freight Forwarding | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/air-freight/",
+        "title_or_topic": "Air Freight Forwarding & Air Cargo Shipping | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/trucking/",
+        "title_or_topic": "Drayage & FTL Trucking Services | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/customs/",
+        "title_or_topic": "Customs Brokerage & Import Clearance Services | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/less-than-container/",
+        "title_or_topic": "LCL Freight Shipping | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/duty-drawback/",
+        "title_or_topic": "Refunds on Import-Export Duties | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/products/capital/",
+        "title_or_topic": "Trade Financing & Working Capital | Flexport Capital | Flexport",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.flexport.com/solutions/e-commerce-fulfillment/",
+        "title_or_topic": "E-Commerce Fulfillment | Flexport",
+        "page_type": "solution"
+      },
+      {
+        "url": "https://www.flexport.com/solutions/marketplace-sellers/",
+        "title_or_topic": "Fulfillment for Amazon, Walmart & Marketplace Sellers | Flexport",
+        "page_type": "solution"
+      },
+      {
+        "url": "https://www.flexport.com/solutions/unlock-retail-channels/",
+        "title_or_topic": "Unlock Retail Channels | Flexport",
+        "page_type": "solution"
+      },
+      {
+        "url": "https://www.flexport.com/solutions/wholesale-distributors/",
+        "title_or_topic": "Wholesale Distributor Logistics Solutions | Flexport",
+        "page_type": "solution"
+      },
+      {
+        "url": "https://www.flexport.com/solutions/streamline-returns/",
+        "title_or_topic": "Streamline Returns | Flexport",
+        "page_type": "solution"
+      },
+      {
+        "url": "https://www.flexport.com/solutions/growing-brands/",
+        "title_or_topic": "Fulfillment and Financing for Growing Brands | Flexport",
+        "page_type": "solution"
+      },
+      {
+        "url": "https://www.flexport.com/solutions/enterprise/",
+        "title_or_topic": "Total control for global supply chains | Flexport",
+        "page_type": "solution"
+      },
+      {
+        "url": "https://www.flexport.com/industry/",
+        "title_or_topic": "Industries | Flexport",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.flexport.com/industry/beauty-logistics/",
+        "title_or_topic": "Beauty & Personal Care Logistics | Flexport",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.flexport.com/industry/fashion-apparel-logistics/",
+        "title_or_topic": "Fashion & Apparel Logistics | Flexport",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.flexport.com/industry/consumer-electronics-logistics/",
+        "title_or_topic": "Consumer Electronics Logistics | Flexport",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.flexport.com/industry/furniture-home-logistics/",
+        "title_or_topic": "Global logistics built for home and furniture brands | Flexport",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.flexport.com/tariff-sim/",
+        "title_or_topic": "Flexport Tariff Simulator: Estimate Your Import Duties | Flexport",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://www.flexport.com/glossary/",
+        "title_or_topic": "Freight & Logistics Glossary | Flexport",
+        "page_type": "resource"
+      }
+    ],
+    "has_page": {
+      "pricing": "not found (no public pricing page; tutorial https://www.flexport.com/resources/product-tutorials/get-instant-pricing-and-booking/)",
+      "integrations": "not found (only NetSuite/TikTok Shop tutorials under /resources/product-tutorials/)",
+      "locations": "not found",
+      "industries": "https://www.flexport.com/industry/",
+      "comparison_or_alternatives": "not found",
+      "amazon_fba_prep": "https://www.flexport.com/products/prep/",
+      "b2b_retail_edi": "https://www.flexport.com/products/b2b-fulfillment/",
+      "returns": "https://www.flexport.com/products/returns/",
+      "kitting": "not found",
+      "cross_docking": "not found",
+      "subscription_box": "not found",
+      "shopify": "not found",
+      "cost_calculator": "https://www.flexport.com/tariff-sim/ (tariff simulator; no fulfillment cost calculator)",
+      "b2b_wholesale": "https://www.flexport.com/solutions/wholesale-distributors/"
+    },
+    "blog": {
+      "blog_root_url": "https://www.flexport.com/blog/",
+      "blog_categories": [
+        "AI technology",
+        "Company news",
+        "Customs compliance",
+        "Data visibility",
+        "Disruption events",
+        "Economic outlook",
+        "Flexport.org",
+        "Fulfillment",
+        "Market updates",
+        "Peak season",
+        "RFP season",
+        "Risk management",
+        "Sustainability",
+        "Trade policy"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://www.flexport.com/blog/your-guide-to-shipping-with-fulfillment-by-amazon-fba/",
+          "title": "Your Guide to Shipping With Fulfillment by Amazon (FBA) | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/6-things-to-consider-when-choosing-amazon-repricer-software/",
+          "title": "6 Things To Consider When Choosing Amazon Repricer Software | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/5-unique-inventory-prep-services-only-offered-by-a-3pl/",
+          "title": "5 Unique Inventory Prep Services Only Offered by a 3PL | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/calculating-the-cost-of-ebay-fulfillment/",
+          "title": "Calculating the Cost of eBay Fulfillment | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/short-vs-quick-comparing-u-s-coastal-port-performance/",
+          "title": "Short vs. Quick - Comparing U.S. Coastal Port Performance | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/amazon-uk-how-sellers-should-prepare-for-the-brexit-deadline/",
+          "title": "Amazon UK: How Sellers Should Prepare for the Brexit Deadline | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/domestic-vs-international-shipping-which-carrier-to-use-and-why/",
+          "title": "Domestic vs International Shipping: Which Carrier To Use and Why | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/four-capabilities-to-look-for-when-choosing-a-returns-management-solution/",
+          "title": "Four Capabilities To Look for When Choosing a Returns Management Solution | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/how-partnering-with-a-3pl-can-make-the-returns-process-easier/",
+          "title": "How Partnering With a 3PL Can Make the Returns Process Easier | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/what-is-kitting-and-why-is-it-important/",
+          "title": "What Is Kitting and Why Is It Important for Brands Selling in the Home Category? | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/amazon-inventory-performance-index/",
+          "title": "What Is the Amazon Inventory Performance Index (IPI) And How Can You Improve It? | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/breaking-down-the-ustrs-chinese-vessel-fees-costs-exemptions-and-strategic/",
+          "title": "Breaking Down the USTR’s Chinese Vessel Fees: Costs, Exemptions, and Strategic Moves | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/hassle-free-prep-services-for-sales-ready-inventory/",
+          "title": "Hassle-Free Prep Services for Sales-Ready Inventory | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/how-to-enable-international-shipping-for-fulfillment-orders/",
+          "title": "How To Enable International Shipping for Fulfillment Orders in Flexport’s Seller Portal | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/integrating-shipping-data-boosts-erp-systems-with-visibility-and-cost/",
+          "title": "Integrating Shipping Data Boosts ERP Systems with Visibility and Cost Savings | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/questions-for-a-3pl-fulfillment-provider/",
+          "title": "5 Key Questions To Ask When Choosing a 3PL Fulfillment Provider | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/the-cost-of-poor-visibility-to-supply-chain-and-inventory-management/",
+          "title": "The Cost of Poor Visibility to Supply Chain and Inventory Management | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/the-lasting-impact-of-the-red-sea-diversions-on-shipping-costs/",
+          "title": "The Lasting Impact of the Red Sea Diversions on Shipping Costs | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/what-is-amazon-a-content-heres-everything-you-need-to-know/",
+          "title": "What Is Amazon A+ Content? Here’s Everything You Need To Know | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/what-is-the-amazon-brand-registry-and-how-does-it-work/",
+          "title": "What Is the Amazon Brand Registry and How Does It Work? | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/what-you-need-to-know-about-fixed-fee-business-loans-and-their-hidden-costs/",
+          "title": "What You Need to Know About Fixed Fee Business Loans and Their Hidden Costs | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/brexits-coming-fast-how-to-think-ahead-to-prepare-your-business/",
+          "title": "Brexit’s Coming Fast: How to Think Ahead to Prepare Your Business | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/determining-the-best-inventory-storage-solution-for-your-business/",
+          "title": "Determining the Best Inventory Storage Solution for Your Business | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/dunnage-for-ecommerce-orders-when-to-use-it-and-how-to-reduce-costs/",
+          "title": "Dunnage for Ecommerce Orders: When To Use It and How To Reduce Costs | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/eu-trade-changes-how-to-prepare-for-a-significant-change-to-dutch-exports/",
+          "title": "EU Trade Changes: How to Prepare for a Significant Change to Dutch Exports | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/everything-you-need-to-know-about-outsourcing-fulfillment-part-1/",
+          "title": "Everything You Need to Know About Outsourcing Fulfillment, Part 1 | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/everything-you-need-to-know-about-outsourcing-fulfillment-part-2/",
+          "title": "Everything You Need to Know About Outsourcing Fulfillment, Part 2 | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/everything-you-need-to-know-about-outsourcing-fulfillment-part-3/",
+          "title": "Everything You Need to Know About Outsourcing Fulfillment, Part 3 | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/flexport-cross-docking-sites/",
+          "title": "The Newest Nodes in the Flexport Network: Cross-Docking Sites in Hong Kong & Los Angeles | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/how-to-appeal-an-amazon-seller-suspension/",
+          "title": "How to Appeal an Amazon Seller Suspension | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/how-to-prepare-for-cpsc-electronic-filing-and-data-compliance-changes/",
+          "title": "How to Prepare for CPSC Electronic Filing and Data Compliance Changes | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/how-to-run-amazon-ppc-campaign/",
+          "title": "How to start, run, and manage a PPC campaign after an Amazon product launch | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/keeping-up-with-modern-supply-chains-how-tom-gould-and-coac-are-prepping-u-s/",
+          "title": "Keeping Up With Modern Supply Chains - How Tom Gould & COAC Are Prepping U.S. Customs for the Future | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/more-discounts-more-shipping-apparel-inventory-strategies/",
+          "title": "More Discounts, More Shipping - Apparel Inventory Strategies | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/ocean-vs-air-freight-which-is-right-for-you/",
+          "title": "Ocean vs. Air Freight: Which is right for you? | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/peak-season-inventory-removals-and-storage-fees/",
+          "title": "Adjustments to Flexport’s Inventory Removal Services and Storage Fees During Peak Season 2023 | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/amazon-ocean-freight-forwarder/",
+          "title": "Introducing Ocean Freight by Amazon: Ecommerce Giant Has Registered to Provide Ocean Freight Services | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/celebrating-one-year-of-fulfillment-flexports-vision-for-building-the-best/",
+          "title": "Celebrating One Year of Fulfillment: Flexport’s Vision for Building the Best End-to-End Logistics Solution | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/cost-air-guide-air-freight-rates-reduce/",
+          "title": "The Cost of Air: Your Guide to Airfreight Rates & How to Reduce Them | Flexport"
+        },
+        {
+          "url": "https://www.flexport.com/blog/how-to-dodge-shipping-delays-while-ocean-and-inland-struggle-with-speed/",
+          "title": "How to Dodge Shipping Delays While Ocean and Inland Struggle with Speed | Flexport"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog (~1,000)",
+      "Weekly global logistics updates (~490)",
+      "Glossary (~240 terms)",
+      "Help center articles",
+      "Webinars (~180)",
+      "Videos",
+      "eGuides",
+      "FlexU learning articles",
+      "Customer stories",
+      "Product tutorials",
+      "Tariff simulator tool",
+      "RFP / peak-season hubs"
+    ],
+    "internal_linking_notes": "The ecommerce fulfillment product page links to 4 blog posts (peak-season/BFCM content) in body; industry pages are separate from fulfillment pages.",
+    "notes": "Fetched fine via robots -> sitemap-index.xml (sitemap-0.xml plus /data/ sitemaps not analysed). Fulfillment is a small part of the site; most content is freight/customs/trade.",
+    "fetched_at": "2026-11-28"
+  },
+  {
+    "domain": "stord.com (www.ware2go.co redirects here)",
+    "business_model": "Ware2Go's domain now 302-redirects to Stord, an omnichannel fulfillment, warehousing and transportation provider that bundles its own OMS/WMS and consumer-experience software, sold to DTC and B2B brands.",
+    "main_services": [
+      "Omnichannel (B2B/B2C) fulfillment",
+      "Warehousing network",
+      "Returns",
+      "Freight, parcel, drayage, transportation, retail delivery consolidation",
+      "Warehouse management system",
+      "Order management system (routing, multichannel inventory)",
+      "Inventory planning",
+      "Consumer experience (delivery dates, post-purchase)",
+      "Subscriptions",
+      "Shipment protection"
+    ],
+    "target_customers": [
+      "DTC brands",
+      "B2B / wholesale brands",
+      "Mid-market and enterprise consumer brands"
+    ],
+    "industry_focus": [
+      "Apparel & accessories",
+      "Health & beauty",
+      "Nutrition & supplements",
+      "CPG",
+      "Food & beverage",
+      "Pet supplies",
+      "Health"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://www.stord.com/fulfillment",
+        "title_or_topic": "Order Fulfillment Services - B2B, B2C, Ecommerce | Stord",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/returns",
+        "title_or_topic": "Easy Returns for Consumers and Brands | Stord Returns",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/freight",
+        "title_or_topic": "Reliable LTL Freight & Drayage Services | Stord Transportation",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/parcel",
+        "title_or_topic": "Scalable Transportation & Freight Shipping Services | Stord",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/drayage",
+        "title_or_topic": "Dependable Drayage & Transloading | Stord Transportation",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/transportation",
+        "title_or_topic": "Seamless Last-Mile Solutions | Stord Transportation",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/transportation/retail-delivery-consolidation",
+        "title_or_topic": "Retail Delivery Consolidation | Stord",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/warehouse-management-system",
+        "title_or_topic": "(no server-rendered title; topic from URL) warehouse management system",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/order-management-system",
+        "title_or_topic": "(no server-rendered title; topic from URL) order management system",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/order-management-system/multichannel-inventory",
+        "title_or_topic": "OMS: Multichannel Inventory Management | Stord",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/inventory-planning",
+        "title_or_topic": "Inventory Planning | Stord",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/consumer-experience",
+        "title_or_topic": "Consumer Experience | Stord",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/subscriptions",
+        "title_or_topic": "Subscription Software & Fulfillment | Stord",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/shipment-protection",
+        "title_or_topic": "Protect Your Orders and Consumer Experience | Stord Shipment Protection",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.stord.com/pricing",
+        "title_or_topic": "Stord Pricing: Why We're Not the Cheapest | Stord",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://www.stord.com/integrations",
+        "title_or_topic": "Stord | Integrations",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.stord.com/locations",
+        "title_or_topic": "Stord | Locations",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.stord.com/industries/b2b",
+        "title_or_topic": "(no server-rendered title; topic from URL) b2b",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.stord.com/industries/dtc",
+        "title_or_topic": "(no server-rendered title; topic from URL) dtc",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.stord.com/categories/health-and-beauty",
+        "title_or_topic": "(no server-rendered title; topic from URL) health and beauty",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.stord.com/categories/apparel-and-accessories",
+        "title_or_topic": "(no server-rendered title; topic from URL) apparel and accessories",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.stord.com/categories/nutrition-and-supplements",
+        "title_or_topic": "(no server-rendered title; topic from URL) nutrition and supplements",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://stord.com/getstord/stord_vs_3PL",
+        "title_or_topic": "Stord vs 3PL",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://stord.com/getstord/ultimate-3PL-checklist",
+        "title_or_topic": "The Ultimate 3PL Partner Checklist",
+        "page_type": "resource"
+      }
+    ],
+    "has_page": {
+      "pricing": "https://www.stord.com/pricing",
+      "integrations": "https://www.stord.com/integrations",
+      "locations": "https://www.stord.com/locations",
+      "industries": "https://www.stord.com/industries/b2b (linked from homepage nav; also /categories/* pages)",
+      "comparison_or_alternatives": "https://stord.com/getstord/stord_vs_3PL (gated offer page)",
+      "amazon_fba_prep": "not found",
+      "b2b_retail_edi": "https://www.stord.com/industries/b2b",
+      "returns": "https://www.stord.com/returns",
+      "kitting": "not found",
+      "cross_docking": "not found",
+      "subscription_box": "https://www.stord.com/subscriptions",
+      "shopify": "not found (no dedicated Shopify page in sitemap)",
+      "cost_calculator": "not found",
+      "b2b_wholesale": "https://www.stord.com/industries/b2b"
+    },
+    "blog": {
+      "blog_root_url": "https://www.stord.com/blog",
+      "blog_categories": [
+        "not found (no category URLs in sitemap)"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://stord.com/blog/cross-border-shipping-vs-local-fulfillment",
+          "title": "When to Switch from Cross-Border Shipping to Local Fulfillment"
+        },
+        {
+          "url": "https://stord.com/blog/how-to-scale-subscription-brand-fulfillment",
+          "title": "How to Scale Your Brand with Subscription Fulfillment"
+        },
+        {
+          "url": "https://stord.com/blog/prevent-subscription-churn-with-fulfillment",
+          "title": "Keep the Subscribers You’re Quietly Losing"
+        },
+        {
+          "url": "https://stord.com/blog/the-right-b2b-fulfillment-provider-for-your-business",
+          "title": "How to Choose the Right B2B Fulfillment Provider for Your Business"
+        },
+        {
+          "url": "https://stord.com/blog/how-to-prepare-your-brand-for-peak-success",
+          "title": "How to Prepare Your Brand for Peak Success"
+        },
+        {
+          "url": "https://stord.com/blog/best-apparel-fulfillment-practices",
+          "title": "Best Apparel Fulfillment Practices for DTC E-commerce Brands"
+        },
+        {
+          "url": "https://stord.com/blog/when-and-how-to-start-shipping-internationally-for-dtc-brands",
+          "title": "When and How to Start Shipping Internationally for DTC Brands"
+        },
+        {
+          "url": "https://stord.com/blog/how-to-prevent-returns-fraud",
+          "title": "Prevent Returns Fraud With Robust Tracking and Verification"
+        },
+        {
+          "url": "https://stord.com/blog/economics-of-kitting",
+          "title": "The Art and Economics of Kitting Your Way to Success"
+        },
+        {
+          "url": "https://stord.com/blog/kitting-process-key-components-and-considerations",
+          "title": "Understanding the Kitting Process: Key Components and Considerations for the Holidays and Everyday"
+        },
+        {
+          "url": "https://stord.com/blog/preparing-your-brand-for-any-disruption",
+          "title": "Preparing Your Brand for Any Disruption and Managing the Butterfly Effect"
+        },
+        {
+          "url": "https://stord.com/blog/ai-in-warehouse-operations",
+          "title": "Harnessing AI-Powered Efficiencies to Supercharge Warehouse Operations"
+        },
+        {
+          "url": "https://stord.com/blog/end-of-de-minimis-section321-how-brands-can-prepare",
+          "title": "The End of De Minimis - How Brands Can Prepare for the New Era of Global Fulfillment"
+        },
+        {
+          "url": "https://stord.com/blog/smart-ways-to-cut-supply-chain-costs",
+          "title": "Eight Smart Ways To Cut Costs from Your Supply Chain"
+        },
+        {
+          "url": "https://stord.com/blog/wms-subscription-business",
+          "title": "How a Warehouse Management System Can Power Your Subscription Business [Video]"
+        },
+        {
+          "url": "https://stord.com/blog/OMS-Expensive-Parcel-Costs",
+          "title": "How to Cure Your Expensive Parcel Costs [Video]"
+        },
+        {
+          "url": "https://stord.com/blog/stord-one-warehouse-in-action",
+          "title": "Stord One Warehouse in Action [Video]"
+        },
+        {
+          "url": "https://stord.com/blog/snackpass-drives-warehouse-efficiency",
+          "title": "How Snackpass Drives Warehouse Efficiency [Video]"
+        },
+        {
+          "url": "https://stord.com/blog/a-guide-to-ecommerce-returns-management",
+          "title": "A Guide to E-commerce Returns Management"
+        },
+        {
+          "url": "https://stord.com/blog/the-subtle-art-of-shipping-a-box",
+          "title": "The Subtle Art of Shipping a Box: Redefining Fulfillment"
+        },
+        {
+          "url": "https://stord.com/blog/cold-chain-storage-delivery-best-practices",
+          "title": "Cold Chain, Storage & Delivery Best Practices For Supplement Fulfillment"
+        },
+        {
+          "url": "https://stord.com/blog/free-shipping-improves-conversion",
+          "title": "Free Shipping as a Powerful Conversion Tool"
+        },
+        {
+          "url": "https://stord.com/blog/stord-returns-update",
+          "title": "Stord Returns: Optimized Reverse Logistics Product Update"
+        },
+        {
+          "url": "https://stord.com/blog/backorders-and-out-of-stock-inventory",
+          "title": "Mastering Order Management: Backorders & Out-of-Stock Inventory [Video]"
+        },
+        {
+          "url": "https://stord.com/blog/thrive-in-ecommerce-volatility-with-fulfillment",
+          "title": "Engineering Fulfillment to Thrive in E-Commerce Volatility"
+        },
+        {
+          "url": "https://stord.com/blog/how-to-expand-from-the-EU-and-UK-to-the-US-part-1",
+          "title": "What EU and UK Brands Need to Know Before Launching in the US"
+        },
+        {
+          "url": "https://stord.com/blog/how-to-expand-from-the-EU-and-UK-to-the-US-part-2",
+          "title": "The Operational Fix Every EU and UK Brand Needs Before Expanding to the US"
+        },
+        {
+          "url": "https://stord.com/blog/onboarding-for-fulfillment-success",
+          "title": "Why Onboarding is the Foundation of Fulfillment Success"
+        },
+        {
+          "url": "https://stord.com/blog/is-your-packaging-hurting-conversions",
+          "title": "Is Your Packaging Hurting Conversions?"
+        },
+        {
+          "url": "https://stord.com/blog/when-to-move-to-multinode-fulfillment",
+          "title": "When to Move to a Multinode Fulfillment Operation"
+        },
+        {
+          "url": "https://stord.com/blog/outgrown-your-inhouse-fulfillment",
+          "title": "Signs You’ve Outgrown In-House Fulfillment and Need a 3PL"
+        },
+        {
+          "url": "https://stord.com/blog/post-de-minimis-cross-border-transshiping-local-fulfillment",
+          "title": "The Post De Minimis World: Insights and Strategies for Cross-Border, Transshipping, & Local Fulfillment"
+        },
+        {
+          "url": "https://stord.com/blog/the-cloud-supply-chain-what-it-is-and-how-to-connect-to-it",
+          "title": "The Cloud Supply Chain: What It Is and How to Connect to It"
+        },
+        {
+          "url": "https://stord.com/blog/visit-your-ecommerce-fulfillment-partner",
+          "title": "The Hidden Benefits of Visiting Your DTC Fulfillment Partner (Or Perspective Partner)"
+        },
+        {
+          "url": "https://stord.com/blog/wms-pack-station-efficiency",
+          "title": "What To Look For in Your Next WMS: Pack Station Efficiency [Video]"
+        },
+        {
+          "url": "https://stord.com/blog/freight-market-update-august-2024",
+          "title": "Freight Market Update: August 2024"
+        },
+        {
+          "url": "https://stord.com/blog/freight-market-update-july-2024",
+          "title": "Freight Market Update: July 2024"
+        },
+        {
+          "url": "https://stord.com/blog/freight-market-update-june-2024",
+          "title": "Freight Market Update: June 2024"
+        },
+        {
+          "url": "https://stord.com/blog/how-us-ecommerce-brands-can-expand-into-europe",
+          "title": "Why American E-Commerce Brands Fail in Europe"
+        },
+        {
+          "url": "https://stord.com/blog/increase-aov-and-loyalty-with-personalized-inserts",
+          "title": "Your Best Marketing Channel Is Sitting Inside The Box"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog (~100)",
+      "Case studies",
+      "Reports (State of AI 2026, peak performance, BFCM tracker, mystery-shopping reports)",
+      "Podcast",
+      "Gated guides via /getstord/ (e.g. Ultimate 3PL checklist)",
+      "Seasonal hubs (BFCM guide, de minimis guide)",
+      "Keynotes",
+      "Newsroom"
+    ],
+    "internal_linking_notes": "Pages are largely client-rendered; the server HTML of /fulfillment showed no body links to blog or industry pages, so linking could not be assessed.",
+    "notes": "www.ware2go.co returns 302 -> stord.com -> www.stord.com; ware2go has no sitemap of its own (its /sitemap.xml returns the Stord homepage HTML). Stord robots.txt sets Content-Signal ai-input=no; only URLs/titles/headings were recorded. Several Stord pages returned no <title> in server HTML (topics taken from URL). /foreign-trade-zone is listed in sitemap but returned 404.",
+    "fetched_at": "2026-11-28"
+  },
+  {
+    "domain": "shipnetwork.com",
+    "business_model": "Owned-warehouse US ecommerce 3PL (multi-node network incl. Reno, Atlanta, Las Vegas, Salt Lake City, Anaheim) with its own carrier/shipping product (KNCT) and SmartSuite software, quote-based pricing.",
+    "main_services": [
+      "Ecommerce order fulfillment",
+      "Distributed (multi-warehouse) fulfillment",
+      "Kitting",
+      "Returns management",
+      "Subscription box fulfillment",
+      "Ecommerce freight",
+      "EDI / retail fulfillment",
+      "Fulfillment by Amazon support",
+      "Inventory management & lot tracking",
+      "Hazmat & temperature-controlled",
+      "International (DDU/DDP) shipping via KNCT",
+      "Foreign trade zone",
+      "Enterprise fulfillment"
+    ],
+    "target_customers": [
+      "Fast-growing ecommerce brands",
+      "Subscription box companies",
+      "Influencer brands",
+      "Enterprise brands"
+    ],
+    "industry_focus": [
+      "Apparel & accessories",
+      "Beauty & personal care",
+      "Electronics",
+      "Health & nutrition",
+      "Toys & games",
+      "Pet products",
+      "Sports & outdoors",
+      "Home & garden",
+      "Food & beverage",
+      "Influencer brands",
+      "Subscription boxes",
+      "Automotive accessories"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://www.shipnetwork.com/3pl-services",
+        "title_or_topic": "3PL Fulfillment Services for eCommerce Brands | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/services/order-fulfillment",
+        "title_or_topic": "Order Fulfillment Services for Ecommerce | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/services/kitting",
+        "title_or_topic": "Product Kitting for Ecommerce SKUs",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/services/return-management",
+        "title_or_topic": "Returns Management Services for eCommerce",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/services/subscription-boxes",
+        "title_or_topic": "Subscription Box Fulfillment for Ecommerce",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/services/distributed-fulfillment",
+        "title_or_topic": "Distributed Fulfillment| Fast & Cost-Effective Shipping by ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/services/ecommerce-freight-service",
+        "title_or_topic": "3PL Freight Forwarding with SmartFreight™",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/services/additional-services",
+        "title_or_topic": "Additional 3PL & Fulfillment Services",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/edi",
+        "title_or_topic": "EDI Fulfillment for Retail & Wholesale | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/solutions/fulfillment-by-amazon",
+        "title_or_topic": "FBA Prep & Fulfillment Services | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/solutions/inventory-management",
+        "title_or_topic": "Real-Time Inventory Management | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/solutions/lot-tracking",
+        "title_or_topic": "Lot Tracking & Traceability | ShipNetwork Fulfillment",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/solutions/hazmat",
+        "title_or_topic": "Hazmat Fulfillment Services | Safe & Compliant | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/solutions/temperature-control",
+        "title_or_topic": "Temperature-Controlled Fulfillment | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/enterprise-fulfillment-solutions",
+        "title_or_topic": "Enterprise eCommerce Fulfillment | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/foreign-trade-zone",
+        "title_or_topic": "Foreign-Trade Zone (FTZ) Fulfillment | ShipNetwork",
+        "page_type": "service"
+      },
+      {
+        "url": "https://www.shipnetwork.com/pricing",
+        "title_or_topic": "Fulfillment Pricing: How Your Quote Is Built | ShipNetwork",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://www.shipnetwork.com/request-a-quote",
+        "title_or_topic": "Get a Custom Order Fulfillment Quote - ShipNetwork",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://www.shipnetwork.com/integrations",
+        "title_or_topic": "Fulfillment Integrations | ShipNetwork",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipnetwork.com/partners/shopify",
+        "title_or_topic": "Shopify Ecommerce Order Fulfillment Integration",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipnetwork.com/partners/amazon",
+        "title_or_topic": "Amazon Ecommerce Order Fulfillment Integration",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipnetwork.com/partners/walmart",
+        "title_or_topic": "Walmart Ecommerce Order Fulfillment Integration",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipnetwork.com/partners/sps-commerce",
+        "title_or_topic": "SPS Commerce EDI Integration | ShipNetwork Retail Fulfillment Partner",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://www.shipnetwork.com/locations",
+        "title_or_topic": "Fulfillment Center Locations | ShipNetwork",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.shipnetwork.com/cities/reno-fulfillment",
+        "title_or_topic": "3PL & Ecommerce Fulfillment in Reno, NV",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.shipnetwork.com/cities/atlanta-fulfillment",
+        "title_or_topic": "3PL & Ecommerce Fulfillment in Atlanta, GA",
+        "page_type": "location"
+      },
+      {
+        "url": "https://www.shipnetwork.com/industries",
+        "title_or_topic": "Industries We Fulfill | ShipNetwork",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipnetwork.com/industries/health-nutrition",
+        "title_or_topic": "Supplement & Nutrition Fulfillment | ShipNetwork",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipnetwork.com/industries/subscription-boxes",
+        "title_or_topic": "Subscription Box Fulfillment | ShipNetwork",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipnetwork.com/industries/apparel-accessories",
+        "title_or_topic": "Apparel & Accessories Fulfillment | ShipNetwork",
+        "page_type": "industry"
+      },
+      {
+        "url": "https://www.shipnetwork.com/vs/shipbob",
+        "title_or_topic": "ShipNetwork vs. ShipBob | 3PL Fulfillment Comparison",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipnetwork.com/vs/shipmonk",
+        "title_or_topic": "ShipNetwork vs. ShipMonk | 3PL Fulfillment Comparison",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipnetwork.com/vs/red-stag-fulfillment",
+        "title_or_topic": "Red Stag Fulfillment Alternative: 3PL Comparison",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipnetwork.com/vs/amazon-fba",
+        "title_or_topic": "Amazon FBA vs 3PL: Which Is Better for Multi-Channel?",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipnetwork.com/vs/in-house-fulfillment",
+        "title_or_topic": "In-House Fulfillment vs 3PL: ShipNetwork Comparison",
+        "page_type": "comparison"
+      },
+      {
+        "url": "https://www.shipnetwork.com/3pl-101/top-3pl-companies",
+        "title_or_topic": "Top 3PL Companies for Ecommerce in 2026: How to Compare",
+        "page_type": "guide"
+      },
+      {
+        "url": "https://www.shipnetwork.com/shipping-zones/shipping-zone-calculator",
+        "title_or_topic": "Shipping Zone Calculator | ShipNetwork",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://www.shipnetwork.com/subscription-box-101/subscription-box-fulfillment",
+        "title_or_topic": "Subscription Box Fulfillment Guide: Scale Recurring Orders",
+        "page_type": "guide"
+      },
+      {
+        "url": "https://www.shipnetwork.com/kitting-101/kitting-and-assembly",
+        "title_or_topic": "Kitting Guide for eCommerce: Bundling and Assembly",
+        "page_type": "guide"
+      }
+    ],
+    "has_page": {
+      "pricing": "https://www.shipnetwork.com/pricing",
+      "integrations": "https://www.shipnetwork.com/integrations",
+      "locations": "https://www.shipnetwork.com/locations",
+      "industries": "https://www.shipnetwork.com/industries",
+      "comparison_or_alternatives": "https://www.shipnetwork.com/vs/shipbob (also /vs/shipmonk, /vs/red-stag-fulfillment, /vs/amazon-fba, /vs/in-house-fulfillment)",
+      "amazon_fba_prep": "https://www.shipnetwork.com/solutions/fulfillment-by-amazon",
+      "b2b_retail_edi": "https://www.shipnetwork.com/edi",
+      "returns": "https://www.shipnetwork.com/services/return-management",
+      "kitting": "https://www.shipnetwork.com/services/kitting",
+      "cross_docking": "not found",
+      "subscription_box": "https://www.shipnetwork.com/services/subscription-boxes",
+      "shopify": "https://www.shipnetwork.com/partners/shopify",
+      "cost_calculator": "https://www.shipnetwork.com/shipping-zones/shipping-zone-calculator (shipping zone calculator; no fulfillment cost calculator)",
+      "b2b_wholesale": "https://www.shipnetwork.com/edi"
+    },
+    "blog": {
+      "blog_root_url": "https://www.shipnetwork.com/blog",
+      "blog_categories": [
+        "Ecommerce",
+        "Ecommerce fulfillment",
+        "Ecommerce news",
+        "Ecommerce strategy",
+        "EDI",
+        "Freight",
+        "International fulfillment",
+        "Kitting",
+        "Peak season",
+        "Shipping"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://www.shipnetwork.com/post/3pl-vs-amazon-for-order-fulfillment-pros-cons-of-fba",
+          "title": "3PL vs Amazon FBA: Choosing the Best Fulfillment for eCommerce"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/which-platform-should-i-choose-shopify-vs-amazon-fba",
+          "title": "Shopify vs Amazon FBA: Which eCommerce Platform is Best for You?"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/diy-shipping-vs-hiring-a-3pl-whats-best-for-ecommerce-companies",
+          "title": "What's Best: 3PL Outsourcing or Self-Fulfillment for Orders? |"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/best-3pl-subscription-box-fulfillment",
+          "title": "Who Are the Top 3PLs for Subscription Box Fulfillment in the U.S.? | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/what-is-the-best-3pl-for-your-ecommerce-order-fulfillment-needs",
+          "title": "What's the Best 3PL for eCommerce Order Fulfillment in 2025? |"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/comparing-3pl-providers-evaluating-same-day-shipping-sla",
+          "title": "Comparing 3PL Same-Day Shipping Performance | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/how-to-choose-the-best-order-fulfillment-company-for-ecommerce",
+          "title": "Choosing the Right Order Fulfillment Partner"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/how-to-choose-the-right-3pl-for-your-business-needs-2025",
+          "title": "How to Choose the Best 3PL for Your Business 2025"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/understanding-dimensional-weight-and-zones-best-practices-to-reduce-shipping-costs",
+          "title": "Understanding Dimensional Weight and Shipping Zones"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/what-is-the-best-overnight-shipping-option-for-packages",
+          "title": "Best Overnight Shipping Options for Urgent Deliveries"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/3pl-guide-third-party-logistics-ecommerce",
+          "title": "What is a 3PL? Complete Guide to Third-Party Logistics for eCommerce"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/3pl-vs-4pl-differences-benefits",
+          "title": "3PL vs. 4PL: Key Differences & Benefits | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/compare-the-best-carriers-for-shipping-heavy-items-cheap",
+          "title": "Shipping Large and Heavy Packages: Cost-Effective Tips & Solutions"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/oh-ship-moments-series-biggest-3pl-ecommerce-shipping-and-fulfillment-disasters",
+          "title": "\"Oh Ship!\" Moments: 3PL eCommerce Shipping and Fulfillment Disasters"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/what-are-the-best-3pl-fulfillment-companies-in-the-us",
+          "title": "Best 3PL Fulfillment Companies in the US"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/freight-vs-parcel-shipping",
+          "title": "Freight vs Parcel Shipping: When to Switch and How to Save"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/how-to-choose-the-right-fulfillment-center-for-your-ecommerce-business",
+          "title": "How to Choose the Best Fulfillment Center for Your eCommerce"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/how-to-optimize-your-shipping-costs-for-ecommerce",
+          "title": "How to Reduce eCommerce Shipping Costs | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/how-to-reduce-shipping-costs-for-your-e-commerce-business",
+          "title": "How to Reduce E-commerce Shipping Costs: Tips for Small Businesses"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/kitting-in-warehouse",
+          "title": "Kitting in Warehouse | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/a-guide-on-how-to-calculate-shipping-rates",
+          "title": "How to Calculate Shipping Costs: A Complete Guide for Online Stores"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/ddu-vs-ddp-shipping-a-guide-to-understand-the-terms",
+          "title": "DDU vs DDP Shipping: Key Differences in International Delivery"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/the-importance-of-3pl-return-management-services",
+          "title": "3PL Return Management Services | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/webgistix-offers-midsize-ecommerce-retailers-one-day-ground-delivery-comparable-to-amazon-prime-without-locking-retailers-into-any-platform",
+          "title": "Webgistix Offers Midsize eCommerce Retailers One-Day Ground Delivery"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/what-is-kitting-ecommerce",
+          "title": "What Is Kitting? A Practical Guide for Ecommerce Brands"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/why-some-customers-are-choosing-to-buy-online-pickup-in-store",
+          "title": "BOPIS: Pros and Cons | Why Offer Buy Online, Pickup in Store"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/3pl-ecommerce-fulfillment",
+          "title": "Choosing the Right 3PL eCommerce Fulfillment Partner | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/choosing-the-right-fulfillment-center-for-your-business",
+          "title": "How to Choose the Right Fulfillment Center for Your eCommerce Business"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/cost-effective-shipping-ecommerce",
+          "title": "Ecommerce Shipping Strategies That Control Fulfillment Costs"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/cost-saving-strategies-for-international-shipping",
+          "title": "Cost-Saving Strategies for International Shipping | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/forecast-vs-fulfillment-readiness-peak-season",
+          "title": "Your Forecast Doesn't Have to Be Perfect. Your Fulfillment Operation Does. | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/ground-shipping-times-costs-benefits",
+          "title": "What is Ground Shipping? Delivery Times, Costs, and Benefits Explained"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/how-to-switch-3pls",
+          "title": "Mastering 3PL Fulfillment: How to Select the Right Partner for"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/overnight-shipping-costs-rates-options-2024",
+          "title": "Overnight Shipping Costs: 2024 Guide to Rates & Options for eCommerce"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/rakuten-super-logistics-one-day-delivery-competes-with-amazon-shipping",
+          "title": "ShipNetwork' One-Day Delivery Competes with Amazon Shipping"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/rakuten-super-logistics-smart-onboarding-expedites-outsourcing-process-for-eretailers-new-clients-ready-to-process-orders-in-a-matter-of-days",
+          "title": "Smart-Onboarding Expedites Outsourcing Process for eRetailers"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/warehouse-picking",
+          "title": "How to Improve Warehouse Picking Efficiency | ShipNetwork"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/webgistix-named-to-best-companies-list-by-international-association-of-outsourcing-professionals",
+          "title": "Best Companies' List by International Association of Outsourcing"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/webgistix-unveils-smartship-tm-optimizer-reduces-ecommerce-shipping-costs-and-shortens-delivery-times",
+          "title": "We Unvail SmartShip™ Optimizer, Reduces eCommerce Shipping Costs"
+        },
+        {
+          "url": "https://www.shipnetwork.com/post/what-does-a-3pl-fulfillment-process-look-like",
+          "title": "What Is a 3PL? How Third Party Logistics Fulfillment Works in 2026"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog (/post/, ~290)",
+      "'101' topic hubs (3PL 101, Ecommerce Fulfillment 101, Returns 101, Kitting 101, Subscription Box 101, EDI 101, Freight 101, Distributed Fulfillment 101, Domestic Shipping 101)",
+      "Competitor 'vs' pages",
+      "FAQ library (~110 FAQs)",
+      "Shipping zone calculator & zone guides",
+      "City pages",
+      "Success stories",
+      "eBooks, checklists, webinars, podcasts",
+      "Facility spotlight videos",
+      "Glossary (2024 shipping & logistics glossary)"
+    ],
+    "internal_linking_notes": "The kitting service page body linked only to /integrations in server HTML; topic support appears to come from separate '101' hub pages (e.g. /kitting-101/kitting-and-assembly) rather than in-body links.",
+    "notes": "Fetched fine (robots -> single sitemap.xml).",
+    "fetched_at": "2026-11-28"
+  },
+  {
+    "domain": "sell.amazon.com (Fulfillment by Amazon)",
+    "business_model": "Amazon's own seller-acquisition site; FBA is Amazon's in-house fulfillment program where sellers send inventory to Amazon fulfillment centers and Amazon picks, packs, ships and handles returns/customer service for Amazon (and via MCF, other channel) orders.",
+    "main_services": [
+      "Fulfillment by Amazon (FBA)",
+      "Multi-Channel Fulfillment (MCF)",
+      "Remote fulfillment / FBA international",
+      "Amazon Warehousing & Distribution (AWD)",
+      "Fulfilled by Merchant & Seller Fulfilled Prime",
+      "Buy with Prime",
+      "Multi-location inventory",
+      "Amazon Global Logistics / Partner Carrier / Amazon Shipping",
+      "Custom packaging",
+      "Supply Chain by Amazon"
+    ],
+    "target_customers": [
+      "New and existing Amazon sellers",
+      "Brands (Brand Registry)",
+      "Global sellers exporting to the US",
+      "DTC sites using Buy with Prime / MCF"
+    ],
+    "industry_focus": [
+      "Category selling guides (clothes, shoes, jewelry, furniture, art, books, beauty, pet, groceries)"
+    ],
+    "main_landing_pages": [
+      {
+        "url": "https://sell.amazon.com/fulfillment-by-amazon",
+        "title_or_topic": "Amazon FBA (Fulfillment by Amazon) | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/fulfillment-by-amazon/fba-multichannel",
+        "title_or_topic": "FBA Multichannel Fulfillment (MCF) | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/fulfillment-by-amazon/remote-fulfillment",
+        "title_or_topic": "Remote Fulfillment with FBA | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/fulfillment-by-amazon/fba-international",
+        "title_or_topic": "FBA international | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/fulfillment-by-amazon/holiday",
+        "title_or_topic": "Amazon FBA holiday guide | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/warehousing",
+        "title_or_topic": "Amazon Warehousing and Distribution (AWD) | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/fulfilled-by-merchant",
+        "title_or_topic": "Amazon FBM (Fulfilled by Merchant) | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/seller-fulfilled-prime",
+        "title_or_topic": "Seller Fulfilled Prime | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/buy-with-prime",
+        "title_or_topic": "Buy with Prime | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/multi-location-inventory",
+        "title_or_topic": "Multi-Location Inventory | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/amazon-global-logistics",
+        "title_or_topic": "Amazon Global Logistics | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/partner-carrier",
+        "title_or_topic": "Partner Carrier program (PCP) | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/shipping",
+        "title_or_topic": "Amazon Shipping | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/programs/custom-packaging",
+        "title_or_topic": "Ships in Product Packaging | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/supply-chain",
+        "title_or_topic": "Amazon Supply Chain Services | Sell on Amazon",
+        "page_type": "service"
+      },
+      {
+        "url": "https://sell.amazon.com/pricing",
+        "title_or_topic": "How much does it cost to sell on Amazon? | Sell on Amazon",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://sell.amazon.com/pricing/estimate",
+        "title_or_topic": "Estimate fees and costs | Sell on Amazon",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://sell.amazon.com/pricing/optional-costs",
+        "title_or_topic": "Costs for optional selling services | Sell on Amazon",
+        "page_type": "pricing"
+      },
+      {
+        "url": "https://sell.amazon.com/tools/service-provider-network",
+        "title_or_topic": "Service Provider Network (SPN) | Sell on Amazon",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://sell.amazon.com/tools/selling-partner-appstore",
+        "title_or_topic": "Selling Partner Appstore | Sell on Amazon",
+        "page_type": "integration"
+      },
+      {
+        "url": "https://sell.amazon.com/tools/buy-shipping",
+        "title_or_topic": "Amazon Buy Shipping | Sell on Amazon",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://sell.amazon.com/tools/veeqo",
+        "title_or_topic": "Veeqo | Sell on Amazon",
+        "page_type": "tool"
+      },
+      {
+        "url": "https://sell.amazon.com/learn/ecommerce-fulfillment",
+        "title_or_topic": "Ecommerce fulfillment | Sell on Amazon",
+        "page_type": "guide"
+      },
+      {
+        "url": "https://sell.amazon.com/learn/inventory-management",
+        "title_or_topic": "Inventory management techniques and best practices | Sell on Amazon",
+        "page_type": "guide"
+      },
+      {
+        "url": "https://sell.amazon.com/learn/selling-glossary",
+        "title_or_topic": "Amazon A-to-Z: A glossary for ecommerce sellers",
+        "page_type": "guide"
+      }
+    ],
+    "has_page": {
+      "pricing": "https://sell.amazon.com/pricing",
+      "integrations": "https://sell.amazon.com/tools/selling-partner-appstore ; https://sell.amazon.com/tools/service-provider-network",
+      "locations": "not found",
+      "industries": "not found (category 'sell' pages instead, e.g. https://sell.amazon.com/sell/furniture)",
+      "comparison_or_alternatives": "blog only: https://sell.amazon.com/blog/fba-vs-fbm",
+      "amazon_fba_prep": "https://sell.amazon.com/fulfillment-by-amazon (prep guidance on blog: https://sell.amazon.com/blog/fba-packaging-prep-labeling)",
+      "b2b_retail_edi": "not found (Amazon Business program: https://sell.amazon.com/programs/amazon-business)",
+      "returns": "not found as page (blog: https://sell.amazon.com/blog/manage-customer-returns)",
+      "kitting": "not found",
+      "cross_docking": "not found",
+      "subscription_box": "not found (Subscribe & Save: https://sell.amazon.com/programs/subscribe-and-save)",
+      "shopify": "not found",
+      "cost_calculator": "https://sell.amazon.com/pricing/estimate (revenue/fee estimator)",
+      "b2b_wholesale": "https://sell.amazon.com/programs/amazon-business"
+    },
+    "blog": {
+      "blog_root_url": "https://sell.amazon.com/blog/",
+      "blog_categories": [
+        "Getting started",
+        "Grow your business",
+        "Seller stories",
+        "Manage your compliance",
+        "Announcements",
+        "Accelerate"
+      ],
+      "sample_posts": [
+        {
+          "url": "https://sell.amazon.com/blog/fba-vs-fbm",
+          "title": "Amazon FBA vs FBM: Which is right for you? - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-fbm-shipping",
+          "title": "How Amazon FBM shipping works | Sell on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-b2b-prices",
+          "title": "How to set B2B prices and quantity discounts on Amazon | Sell on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/fba-packaging-prep-labeling",
+          "title": "FBA prep, packaging, and labeling: A beginners guide - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/how-to-use-fba-calculator",
+          "title": "How to estimate profits with the FBA Revenue Calculator"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/is-amazon-fba-worth-it",
+          "title": "Is Amazon FBA worth it? What to consider - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/3pl-third-party-logistics",
+          "title": "3PL: What is third party logistics and how does it work? - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-fba-for-beginners",
+          "title": "Amazon FBA for beginners"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-fba-training-videos",
+          "title": "10 Amazon FBA training videos to help you launch and scale - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/ask/amazon-fba-in-3-minutes",
+          "title": "How to sell on Amazon FBA in 3 minutes - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/ask/how-to-sell-wholesale-on-amazon",
+          "title": "How to sell wholesale on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/ask/amazon-fba-beginners-guide-2026",
+          "title": "Amazon FBA beginner's guide 2026 - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-usa-vs-europe",
+          "title": "US vs. Europe selling on Amazon: What you need to know - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/fba-inventory",
+          "title": "What is the FBA Inventory tool? - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-professional-vs-individual-selling-plan",
+          "title": "Amazon’s Individual selling plan vs Professional selling plan | Sell on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/fba-fees-guide",
+          "title": "A guide to Amazon FBA fees | Sell on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-warehousing-and-distribution-promotion",
+          "title": "Save 25% on Amazon Warehousing and Distribution storage costs - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-pricing-strategies",
+          "title": "Amazon pricing strategies: How to price products to drive sales - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/send-products-to-amazon-warehousing-and-distribution",
+          "title": "How Amazon Warehousing and Distribution (AWD) can make your supply chain and Amazon FBA work better - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-list-price",
+          "title": "Engage customers with an Amazon List Price - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-coupon-cost-budget",
+          "title": "Costs and budgets for coupons, promotions, and more - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-shipping-dangerous-goods",
+          "title": "Amazon Shipping now offers parcel delivery for permissible dangerous goods - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/announcements/amazon-shipping-app",
+          "title": "Manage shipments anytime, anywhere with the Amazon Shipping app - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/ask/fees-selling-on-amazon",
+          "title": "What are the fees associated with selling on Amazon? - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/dropshipping-on-amazon",
+          "title": "How to dropship on Amazon in 2025 - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-best-sellers-rank",
+          "title": "What is Amazon BSR and how does it work?"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/calculate-percentage-off-prices",
+          "title": "How to calculate percentage-off prices for products you sell online - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/what-is-amazon-brand-registry",
+          "title": "What is Amazon Brand Registry? How does it work? - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/grow-your-business/fba-dashboard",
+          "title": "4 ways to drive sales with the FBA Dashboard - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/announcements/fba-capacity",
+          "title": "Amazon announces new streamlined FBA capacity management system - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/how-to-boost-amazon-listings",
+          "title": "How to boost Amazon listings to drive more sales: 10 tactics"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/how-to-use-amazon-seller-app",
+          "title": "How to use the Amazon Seller mobile app"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/how-to-sell-on-amazon-canada",
+          "title": "How to sell on Amazon Canada | Sell on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/fba-shipment-tracking",
+          "title": "How to track FBA shipments | Sell on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/ask/fba-mentor",
+          "title": "Can I start Fulfillment by Amazon without a mentor? - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/ask/is-fulfillment-by-amazon-worth-it",
+          "title": "Is Fulfillment by Amazon worth it? - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/how-to-find-wholesalers",
+          "title": "How to find wholesalers for your ecommerce business"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/how-to-create-a-new-asin-amazon",
+          "title": "How to create a new ASIN on Amazon - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/announcements/fba-sell-as-used",
+          "title": "Give returns a second life with FBA Grade and Resell - Sell on Amazon"
+        },
+        {
+          "url": "https://sell.amazon.com/blog/amazon-ltl-shipments",
+          "title": "Pay less to stock more with Amazon LTL carriers - Sell on Amazon"
+        }
+      ]
+    },
+    "content_formats": [
+      "Blog (~240 English posts)",
+      "Learn hub (Seller University, glossary, FAQ, guides)",
+      "Program landing pages",
+      "Case studies",
+      "Fee estimator/calculator",
+      "Events (Accelerate)",
+      "Spanish and Chinese localized versions"
+    ],
+    "internal_linking_notes": "The FBA page links in body to 7 blog posts (e.g. /blog/3pl-third-party-logistics, /blog/is-amazon-fba-worth-it, /blog/amazon-fba-for-beginners), using the blog to support the program page.",
+    "notes": "Fetched fine (robots lists /sitemap.xml and /blog/sitemap.xml with monthly sub-sitemaps). This is not a 3PL; treated as the 'Amazon FBA' alternative. FBA page H2s include 'How much does FBA cost?' and 'Other FBA costs'.",
+    "fetched_at": "2026-11-28"
+  }
+]
