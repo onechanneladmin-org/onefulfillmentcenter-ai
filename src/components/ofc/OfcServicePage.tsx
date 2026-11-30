@@ -33,6 +33,8 @@ export type OfcServiceContent = {
   heroChips?: string[];
   heroLinks?: Link[];
   heroImage: string;
+  /** the page's own foreground photo in the hero (unique per page) */
+  heroPhoto: { src: string; alt: string };
   /** quote-form service checkbox(es) to preselect from this page's CTAs */
   quoteService?: string;
   /** word-highlight statement; wrap highlighted phrases in *asterisks* */
@@ -107,7 +109,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
               {c.heroChips?.length ? <ul className="svc-chips">{c.heroChips.map((t) => <li key={t}>{t}</li>)}</ul> : null}
             </div>
           </div>
-          <HeroStage image={c.heroImage} />
+          <HeroStage image={c.heroImage} photo={c.heroPhoto} />
           <button className="motion-toggle" type="button" aria-pressed="false" aria-label="Pause hero animation"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg></button>
         </section>
 

@@ -8,7 +8,8 @@ const content: OfcServiceContent = {
   h1: <>Complete Solution for <span className="accent">Inventory Storage</span></>,
   lead: "Scale warehousing for brands and retailers with distributed storage, live inventory control, and fulfillment-ready operations across B2B and B2C channels.",
   heroChips: ["Amazon", "Shopify", "eBay", "Medicine", "Long Term", "Short Term", "POSM", "Multiple Warehouses", "B2B / B2C", "Retail"],
-  heroImage: "/assets/img/services/svc-warehousing-hero.jpg",
+  heroImage: "/assets/img/services/svc-inventory-process.jpg",
+  heroPhoto: { src: "/assets/img/about/oca/about-warehouse-hero.jpg", alt: "Warehouse team scanning and handing off inventory" },
   quoteService: "Storage only",
   stories: {
     kicker: "Distributed network",

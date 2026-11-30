@@ -125,6 +125,22 @@ const QUOTE_SERVICE: Record<string, string> = {
   "cross-docking": "Storage only",
 };
 
+/** Hero photos per page: [foreground photo, faded backdrop]. Every page has its own foreground; the home page keeps the cut-out. */
+const HERO_PHOTOS: Record<string, [string, string]> = {
+  "ecommerce-fulfillment": ["svc-ecommerce-hero.jpg", "svc-ecommerce-floor.jpg"],
+  "b2b-fulfillment": ["svc-b2b-hero.jpg", "svc-b2b-floor.jpg"],
+  "amazon-fba-prep": ["svc-fba-process.jpg", "svc-fba-floor.jpg"],
+  warehousing: ["svc-warehousing-process.jpg", "svc-warehousing-floor.jpg"],
+  kitting: ["svc-kitting-process.jpg", "svc-kitting-floor.jpg"],
+  "pick-and-pack": ["svc-pickpack-process.jpg", "svc-pickpack-floor.jpg"],
+  "reverse-logistics": ["svc-reverse-hero.jpg", "svc-reverse-floor.jpg"],
+  "returns-management": ["svc-returns-hero.jpg", "svc-returns-floor.jpg"],
+  "cross-docking": ["svc-crossdock-hero.jpg", "svc-crossdock-floor.jpg"],
+  "inventory-storage": ["svc-inventory-hero.jpg", "svc-inventory-floor.jpg"],
+  "subscription-fulfillment": ["svc-subscription-process.jpg", "svc-subscription-floor.jpg"],
+  "retail-fulfillment": ["svc-retail-process.jpg", "svc-retail-floor.jpg"],
+};
+
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 /** Mark the service name (or failing that, the last few words) for the word-highlight statement. */
@@ -164,7 +180,11 @@ const ServiceLandingPage = ({ page }: { page: ServiceLanding }) => {
     lead: page.heroCopy,
     heroChips: TRUST,
     heroLinks: [{ label: "Talk to a specialist", href: `mailto:${company.investorEmail}` }],
-    heroImage: hero.src,
+    heroImage: HERO_PHOTOS[page.slug] ? `/assets/img/services/${HERO_PHOTOS[page.slug][1]}` : floor.src,
+    heroPhoto: (() => {
+      const src = HERO_PHOTOS[page.slug] ? `/assets/img/services/${HERO_PHOTOS[page.slug][0]}` : hero.src;
+      return { src, alt: [hero, process, floor].find((v) => v.src === src)?.alt ?? page.name };
+    })(),
     quoteService: QUOTE_SERVICE[page.slug],
     problems: {
       title: page.problemsTitle,

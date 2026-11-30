@@ -10,7 +10,8 @@ const content: OfcServiceContent = {
   lead: "Run consumer and wholesale orders through one fulfillment network — from multi-channel intake to bulk shipping, tracking, returns, and analytics.",
   heroLinks: [{ label: "Request a Demo", href: company.demoUrl }, { label: "Inventory Storage", href: OFC_WAREHOUSE_PATH }],
   heroChips: ["E-commerce store", "Bulk Orders", "Warehouse locations", "Returns management", "Multi-channel orders", "Real-time inventory"],
-  heroImage: "/assets/img/services/svc-b2b-hero.jpg",
+  heroImage: "/assets/img/ofc/ofc-b2b-bulk-warehouse.jpg",
+  heroPhoto: { src: "/assets/img/ofc/ofc-b2b-fulfillment-pack.jpg", alt: "Packing stations preparing ecommerce and wholesale orders" },
   quoteService: "B2B / Wholesale,Ecommerce (D2C)",
   stories: {
     kicker: "One network",
