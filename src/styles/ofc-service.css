@@ -1,0 +1,54 @@
+/* Service / solution pages: the few blocks the home page design has no equivalent for. Same tokens, scoped under .ofc-svc. */
+.ofc-svc .svc-crumb{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:18px;font-size:.85rem;color:var(--muted)}
+.ofc-svc .svc-crumb a{color:var(--soft);transition:color .2s}
+.ofc-svc .svc-crumb a:hover{color:var(--orange)}
+.ofc-svc .svc-crumb [aria-current]{color:var(--text);font-weight:600}
+.ofc-svc .svc-prob-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ofc-svc .svc-prob{position:relative;padding:30px;border-radius:22px;background:var(--surface);border:1px solid var(--line);transition:transform .3s var(--ease),border-color .3s}
+.ofc-svc .svc-prob:hover{transform:translateY(-3px);border-color:rgba(242,101,34,.45)}
+.ofc-svc .svc-prob-n{display:block;font-family:Sora,system-ui,sans-serif;font-weight:800;font-size:2.2rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--orange);margin-bottom:14px}
+.ofc-svc .svc-prob h3{font-size:1.3rem;margin-bottom:18px}
+.ofc-svc .svc-prob .checks,.ofc-svc .svc-feat-checks{grid-template-columns:1fr}
+.ofc-svc .svc-feat-checks{margin-top:16px;gap:8px}
+.ofc-svc .svc-feat-checks li{font-size:.9rem}
+.ofc-svc .svc-story-grid .amz-body{gap:12px}
+.ofc-svc .svc-story-grid .amz-photo .badge{font-size:1.05rem}
+.ofc-svc .svc-highlights .pricing{margin-bottom:0}
+.ofc-svc .svc-related{background:var(--bg-2);border-top:1px solid var(--line)}
+@media (max-width:900px){.ofc-svc .svc-prob-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.ofc-svc .svc-prob{padding:22px}}
+.ofc-svc .svc-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:16px}
+.ofc-svc .svc-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.ofc-svc .svc-chips li{font-size:.82rem;color:var(--soft);padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.ofc-svc .svc-chips-lg{margin-top:28px}
+.ofc-svc .svc-chips-lg li{font-size:.92rem;padding:8px 16px}
+.ofc-svc .statement .kicker{margin-bottom:28px}
+.ofc-svc .svc-block{border-top:1px solid var(--line)}
+.ofc-svc .svc-block:nth-of-type(even){background:var(--bg-2)}
+.ofc-svc .svc-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ofc-svc .svc-card{padding:26px;border-radius:22px;background:var(--surface);border:1px solid var(--line);transition:transform .3s var(--ease),border-color .3s}
+.ofc-svc .svc-card:hover{transform:translateY(-3px);border-color:rgba(242,101,34,.45)}
+.ofc-svc .svc-card-ic{display:block;width:34px;height:34px;border-radius:10px;margin-bottom:16px;background:rgba(47,211,200,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232FD3C8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/16px no-repeat}
+.ofc-svc .svc-card h3{font-size:1.1rem;margin-bottom:6px}
+.ofc-svc .svc-card p{font-size:.95rem}
+.ofc-svc .svc-groups{margin-top:48px;padding:32px;border-radius:22px;background:var(--surface);border:1px solid var(--line)}
+.ofc-svc .svc-groups-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.ofc-svc .svc-groups h3{font-size:1rem;margin-bottom:8px}
+.ofc-svc .svc-groups p{font-size:.92rem}
+.ofc-svc .svc-why{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.ofc-svc .svc-why-list{grid-template-columns:1fr}
+.ofc-svc .svc-why-list li:nth-child(odd){padding-right:0}
+.ofc-svc .svc-steps{grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:40px}
+.ofc-svc .svc-pr-lists{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:-40px 0 72px}
+.ofc-svc .svc-pr-lists>div{padding:28px;border-radius:22px;background:var(--surface);border:1px solid var(--line)}
+.ofc-svc .svc-pr-lists h3{font-size:1.1rem}
+.ofc-svc .svc-hl-images{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-top:24px}
+.ofc-svc .svc-hl-images img{width:100%;height:200px;object-fit:cover;border-radius:16px}
+.ofc-svc .svc-closing-btn{margin-top:22px}
+@media (max-width:1100px){.ofc-svc .svc-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ofc-svc .svc-groups-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ofc-svc .svc-steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.ofc-svc .svc-why,.ofc-svc .svc-pr-lists{grid-template-columns:minmax(0,1fr)}.ofc-svc .svc-pr-lists{margin-top:-24px}}
+@media (max-width:600px){.ofc-svc .svc-card-grid,.ofc-svc .svc-groups-grid,.ofc-svc .svc-steps,.ofc-svc .svc-hl-images{grid-template-columns:minmax(0,1fr)}}
+.ofc-svc .svc-cap{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:.85rem;color:var(--teal)}
+.ofc-svc .svc-cap::before{content:"";width:16px;height:2px;background:currentColor;border-radius:2px}
+.ofc-svc .svc-sub{font-family:Sora,system-ui,sans-serif;font-size:1rem;color:var(--orange);font-weight:700;letter-spacing:-.01em}
+.ofc-svc .statement .svc-q{font-size:clamp(1.2rem,2vw,1.6rem);color:var(--soft);margin-bottom:24px;max-width:900px}
