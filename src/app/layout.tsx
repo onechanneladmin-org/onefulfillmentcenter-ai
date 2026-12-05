@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     url: company.url,
     images: [
       {
-        url: `${company.url}/assets/img/logo/onefulfillcenter-logo.png`,
-        width: 900,
-        height: 194,
+        url: `${company.url}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`,
+        width: 1200,
+        height: 256,
         alt: "OneFulfillCenter Logo",
       },
     ],
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     title: "OneFulfillCenter | Next Generation Omni-Channel Fulfillment",
     description:
       "Omni-channel 3PL fulfillment with a distributed warehouse network for brands and retailers.",
-    images: [`${company.url}/assets/img/logo/onefulfillcenter-logo.png`],
+    images: [`${company.url}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`],
   },
   icons: {
     icon: [{ url: "/favicon.png?v=20260717", type: "image/png" }],

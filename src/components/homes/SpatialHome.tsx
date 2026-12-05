@@ -316,7 +316,7 @@ const SpatialHome = () => {
           <div>
             <Link href="/">
               <Image
-                src="/assets/img/logo/onefulfillcenter-logo-light.png"
+                src="/assets/img/logo/onefulfillcenter-logo-white-text.svg"
                 alt="One Fulfillment Center"
                 width={180}
                 height={38}

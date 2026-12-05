@@ -14,7 +14,7 @@ export default function SiteFooter() {
           </div>
           <div className="foot-grid">
             <div className="foot-brand">
-              <img src="/assets/img/logo/onefulfillcenter-logo-light.png" alt="One Fulfillment Center" loading="lazy" />
+              <img src="/assets/img/logo/onefulfillcenter-logo-white-text.svg" alt="One Fulfillment Center" loading="lazy" />
               <p>Next generation fulfillment for brands, retailers and Amazon sellers, powered by OneChannelAdmin AI: warehousing, FBA prep, FBM, B2B and B2C orders, returns and shipping.</p>
               <div className="contact-lines">
                 <a className="link" href="tel:+18888150306" style={{ justifySelf: "start" }}>+1-888-815-0306</a>

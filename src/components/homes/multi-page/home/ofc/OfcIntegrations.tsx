@@ -34,7 +34,7 @@ const OfcIntegrations = () => {
             ))}
             <div className="ofc-integrations__logo" aria-hidden="true">
               <Image
-                src="/assets/img/logo/onefulfillcenter-logo.png"
+                src="/assets/img/logo/onefulfillcenter-logo-black-text.svg"
                 alt=""
                 width={56}
                 height={28}

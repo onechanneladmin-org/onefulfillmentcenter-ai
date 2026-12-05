@@ -36,7 +36,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
       <header className={`site-header${scrolled || !overlay ? " scrolled" : ""}`} id="top" ref={headerRef}>
         <div className="wrap nav">
           <a href="/" className="logo" aria-label="One Fulfillment Center home">
-            <img src="/assets/img/logo/onefulfillcenter-logo-light.png" alt="One Fulfillment Center" width="140" height="34" />
+            <img src="/assets/img/logo/onefulfillcenter-logo-white-text.svg" alt="One Fulfillment Center" width="160" height="34" />
           </a>
           <nav aria-label="Main">
             <ul className="menu">

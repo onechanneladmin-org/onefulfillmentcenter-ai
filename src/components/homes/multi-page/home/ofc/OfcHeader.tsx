@@ -16,7 +16,7 @@ const OfcHeader = () => {
       <div className="ofc-container ofc-header__inner">
         <Link className="ofc-header__logo" href="/" aria-label="One Fulfillment Center">
           <Image
-            src="/assets/img/logo/onefulfillcenter-logo-light.png"
+            src="/assets/img/logo/onefulfillcenter-logo-white-text.svg"
             alt="One Fulfillment Center"
             width={188}
             height={40}

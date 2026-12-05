@@ -4,7 +4,7 @@ import { PUBLIC_SITE_ORIGIN } from "./config";
 import { hasCmsSeoFields } from "./fetchSeo";
 import type { SeoApiData, SeoFallback, SeoFetchResult } from "./types";
 
-const DEFAULT_OG_IMAGE = `${PUBLIC_SITE_ORIGIN}/assets/img/logo/onefulfillcenter-logo.png`;
+const DEFAULT_OG_IMAGE = `${PUBLIC_SITE_ORIGIN}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`;
 
 function sanitizeOgImage(imageUrl?: string | null, fallbackUrl: string = DEFAULT_OG_IMAGE): string {
   if (!imageUrl || typeof imageUrl !== "string") return fallbackUrl;

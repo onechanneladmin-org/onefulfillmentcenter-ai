@@ -45,7 +45,7 @@ export async function generateMetadata({
   const image =
     post.featuredImage ||
     post.seo?.openGraphImageUrl ||
-    `${company.url}/assets/img/logo/onefulfillcenter-logo.png`;
+    `${company.url}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`;
 
   return {
     title: { absolute: seoTitle },
@@ -101,7 +101,7 @@ export default async function BlogDetailPage({ params, searchParams }: PageProps
       url: company.url,
       logo: {
         "@type": "ImageObject",
-        url: `${company.url}/assets/img/logo/onefulfillcenter-logo.png`,
+        url: `${company.url}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`,
       },
     },
     articleBody: stripHtml(post.content || ""),
