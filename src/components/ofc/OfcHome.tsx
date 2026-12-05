@@ -32,7 +32,7 @@ export default function OfcHome() {
           <div className="wrap hero-grid">
             <div className="hero-copy" data-enter="">
               <span className="hero-badge"><span className="hb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z" /><path d="M3 8v8l9 5 9-5V8" /><path d="M12 13v8" /></svg></span>Next Generation Fulfillment Center</span>
-              <h1 id="hero-title">Fulfillment for brands, retailers and <span className="accent">Amazon sellers</span></h1>
+              <h1 id="hero-title">The 3PL fulfillment center for brands, retailers and <span className="accent">Amazon sellers</span></h1>
               <p className="lead">B2B, B2C and Amazon orders from one inventory, shipped from nationwide warehouses run on our own AI software. <span style={{ whiteSpace: "nowrap" }}>1–2 day</span> ground delivery to 99% of US customers.</p>
               <HeroQuoteForm />
               <div className="hero-fine"><span>Free custom quote</span><span>No obligation</span></div>
@@ -256,6 +256,8 @@ export default function OfcHome() {
               </div>
               <div className="faq">
         <details><summary>What does One Fulfillment Center do?<i aria-hidden="true"></i></summary><p>We store your inventory and handle the work around it: Amazon FBA prep, FBM order fulfillment, D2C ecommerce orders, B2B and wholesale shipments, kitting and returns. You don't need your own warehouse or staff.</p></details>
+        <details><summary>What is a fulfillment center?<i aria-hidden="true"></i></summary><p>A fulfillment center is a warehouse where a third party logistics (3PL) provider stores products for online sellers and picks, packs and ships their orders. One Fulfillment Center runs fulfillment centers across a nationwide network, so your orders ship from close to your customers.</p></details>
+        <details><summary>What is a 3PL?<i aria-hidden="true"></i></summary><p>A 3PL (third party logistics provider) handles warehousing, order fulfillment, shipping and returns for brands that would rather not run their own warehouse. As a 3PL, we also prep Amazon FBA inventory and ship B2B and wholesale orders.</p></details>
         <details><summary>Do you prep inventory for Amazon FBA?<i aria-hidden="true"></i></summary><p>Yes. Since January 1, 2026, Amazon no longer preps or labels FBA inventory in the US, so every shipment must arrive ready. We apply FNSKU labels, polybag with suffocation warnings, bubble wrap fragile items, bundle sets, add expiration labels, build cartons and ship them to the fulfillment centers Amazon assigns.</p></details>
         <details><summary>What is FBM, and can you handle it?<i aria-hidden="true"></i></summary><p>FBM (Fulfilled by Merchant) means you ship your Amazon orders yourself instead of storing them in Amazon's warehouses. We do that shipping for you: Amazon orders sync to our floor, we pick, pack and ship them, and tracking is sent back to Amazon automatically.</p></details>
         <details><summary>Can I use FBA and FBM at the same time?<i aria-hidden="true"></i></summary><p>Yes. Keep your stock with us. We send FBA replenishment shipments when Amazon needs inventory and fulfill FBM orders from the same shelves, which also covers you when FBA stock runs low.</p></details>

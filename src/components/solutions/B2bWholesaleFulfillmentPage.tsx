@@ -41,6 +41,12 @@ const content: OfcServiceContent = {
       { src: "/assets/img/ofc/ofc-b2b-ops-planning.jpg", alt: "Operations team planning wholesale fulfillment" },
     ],
   },
+  faqs: [
+    { q: "What is wholesale fulfillment?", a: "Wholesale fulfillment is storing inventory and shipping case and pallet orders to retailers, distributors and dealers, often alongside D2C ecommerce orders from the same stock." },
+    { q: "Can B2C and B2B orders share one inventory?", a: "Yes. Consumer and wholesale orders ship from one inventory, each packed and shipped the way that channel needs." },
+    { q: "What is wholesale warehousing?", a: "Wholesale warehousing is pallet and case storage set up for bulk orders, with inventory reserved by channel so wholesale allocations stay accurate." },
+    { q: "Do you handle distributor and dealer orders?", a: "Yes. Distributor and dealer orders ship by parcel, LTL or FTL from the same network as your D2C orders." },
+  ],
   related: [
     { name: "Warehousing and Inventory Storage", href: OFC_WAREHOUSE_PATH, image: "/assets/img/services/svc-warehousing-hero.jpg", copy: "Distributed storage, live inventory control and fulfillment-ready operations." },
     { name: "B2B Fulfillment", href: servicePath("b2b-fulfillment"), image: "/assets/img/services/svc-b2b-floor.jpg", copy: "Case and pallet orders to retailers, dealers and distributors, by parcel, LTL or FTL." },

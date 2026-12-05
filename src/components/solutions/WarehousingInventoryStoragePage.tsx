@@ -5,7 +5,7 @@ import { servicePath } from "@/data/serviceLandings";
 const content: OfcServiceContent = {
   name: "Warehousing and Inventory Storage",
   badge: "Solutions",
-  h1: <>Complete Solution for <span className="accent">Inventory Storage</span></>,
+  h1: <>Warehousing and <span className="accent">Distribution Services</span> for Inventory Storage</>,
   lead: "Scale warehousing for brands and retailers with distributed storage, live inventory control, and fulfillment-ready operations across B2B and B2C channels.",
   heroChips: ["Amazon", "Shopify", "eBay", "Medicine", "Long Term", "Short Term", "POSM", "Multiple Warehouses", "B2B / B2C", "Retail"],
   heroImage: "/assets/img/services/svc-inventory-process.jpg",
@@ -56,6 +56,12 @@ const content: OfcServiceContent = {
       type: "cards", kicker: "Why our storage", title: "Built for brands and retailers",
       items: [{ title: "Distributed storage network" }, { title: "Real-time inventory control" }, { title: "B2B & B2C fulfillment ready" }, { title: "Secure facility operations" }],
     },
+  ],
+  faqs: [
+    { q: "What are warehousing and distribution services?", a: "Warehousing and distribution services store your inventory and move it out to customers, stores and distributors, combining storage, order fulfillment and freight in one operation." },
+    { q: "What is a 3PL distribution center?", a: "A 3PL distribution center is a warehouse run by a third party logistics provider that stores inventory for several brands and ships their B2B and B2C orders." },
+    { q: "Why use distributed warehousing?", a: "Placing inventory in more than one warehouse puts it closer to customers, which shortens delivery times and lowers shipping costs." },
+    { q: "How does freight consolidation lower costs?", a: "Combining smaller shipments into larger, fuller loads lowers the cost per unit and improves delivery reliability." },
   ],
   related: [
     { name: "B2C & B2B Wholesale Fulfillment", href: OFC_B2B_FULFILLMENT_PATH, image: "/assets/img/services/svc-b2b-hero.jpg", copy: "Consumer and wholesale orders through one fulfillment network." },

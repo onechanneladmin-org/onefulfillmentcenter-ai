@@ -44,7 +44,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                 <button aria-haspopup="true">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M6 9l6 6 6-6" /></svg></button>
                 <div className="drop">
                   <a href="/amazon-fba-prep/"><b>Amazon FBA Prep <em className="new">2026</em></b><span>FNSKU labels, polybags, cartons to FBA</span></a>
-                  <a href="/#amazon"><b>Amazon FBM</b><span>Your Amazon orders shipped from our floor</span></a>
+                  <a href="/amazon-fbm-fulfillment/"><b>Amazon FBM</b><span>Your Amazon orders shipped from our floor</span></a>
                   <a href="/ecommerce-fulfillment/"><b>Ecommerce Fulfillment</b><span>D2C orders from every storefront</span></a>
                   <a href="/b2b-fulfillment/"><b>B2B Fulfillment</b><span>Wholesale, dealer and pallet orders</span></a>
                   <a href="/warehousing/"><b>Warehousing</b><span>Storage across our network</span></a>
@@ -53,6 +53,10 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                   <a href="/returns-management/"><b>Returns Management</b><span>Inspect, grade and restock</span></a>
                   <a href="/cross-docking/"><b>Cross Docking</b><span>Inbound straight to outbound</span></a>
                   <a href="/subscription-fulfillment/"><b>Subscription Fulfillment</b><span>Recurring boxes on schedule</span></a>
+                  <a href="/shopify-fulfillment/"><b>Shopify Fulfillment</b><span>Orders synced from your store</span></a>
+                  <a href="/walmart-fulfillment/"><b>Walmart Fulfillment</b><span>Walmart Marketplace orders</span></a>
+                  <a href="/multichannel-fulfillment/"><b>Multichannel Fulfillment</b><span>Every channel, one inventory</span></a>
+                  <a href="/industries/"><b>Industries</b><span>Apparel, beauty, auto parts and more</span></a>
                 </div>
               </li>
               <li><a href="/#amazon">Amazon</a></li>
@@ -74,7 +78,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
           <ul>
             <li><details><summary>Services <span aria-hidden="true">+</span></summary>
               <a href="/amazon-fba-prep/">Amazon FBA Prep</a>
-              <a href="/#amazon">Amazon FBM</a>
+              <a href="/amazon-fbm-fulfillment/">Amazon FBM</a>
               <a href="/ecommerce-fulfillment/">Ecommerce Fulfillment</a>
               <a href="/b2b-fulfillment/">B2B Fulfillment</a>
               <a href="/warehousing/">Warehousing</a>
@@ -83,6 +87,10 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
               <a href="/returns-management/">Returns Management</a>
               <a href="/cross-docking/">Cross Docking</a>
               <a href="/subscription-fulfillment/">Subscription Fulfillment</a>
+              <a href="/shopify-fulfillment/">Shopify Fulfillment</a>
+              <a href="/walmart-fulfillment/">Walmart Fulfillment</a>
+              <a href="/multichannel-fulfillment/">Multichannel Fulfillment</a>
+              <a href="/industries/">Industries</a>
             </details></li>
             <li><a href="/#amazon">Amazon FBA &amp; FBM</a></li>
             <li><a href="/#software">AI Software</a></li>

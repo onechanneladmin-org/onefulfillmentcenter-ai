@@ -285,7 +285,7 @@
 .ofc .news-form{display:flex;gap:10px}
 .ofc .news-msg{grid-column:1/-1;font-size:.92rem;color:var(--teal)}
 .ofc .news-msg:empty{display:none}
-.ofc .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+.ofc .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:32px}
 .ofc .foot-grid h4{font-size:.78rem;letter-spacing:.14em;color:var(--orange);margin-bottom:16px;text-transform:uppercase}
 .ofc .foot-grid ul{list-style:none;display:grid;gap:6px}
 .ofc .foot-grid ul a{display:inline-block;padding:4px 0;transition:color .2s,transform .2s var(--ease)}

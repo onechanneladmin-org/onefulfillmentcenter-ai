@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return createPageMetadata(servicePath(page.slug), {
     title: page.seoTitle,
     description: page.metaDescription,
-    keywords: page.primaryKeyword,
+    keywords: (page.keywords ?? [page.primaryKeyword]).join(", "),
   });
 }
 

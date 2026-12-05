@@ -24,7 +24,7 @@ export default function SiteFooter() {
             </div>
             <div><h4>Amazon &amp; Fulfillment</h4><ul>
               <li><a href="/amazon-fba-prep/">Amazon FBA Prep</a></li>
-              <li><a href="/#amazon">Amazon FBM</a></li>
+              <li><a href="/amazon-fbm-fulfillment/">Amazon FBM</a></li>
               <li><a href="/ecommerce-fulfillment/">Ecommerce Fulfillment</a></li>
               <li><a href="/b2b-fulfillment/">B2B Fulfillment</a></li>
               <li><a href="/pick-and-pack/">Pick &amp; Pack</a></li>
@@ -39,9 +39,27 @@ export default function SiteFooter() {
               <li><a href="/subscription-fulfillment/">Subscription Fulfillment</a></li>
               <li><a href="/retail-fulfillment/">Retail Fulfillment</a></li>
             </ul></div>
+            <div><h4>Channels &amp; Industries</h4><ul>
+              <li><a href="/shopify-fulfillment/">Shopify Fulfillment</a></li>
+              <li><a href="/walmart-fulfillment/">Walmart Fulfillment</a></li>
+              <li><a href="/tiktok-shop-fulfillment/">TikTok Shop Fulfillment</a></li>
+              <li><a href="/multichannel-fulfillment/">Multichannel Fulfillment</a></li>
+              <li><a href="/apparel-fulfillment/">Apparel Fulfillment</a></li>
+              <li><a href="/beauty-cosmetics-fulfillment/">Beauty &amp; Cosmetics</a></li>
+              <li><a href="/supplement-fulfillment/">Supplement Fulfillment</a></li>
+              <li><a href="/auto-parts-fulfillment/">Auto Parts Fulfillment</a></li>
+              <li><a href="/industries/">All Industries</a></li>
+            </ul></div>
             <div><h4>Company</h4><ul>
               <li><a href="/#quote">Get a Free Quote</a></li>
               <li><a href="/request-demo/">Request a Demo</a></li>
+              <li><a href="/3pl-pricing/">3PL Pricing</a></li>
+              <li><a href="/shipbob-alternatives/">ShipBob Alternatives</a></li>
+              <li><a href="/3pl-for-small-business/">3PL for Small Business</a></li>
+              <li><a href="/fulfillment-center-orlando-florida/">Orlando Fulfillment Center</a></li>
+              <li><a href="/fulfillment-software/">Fulfillment Software</a></li>
+              <li><a href="/shipping-and-freight/">Shipping &amp; Freight</a></li>
+              <li><a href="/custom-packaging/">Custom Packaging</a></li>
               <li><a href="/blog/">Fulfillment Blog</a></li>
               <li><a href="https://onechanneladmin.com/">OneChannelAdmin Software</a></li>
               <li><a href="https://admin.onechanneladmin.com/">Client Login</a></li>

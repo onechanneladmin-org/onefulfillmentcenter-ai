@@ -1,3 +1,6 @@
+import { SERVICE_KEYWORDS } from "./pageKeywords";
+import { NEW_SERVICE_LANDINGS } from "./serviceLandingsNew";
+
 export type ServiceLanding = {
   slug: string;
   name: string;
@@ -18,11 +21,13 @@ export type ServiceLanding = {
   features: { title: string; copy: string; items: string[] }[];
   related: string[];
   faqs: { q: string; a: string }[];
+  /** meta keywords: primary + secondary + long-tail (see src/data/pageKeywords.ts) */
+  keywords?: string[];
 };
 
 const path = (slug: string) => `/${slug}/`;
 
-export const SERVICE_LANDINGS: ServiceLanding[] = [
+const BASE_SERVICE_LANDINGS: ServiceLanding[] = [
   {
     slug: "ecommerce-fulfillment",
     name: "Ecommerce Fulfillment",
@@ -698,6 +703,26 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     ],
   },
 ];
+
+/** Apply the keyword research (titles, descriptions, H1s, hero copy, extra FAQs, links to the new pages). */
+function withKeywords(page: ServiceLanding): ServiceLanding {
+  const o = SERVICE_KEYWORDS[page.slug];
+  if (!o) return page;
+  const asked = new Set(page.faqs.map((f) => f.q.toLowerCase()));
+  return {
+    ...page,
+    primaryKeyword: o.primaryKeyword,
+    keywords: o.keywords,
+    seoTitle: o.seoTitle,
+    metaDescription: o.metaDescription,
+    h1: o.h1 ?? page.h1,
+    heroCopy: o.heroCopy ?? page.heroCopy,
+    faqs: [...page.faqs, ...(o.extraFaqs ?? []).filter((f) => !asked.has(f.q.toLowerCase()))],
+    related: [...page.related, ...(o.addRelated ?? []).filter((r) => !page.related.includes(r))],
+  };
+}
+
+export const SERVICE_LANDINGS: ServiceLanding[] = [...BASE_SERVICE_LANDINGS.map(withKeywords), ...NEW_SERVICE_LANDINGS];
 
 export const SERVICE_SLUGS = SERVICE_LANDINGS.map((page) => page.slug);
 

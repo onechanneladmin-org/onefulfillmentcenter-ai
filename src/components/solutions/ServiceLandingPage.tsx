@@ -1,6 +1,7 @@
 import OfcServicePage, { type OfcServiceContent } from "@/components/ofc/OfcServicePage";
 import { relatedServices, servicePath, type ServiceLanding } from "@/data/serviceLandings";
 import { visualsForService } from "@/data/serviceVisuals";
+import { NEW_HERO_PHOTOS, NEW_QUOTE_SERVICE } from "@/data/serviceLandingsNew";
 import { company } from "@/data/brandArchitecture";
 
 const TRUST = [
@@ -152,14 +153,19 @@ function statementText(page: ServiceLanding) {
   return `${words.slice(0, -5).join(" ")} *${words.slice(-5).join(" ")}*`;
 }
 
+/** Accent the primary keyword in the H1 when it appears there, else the page name. */
 function heading(page: ServiceLanding) {
-  if (page.h1.toLowerCase().startsWith(page.name.toLowerCase())) {
-    return (
-      <>
-        <span className="accent">{page.h1.slice(0, page.name.length)}</span>
-        {page.h1.slice(page.name.length)}
-      </>
-    );
+  for (const phrase of [page.primaryKeyword, page.name]) {
+    const i = page.h1.toLowerCase().indexOf(phrase.toLowerCase());
+    if (i >= 0) {
+      return (
+        <>
+          {page.h1.slice(0, i)}
+          <span className="accent">{page.h1.slice(i, i + phrase.length)}</span>
+          {page.h1.slice(i + phrase.length)}
+        </>
+      );
+    }
   }
   return page.h1;
 }
@@ -175,17 +181,17 @@ const ServiceLandingPage = ({ page }: { page: ServiceLanding }) => {
 
   const content: OfcServiceContent = {
     name: page.name,
-    badge: page.primaryKeyword.replace(/^./, (ch) => ch.toUpperCase()),
+    badge: page.name,
     h1: heading(page),
     lead: page.heroCopy,
     heroChips: TRUST,
     heroLinks: [{ label: "Talk to a specialist", href: `mailto:${company.investorEmail}` }],
-    heroImage: HERO_PHOTOS[page.slug] ? `/assets/img/services/${HERO_PHOTOS[page.slug][1]}` : floor.src,
+    heroImage: HERO_PHOTOS[page.slug] ? `/assets/img/services/${HERO_PHOTOS[page.slug][1]}` : NEW_HERO_PHOTOS[page.slug] ? `/assets/img/${NEW_HERO_PHOTOS[page.slug][1]}` : floor.src,
     heroPhoto: (() => {
-      const src = HERO_PHOTOS[page.slug] ? `/assets/img/services/${HERO_PHOTOS[page.slug][0]}` : hero.src;
+      const src = HERO_PHOTOS[page.slug] ? `/assets/img/services/${HERO_PHOTOS[page.slug][0]}` : NEW_HERO_PHOTOS[page.slug] ? `/assets/img/${NEW_HERO_PHOTOS[page.slug][0]}` : hero.src;
       return { src, alt: [hero, process, floor].find((v) => v.src === src)?.alt ?? page.name };
     })(),
-    quoteService: QUOTE_SERVICE[page.slug],
+    quoteService: QUOTE_SERVICE[page.slug] ?? NEW_QUOTE_SERVICE[page.slug],
     problems: {
       title: page.problemsTitle,
       intro: "These issues usually show up together. OneFulfillCenter treats warehousing, inventory, fulfillment, shipping, and returns as one space—not five vendors.",

@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
 import { createPageMetadata } from "./createMetadata";
 
-const SOLUTION_SEO: Record<string, { name: string; description: string }> = {
+const SOLUTION_SEO: Record<string, { name: string; description: string; keywords: string }> = {
   "warehousing-and-inventory-storage": {
-    name: "Warehousing and Inventory Storage | OneFulfillCenter",
+    name: "Warehousing & Distribution Services | Inventory Storage | OneFulfillCenter",
     description:
-      "Complete solution for inventory storage with distributed warehousing, real-time tracking, kitting, returns, and secure fulfillment operations.",
+      "Warehousing and distribution services for inventory storage: distributed warehouses, real-time tracking, freight consolidation and 3PL distribution for B2B and B2C orders.",
+    keywords:
+      "distribution services, warehouse distribution services, warehousing distribution services, distribution logistics, logistics distribution center, 3pl distribution companies, warehouse distribution companies, logistics and distribution services, 3pl distribution center, 3pl warehousing and distribution, warehousing and distribution solutions",
   },
   "b2c-b2b-wholesale-fulfillment": {
-    name: "B2C & B2B Wholesale Fulfillment | OneFulfillCenter",
+    name: "Wholesale Fulfillment | B2C & B2B Fulfillment Services | OneFulfillCenter",
     description:
-      "Unify B2C and B2B wholesale fulfillment with multi-channel order management, real-time inventory, automation, returns, and distributed warehouses.",
+      "Wholesale fulfillment and B2C fulfillment from one inventory: wholesale warehousing, distributor and retail orders, D2C parcels, returns and analytics in one network.",
+    keywords:
+      "wholesale fulfillment, wholesale fulfillment services, wholesale warehousing, b2c fulfillment, b2b and b2c fulfillment, distributor fulfillment, wholesale order fulfillment, b2c order fulfillment, wholesale fulfillment companies, wholesale distribution warehouse",
   },
 };
 
@@ -25,5 +29,6 @@ export async function generateSolutionMetadata(
   return createPageMetadata(`/solutions/${slug}/`, {
     title: solution.name,
     description: solution.description,
+    keywords: solution.keywords,
   });
 }
