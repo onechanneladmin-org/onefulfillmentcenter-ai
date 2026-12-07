@@ -1,4 +1,5 @@
 import OfcServicePage, { type OfcServiceContent } from "@/components/ofc/OfcServicePage";
+import { servicePageSchema } from "@/lib/seo/pageSchema";
 import { OFC_WAREHOUSE_PATH } from "@/data/ofcNav";
 import { servicePath } from "@/data/serviceLandings";
 import { company } from "@/data/brandArchitecture";
@@ -59,6 +60,20 @@ const content: OfcServiceContent = {
   },
 };
 
-const B2bWholesaleFulfillmentPage = () => <OfcServicePage c={content} />;
+const schema = servicePageSchema({
+  path: "/solutions/b2c-b2b-wholesale-fulfillment/",
+  name: "B2C & B2B Wholesale Fulfillment",
+  description: "Wholesale fulfillment and B2C fulfillment from one inventory: wholesale warehousing, distributor and retail orders, D2C parcels, returns and analytics.",
+  serviceType: "wholesale fulfillment",
+  faqs: content.faqs,
+  crumbParent: { name: "Solutions", path: "/#features" },
+});
+
+const B2bWholesaleFulfillmentPage = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+    <OfcServicePage c={content} />
+  </>
+);
 
 export default B2bWholesaleFulfillmentPage;

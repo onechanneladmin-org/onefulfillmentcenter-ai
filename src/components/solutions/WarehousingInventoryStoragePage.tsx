@@ -1,4 +1,5 @@
 import OfcServicePage, { type OfcServiceContent } from "@/components/ofc/OfcServicePage";
+import { servicePageSchema } from "@/lib/seo/pageSchema";
 import { OFC_B2B_FULFILLMENT_PATH } from "@/data/ofcNav";
 import { servicePath } from "@/data/serviceLandings";
 
@@ -70,6 +71,20 @@ const content: OfcServiceContent = {
   ],
 };
 
-const WarehousingInventoryStoragePage = () => <OfcServicePage c={content} />;
+const schema = servicePageSchema({
+  path: "/solutions/warehousing-and-inventory-storage/",
+  name: "Warehousing and Inventory Storage",
+  description: "Warehousing and distribution services for inventory storage: distributed warehouses, real-time tracking, freight consolidation and 3PL distribution for B2B and B2C orders.",
+  serviceType: "distribution services",
+  faqs: content.faqs,
+  crumbParent: { name: "Solutions", path: "/#features" },
+});
+
+const WarehousingInventoryStoragePage = () => (
+  <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+    <OfcServicePage c={content} />
+  </>
+);
 
 export default WarehousingInventoryStoragePage;

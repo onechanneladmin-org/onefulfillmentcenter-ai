@@ -2,6 +2,7 @@ import OfcServicePage, { type OfcServiceContent } from "@/components/ofc/OfcServ
 import { relatedServices, servicePath, type ServiceLanding } from "@/data/serviceLandings";
 import { visualsForService } from "@/data/serviceVisuals";
 import { NEW_HERO_PHOTOS, NEW_QUOTE_SERVICE } from "@/data/serviceLandingsNew";
+import { servicePageSchema } from "@/lib/seo/pageSchema";
 import { company } from "@/data/brandArchitecture";
 
 const TRUST = [
@@ -231,15 +232,14 @@ const ServiceLandingPage = ({ page }: { page: ServiceLanding }) => {
     related: related.map((r, i) => ({ name: r.name, href: servicePath(r.slug), image: relatedVisuals[i][0].src, copy: r.heroCopy })),
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: page.faqs.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
-  };
+  const faqSchema = servicePageSchema({
+    path: servicePath(page.slug),
+    name: page.name,
+    description: page.metaDescription,
+    serviceType: page.primaryKeyword,
+    faqs: page.faqs,
+    localBusiness: page.slug === "fulfillment-center-orlando-florida",
+  });
 
   return (
     <>
