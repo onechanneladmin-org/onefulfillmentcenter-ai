@@ -14,8 +14,35 @@ const nextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
   },
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Content-Security-Policy", value: "frame-ancestors 'self'" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
+  },
   async redirects() {
     return [
+      // Duplicate pages: the /solutions/ versions competed with the main
+      // service pages for the same keywords. One page per topic.
+      {
+        source: "/solutions/warehousing-and-inventory-storage",
+        destination: "/warehousing/",
+        permanent: true,
+      },
+      {
+        source: "/solutions/b2c-b2b-wholesale-fulfillment",
+        destination: "/b2b-fulfillment/",
+        permanent: true,
+      },
       // Legacy WordPress demo & contact paths
       {
         source: "/requestdemo",
@@ -35,27 +62,27 @@ const nextConfig = {
       // Legacy WordPress solutions paths -> React paths
       {
         source: "/b2c-b2b-wholesale-fulfillment",
-        destination: "/solutions/b2c-b2b-wholesale-fulfillment/",
+        destination: "/b2b-fulfillment/",
         permanent: true,
       },
       {
         source: "/off-solutions/b2c-b2b-wholesale-fulfillment",
-        destination: "/solutions/b2c-b2b-wholesale-fulfillment/",
+        destination: "/b2b-fulfillment/",
         permanent: true,
       },
       {
         source: "/off-solutions/warehouse-and-inventory-storage",
-        destination: "/solutions/warehousing-and-inventory-storage/",
+        destination: "/warehousing/",
         permanent: true,
       },
       {
         source: "/warehouse-and-inventory-storage",
-        destination: "/solutions/warehousing-and-inventory-storage/",
+        destination: "/warehousing/",
         permanent: true,
       },
       {
         source: "/fulfillment-new/onefulfillcenter/warehouse-and-inventory-storage",
-        destination: "/solutions/warehousing-and-inventory-storage/",
+        destination: "/warehousing/",
         permanent: true,
       },
       {
@@ -95,17 +122,17 @@ const nextConfig = {
       },
       {
         source: "/inventory-management",
-        destination: "/solutions/warehousing-and-inventory-storage/",
+        destination: "/warehousing/",
         permanent: true,
       },
       {
         source: "/inventory-management-2",
-        destination: "/solutions/warehousing-and-inventory-storage/",
+        destination: "/warehousing/",
         permanent: true,
       },
       {
         source: "/inventory-management-landing",
-        destination: "/solutions/warehousing-and-inventory-storage/",
+        destination: "/warehousing/",
         permanent: true,
       },
     ];

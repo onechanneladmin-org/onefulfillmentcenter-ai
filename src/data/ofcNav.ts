@@ -1,7 +1,7 @@
 import { SERVICE_LANDINGS, servicePath } from "./serviceLandings";
 
-export const OFC_WAREHOUSE_PATH = "/solutions/warehousing-and-inventory-storage/";
-export const OFC_B2B_FULFILLMENT_PATH = "/solutions/b2c-b2b-wholesale-fulfillment/";
+export const OFC_WAREHOUSE_PATH = "/warehousing/";
+export const OFC_B2B_FULFILLMENT_PATH = "/b2b-fulfillment/";
 
 export type OfcNavChild = {
   title: string;

@@ -56,7 +56,7 @@ export function servicePageSchema(opts: {
       name: company.name,
       url,
       telephone: "+1-888-815-0306",
-      email: "sales@onefulfillcenter.com",
+      email: "marketing@onefulfillcenter.com",
       address: ADDRESS,
       areaServed: [{ "@type": "State", name: "Florida" }, { "@type": "Country", name: "United States" }],
       parentOrganization: { "@type": "Organization", name: company.name, url: company.url },

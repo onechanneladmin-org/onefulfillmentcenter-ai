@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { company } from "@/data/brandArchitecture";
 import { PUBLIC_SITE_ORIGIN } from "./config";
 import { hasCmsSeoFields } from "./fetchSeo";
+import { fitDescription, fitTitle } from "./fitMeta";
 import type { SeoApiData, SeoFallback, SeoFetchResult } from "./types";
 
 const DEFAULT_OG_IMAGE = `${PUBLIC_SITE_ORIGIN}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`;
@@ -90,19 +91,23 @@ export function seoResultToMetadata(
 ): Metadata {
   const seo = result.seoData?.seo || {};
   const fromCms = hasCmsSeoFields(result.seoData);
-  const rawTitle = fromCms
+  const baseTitle = fromCms
     ? seo.metaTitle || result.seoData?.title || fallback.title || company.shortName
     : fallback.title || seo.metaTitle || result.seoData?.title || company.shortName;
+  // Add the brand here (not via the layout's title template) so the length
+  // check covers the full title Google shows.
+  const rawTitle = fitTitle(
+    /OneFulfillCenter|1CA|OneChannelAdmin/i.test(baseTitle)
+      ? baseTitle
+      : `${baseTitle} | ${company.shortName}`
+  );
   const rawDescription = fromCms
     ? seo.metaDescription || result.seoData?.description || fallback.description || ""
     : fallback.description || seo.metaDescription || result.seoData?.description || "";
 
-  const cleanDescription = stripHtml(rawDescription);
+  const cleanDescription = fitDescription(stripHtml(rawDescription));
 
-  // If the title already includes brand identifier, use absolute title to prevent duplicate suffix from layout template
-  const title = /OneFulfillCenter|1CA|OneChannelAdmin/i.test(rawTitle)
-    ? { absolute: rawTitle }
-    : rawTitle;
+  const title = { absolute: rawTitle };
 
   const keywords =
     asKeywords(fromCms ? seo.metaKeywords : undefined) ||
@@ -131,8 +136,8 @@ export function seoResultToMetadata(
         }
       : undefined,
     openGraph: {
-      title: (fromCms && og.title) || rawTitle,
-      description: (fromCms && stripHtml(og.description)) || cleanDescription || undefined,
+      title: fitTitle((fromCms && og.title) || rawTitle),
+      description: fitDescription((fromCms && stripHtml(og.description)) || cleanDescription) || undefined,
       url: canonicalUrl,
       siteName: company.name,
       type: ((fromCms && og.type) as "website") || "website",
@@ -141,7 +146,7 @@ export function seoResultToMetadata(
           url: ogImage,
           width: 900,
           height: 194,
-          alt: typeof title === "string" ? title : title.absolute,
+          alt: rawTitle,
         },
       ],
     },
@@ -149,8 +154,8 @@ export function seoResultToMetadata(
       card:
         ((fromCms && twitter.cardType) as "summary_large_image") ||
         "summary_large_image",
-      title: (fromCms && twitter.title) || rawTitle,
-      description: (fromCms && stripHtml(twitter.description)) || cleanDescription || undefined,
+      title: fitTitle((fromCms && twitter.title) || rawTitle),
+      description: fitDescription((fromCms && stripHtml(twitter.description)) || cleanDescription) || undefined,
       images: [twitterImage],
     },
   };

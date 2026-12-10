@@ -7,6 +7,7 @@ import OfcTwHeader from "@/components/solutions/OfcTwHeader";
 import SpatialFooter from "@/components/layout/SpatialFooter";
 import {
   BLOG_SITE_URL,
+  cleanBlogHtml,
   fetchBlogBySlug,
   fetchBlogs,
   formatDate,
@@ -14,6 +15,7 @@ import {
   stripHtml,
 } from "@/services/blogService";
 import { company } from "@/data/brandArchitecture";
+import { fitDescription, fitTitle } from "@/lib/seo/fitMeta";
 import "@/styles/ofc-tw.css";
 
 type PageProps = {
@@ -39,9 +41,10 @@ export async function generateMetadata({
   if (!post) return {};
 
   const url = `${company.url}/blog/${post.slug}/`;
-  const seoTitle = post.seo?.metaTitle || post.seo?.title || post.title;
-  const seoDescription =
-    post.seo?.metaDescription || post.seo?.description || stripHtml(post.excerpt || "");
+  const seoTitle = fitTitle(post.seo?.metaTitle || post.seo?.title || post.title);
+  const seoDescription = fitDescription(
+    post.seo?.metaDescription || post.seo?.description || stripHtml(post.excerpt || "")
+  );
   const image =
     post.featuredImage ||
     post.seo?.openGraphImageUrl ||
@@ -172,7 +175,7 @@ export default async function BlogDetailPage({ params, searchParams }: PageProps
 
           <div
             className="ofc-article__content"
-            dangerouslySetInnerHTML={{ __html: post.content || "" }}
+            dangerouslySetInnerHTML={{ __html: cleanBlogHtml(post.content || "") }}
           />
 
           {Array.isArray(post.tags) && post.tags.length ? (

@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { company } from "@/data/brandArchitecture";
-import { OFC_B2B_FULFILLMENT_PATH, OFC_WAREHOUSE_PATH } from "@/data/ofcNav";
 import { SERVICE_LANDINGS, servicePath } from "@/data/serviceLandings";
 import { fetchBlogs } from "@/services/blogService";
 
@@ -23,18 +22,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
-    {
-      url: `${company.url}${OFC_WAREHOUSE_PATH}`,
-      lastModified,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    },
-    {
-      url: `${company.url}${OFC_B2B_FULFILLMENT_PATH}`,
-      lastModified,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    },
     {
       url: `${company.url}/blog/`,
       lastModified,

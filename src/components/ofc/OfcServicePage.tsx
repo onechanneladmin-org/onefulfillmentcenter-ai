@@ -352,7 +352,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
               <div className="qcontact">
                 <span>Prefer to talk now?</span>
                 <a className="link" href="tel:+18888150306" style={{ justifySelf: "start" }}>+1-888-815-0306</a>
-                <a className="link" href="mailto:sales@onefulfillcenter.com" style={{ justifySelf: "start" }}>sales@onefulfillcenter.com</a>
+                <a className="link" href="mailto:marketing@onefulfillcenter.com" style={{ justifySelf: "start" }}>marketing@onefulfillcenter.com</a>
               </div>
             </div>
             <QuoteForm />

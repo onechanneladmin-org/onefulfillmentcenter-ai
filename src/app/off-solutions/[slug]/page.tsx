@@ -1,8 +1,8 @@
 import { permanentRedirect } from "next/navigation";
 
 const SLUG_REDIRECT_MAP: Record<string, string> = {
-  "b2c-b2b-wholesale-fulfillment": "/solutions/b2c-b2b-wholesale-fulfillment/",
-  "warehouse-and-inventory-storage": "/solutions/warehousing-and-inventory-storage/",
+  "b2c-b2b-wholesale-fulfillment": "/b2b-fulfillment/",
+  "warehouse-and-inventory-storage": "/warehousing/",
   "amazon-fba-prep-services": "/amazon-fba-prep/",
   "kitting-packaging-amp-assembly": "/kitting/",
   "returns-repairs-amp-warranty": "/returns-management/",

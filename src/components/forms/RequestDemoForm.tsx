@@ -109,7 +109,7 @@ const RequestDemoForm = () => {
       reset({ country: data.country });
     } catch {
       toast(
-        "Request failed. Email sales@onefulfillcenter.com and we will help from there.",
+        "Request failed. Email marketing@onefulfillcenter.com and we will help from there.",
       );
     } finally {
       setIsSubmitting(false);
@@ -121,7 +121,7 @@ const RequestDemoForm = () => {
       <div className="row">
         <div className="col-lg-6">
           <div className="tp-contact-details-form-input mb-20">
-            <input type="text" placeholder="Name" {...register("name")} />
+            <input type="text" autoComplete="name" placeholder="Name" id="demo-name" aria-label="Name" {...register("name")} />
             <span>
               <i className="fa-light fa-user"></i>
             </span>
@@ -130,7 +130,7 @@ const RequestDemoForm = () => {
         </div>
         <div className="col-lg-6">
           <div className="tp-contact-details-form-input mb-20">
-            <input type="text" placeholder="Email" {...register("email")} />
+            <input type="email" autoComplete="email" placeholder="Email" id="demo-email" aria-label="Email" {...register("email")} />
             <span>
               <i className="fa-light fa-envelope"></i>
             </span>
@@ -139,7 +139,7 @@ const RequestDemoForm = () => {
         </div>
         <div className="col-lg-6">
           <div className="tp-contact-details-form-input mb-20">
-            <input type="text" placeholder="Phone Number" {...register("phone")} />
+            <input type="tel" autoComplete="tel" placeholder="Phone Number" id="demo-phone" aria-label="Phone number" {...register("phone")} />
             <span>
               <i className="fa-light fa-phone"></i>
             </span>
@@ -148,7 +148,7 @@ const RequestDemoForm = () => {
         </div>
         <div className="col-lg-6">
           <div className="tp-contact-details-form-input mb-20">
-            <input type="text" placeholder="Company Name" {...register("company")} />
+            <input type="text" autoComplete="organization" placeholder="Company Name" id="demo-company" aria-label="Company name" {...register("company")} />
             <span>
               <i className="fa-light fa-building"></i>
             </span>
@@ -160,7 +160,7 @@ const RequestDemoForm = () => {
             <input
               type="text"
               placeholder="Website (https://example.com)"
-              {...register("website")}
+              id="demo-website" aria-label="Website" {...register("website")}
             />
             <span>
               <i className="fa-light fa-globe"></i>
@@ -170,7 +170,7 @@ const RequestDemoForm = () => {
         </div>
         <div className="col-lg-6">
           <div className="tp-contact-details-form-input mb-20">
-            <select className="oc-demo-form-select" {...register("country")}>
+            <select className="oc-demo-form-select" id="demo-country" aria-label="Country" {...register("country")}>
               {countries.map((country) => (
                 <option key={country} value={country}>
                   {country}
@@ -188,7 +188,7 @@ const RequestDemoForm = () => {
             <input
               type="text"
               placeholder="What is your role? e.g. Operations Manager, Supply Chain Lead"
-              {...register("role")}
+              id="demo-role" aria-label="Your role" {...register("role")}
             />
             <span>
               <i className="fa-light fa-briefcase"></i>
@@ -200,7 +200,7 @@ const RequestDemoForm = () => {
           <div className="tp-contact-details-form-input mb-20">
             <textarea
               placeholder="Tell us about your fulfillment needs — B2B/B2C volume, channels, warehousing, FBA prep, returns, or integrations"
-              {...register("message")}
+              id="demo-message" aria-label="Your fulfillment needs" {...register("message")}
             ></textarea>
             <span>
               <i className="fa-light fa-pen"></i>
@@ -210,7 +210,12 @@ const RequestDemoForm = () => {
         </div>
         <div className="col-lg-12">
           <div className="tp-contact-details-form-btn">
-            <button className="tp-btn oc-demo-btn" disabled={isSubmitting}>
+            <p className="oc-demo-privacy">
+              By submitting, you agree to our{" "}
+              <a href="/privacy-policy/">Privacy Policy</a> and{" "}
+              <a href="/terms-of-service/">Terms of Service</a>.
+            </p>
+            <button type="submit" className="tp-btn oc-demo-btn" disabled={isSubmitting}>
               {isSubmitting ? "Sending..." : "Request a Demo"}
             </button>
           </div>

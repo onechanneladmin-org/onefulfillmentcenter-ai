@@ -286,7 +286,7 @@
 .ofc .news-msg{grid-column:1/-1;font-size:.92rem;color:var(--teal)}
 .ofc .news-msg:empty{display:none}
 .ofc .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:32px}
-.ofc .foot-grid h4{font-size:.78rem;letter-spacing:.14em;color:var(--orange);margin-bottom:16px;text-transform:uppercase}
+.ofc .foot-grid h3,.ofc .foot-grid h4{font-size:.78rem;letter-spacing:.14em;color:var(--orange);margin-bottom:16px;text-transform:uppercase}
 .ofc .foot-grid ul{list-style:none;display:grid;gap:6px}
 .ofc .foot-grid ul a{display:inline-block;padding:4px 0;transition:color .2s,transform .2s var(--ease)}
 .ofc .foot-grid ul a:hover{color:var(--text);transform:translateX(3px)}
@@ -294,7 +294,11 @@
 .ofc .foot-brand p{max-width:330px}
 .ofc .contact-lines{display:grid;gap:6px;margin-top:18px;color:var(--soft)}
 .ofc .foot-bottom{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-.ofc .social{display:flex;gap:10px}
+.ofc .social{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ofc .social-label{font-size:.8rem;color:var(--muted);margin-right:4px}
+.ofc .legal{display:flex;gap:18px;flex-wrap:wrap}
+.ofc .legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.ofc .legal a:hover{color:var(--orange)}
 .ofc .social a{width:44px;height:44px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center;color:var(--text);transition:background .2s,transform .2s var(--ease)}
 .ofc .social a:hover{background:var(--orange);transform:translateY(-2px)}
 .ofc .social svg{width:18px;height:18px;fill:currentColor}

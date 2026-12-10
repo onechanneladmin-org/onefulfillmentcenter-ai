@@ -17,7 +17,7 @@ export default function NewsletterForm() {
       await submitLead({ email, source: "onefulfillcenter-footer-newsletter", subscribe: true, role: "Newsletter Subscriber" });
       setMsg({ text: "Thanks! You’re subscribed." }); setEmail("");
     } catch {
-      setMsg({ text: "Something went wrong. Please try again or email sales@onefulfillcenter.com.", bad: true });
+      setMsg({ text: "Something went wrong. Please try again or email marketing@onefulfillcenter.com.", bad: true });
     }
     setBusy(false);
   };

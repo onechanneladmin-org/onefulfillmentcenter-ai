@@ -6,21 +6,31 @@ import OfcTwHeader from "@/components/solutions/OfcTwHeader";
 import SpatialFooter from "@/components/layout/SpatialFooter";
 import { fetchBlogs, formatDate, getCategoryName, stripHtml } from "@/services/blogService";
 import { company } from "@/data/brandArchitecture";
+import { fitDescription } from "@/lib/seo/fitMeta";
 import "@/styles/ofc-tw.css";
 
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "Fulfillment Blog & Ecommerce Logistics Guides",
-  description:
-    "Read practical guides about ecommerce fulfillment, warehousing, shipping, returns, inventory management, and customer experience from OneFulfillCenter.",
+  title: { absolute: "Fulfillment Blog & Logistics Guides | OneFulfillCenter" },
+  description: fitDescription(
+    "Read practical guides about ecommerce fulfillment, warehousing, shipping, returns, inventory management, and customer experience from OneFulfillCenter."
+  ),
   alternates: { canonical: `${company.url}/blog/` },
   openGraph: {
     type: "website",
-    title: "Fulfillment Blog & Ecommerce Logistics Guides | OneFulfillCenter",
+    title: "Fulfillment Blog & Logistics Guides | OneFulfillCenter",
     description:
       "Practical fulfillment, warehousing, shipping, inventory, and ecommerce operations insights.",
     url: `${company.url}/blog/`,
+    images: [
+      {
+        url: `${company.url}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`,
+        width: 1200,
+        height: 256,
+        alt: "OneFulfillCenter",
+      },
+    ],
   },
 };
 

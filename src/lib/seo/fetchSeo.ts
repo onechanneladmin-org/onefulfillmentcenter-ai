@@ -136,18 +136,17 @@ export async function fetchPageSeo(
   const canonicalUrl = absoluteCanonical(path);
   const candidates = pageSeoPathCandidates(path);
 
-  let seoData: SeoApiData | null = null;
-  for (const candidate of candidates) {
-    const result = await postSeoApi(seoEndpoints.page, {
-      path: candidate,
-      label: SEO_APP_LABEL,
-    });
-    if (hasCmsSeoFields(result)) {
-      seoData = result;
-      break;
-    }
-    if (!seoData) seoData = result;
-  }
+  // Look up every path spelling at once (was one round trip after another),
+  // then keep the first, in candidate order, that has CMS fields.
+  const results = await Promise.all(
+    candidates.map((candidate) =>
+      postSeoApi(seoEndpoints.page, { path: candidate, label: SEO_APP_LABEL })
+    )
+  );
+  const seoData: SeoApiData | null =
+    results.find((result) => hasCmsSeoFields(result)) ??
+    results.find((result) => result != null) ??
+    null;
 
   return { seoData, canonicalUrl, path };
 }

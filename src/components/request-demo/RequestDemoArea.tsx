@@ -24,7 +24,7 @@ const RequestDemoArea = () => {
                   <i className="flaticon-edit"></i>
                   {demo_content.sub_title}
                 </span>
-                <h4 className="tp-section-title">{demo_content.title}</h4>
+                <h1 className="tp-section-title">{demo_content.title}</h1>
                 <div className="tp-section-title-wrapper">
                   <p>{demo_content.info}</p>
                 </div>
