@@ -13,6 +13,7 @@ import IndustriesSection from "./sections/IndustriesSection";
 import { FEATURE_ICONS } from "./sections/featureIcons";
 import "@/styles/ofc-site.css";
 import "@/styles/ofc-service.css";
+import { imgSize } from "@/data/imageSizes";
 
 type Point = { title: string; copy: string };
 type Link = { label: string; href: string };
@@ -147,7 +148,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
               <div className="amz-grid svc-story-grid">
                 {c.stories.items.map((s) => (
                   <article className="amz-card" key={s.title}>
-                    <div className="amz-photo"><img src={s.image} alt={s.alt} loading="lazy" /><span className="badge">{s.badge}</span></div>
+                    <div className="amz-photo"><img {...imgSize(s.image)} src={s.image} alt={s.alt} loading="lazy" /><span className="badge">{s.badge}</span></div>
                     <div className="amz-body">
                       <h3>{s.title}</h3>
                       {s.subtitle ? <h4 className="svc-sub">{s.subtitle}</h4> : null}
@@ -183,7 +184,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
                 <div className="ch-media" aria-hidden="true">
                   {c.process.steps.map((_, i) => {
                     const im = c.process!.images[i % c.process!.images.length];
-                    return <img key={i} className={i === 0 ? "on" : undefined} src={im.src} alt="" loading="lazy" />;
+                    return <img {...imgSize(im.src)} key={i} className={i === 0 ? "on" : undefined} src={im.src} alt="" loading="lazy" />;
                   })}
                   <span className="num">01</span>
                 </div>
@@ -192,7 +193,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
                     const im = c.process!.images[i % c.process!.images.length];
                     return (
                       <article className={`ch-step${i === 0 ? " on" : ""}`} data-i={i} key={s.title}>
-                        <div className="mob-img"><img src={im.src} alt={im.alt} loading="lazy" /></div>
+                        <div className="mob-img"><img {...imgSize(im.src)} src={im.src} alt={im.alt} loading="lazy" /></div>
                         <span className="n">STEP {String(i + 1).padStart(2, "0")}</span><h3>{s.title}</h3>
                         <p>{s.copy}</p>
                         {im.caption ? <p className="svc-cap">{im.caption}</p> : null}
@@ -225,7 +226,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
               <ul className="feat-grid">
                 {c.features.items.map((f, i) => (
                   <li className="feat" key={f.title}>
-                    <div className="feat-ph"><img src={c.features!.images[i % c.features!.images.length]} alt="" loading="lazy" /><span className="shine"></span></div>
+                    <div className="feat-ph"><img {...imgSize(c.features!.images[i % c.features!.images.length])} src={c.features!.images[i % c.features!.images.length]} alt="" loading="lazy" /><span className="shine"></span></div>
                     <div className="feat-body">
                       <div className="ic">{FEATURE_ICONS[i % FEATURE_ICONS.length]}</div>
                       <h3>{f.title}</h3>
@@ -256,7 +257,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
                     {c.highlights.items.map((p) => <li key={p.title}><b>{p.title}</b><span>{p.copy}</span></li>)}
                   </ul>
                   {c.highlights.images?.length ? (
-                    <div className="svc-hl-images">{c.highlights.images.map((im) => <img key={im.src} src={im.src} alt={im.alt} loading="lazy" />)}</div>
+                    <div className="svc-hl-images">{c.highlights.images.map((im) => <img {...imgSize(im.src)} key={im.src} src={im.src} alt={im.alt} loading="lazy" />)}</div>
                   ) : null}
                 </div>
               </div>
@@ -323,7 +324,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
               <div className="path-grid">
                 {c.related.map((r) => (
                   <article className="path" key={r.href}>
-                    <div className="path-ph"><img src={r.image} alt="" loading="lazy" /></div>
+                    <div className="path-ph"><img {...imgSize(r.image)} src={r.image} alt="" loading="lazy" /></div>
                     <div className="path-body">
                       <h3>{r.name}</h3>
                       <p>{r.copy}</p>
@@ -352,7 +353,7 @@ export default function OfcServicePage({ c }: { c: OfcServiceContent }) {
               <div className="qcontact">
                 <span>Prefer to talk now?</span>
                 <a className="link" href="tel:+18888150306" style={{ justifySelf: "start" }}>+1-888-815-0306</a>
-                <a className="link" href="mailto:sales@onefulfillcenter.com" style={{ justifySelf: "start" }}>sales@onefulfillcenter.com</a>
+                <a className="link" href="mailto:marketing@onefulfillcenter.com" style={{ justifySelf: "start" }}>marketing@onefulfillcenter.com</a>
               </div>
             </div>
             <QuoteForm />

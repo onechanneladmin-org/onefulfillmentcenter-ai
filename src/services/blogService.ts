@@ -67,6 +67,18 @@ export function getCategoryName(category: string | BlogCategory | undefined): st
   return category.name || category.slug || '';
 }
 
+/**
+ * Clean CMS blog HTML imported from WordPress before rendering:
+ * - unwrap image "attachment page" links (rel="attachment wp-att-N"); those
+ *   WordPress pages no longer exist, so every such link was a 404;
+ * - drop links that have no text or image inside them.
+ */
+export function cleanBlogHtml(html: string): string {
+  return String(html || "")
+    .replace(/<a\b[^>]*\brel=["'][^"']*\bwp-att-\d+[^"']*["'][^>]*>([\s\S]*?)<\/a>/gi, "$1")
+    .replace(/<a\b[^>]*>(?:\s|&nbsp;)*<\/a>/gi, "");
+}
+
 export function stripHtml(html: string): string {
   return String(html || '')
     .replace(/<[^>]*>/g, ' ')

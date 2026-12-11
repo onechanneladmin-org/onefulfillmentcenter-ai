@@ -4927,6 +4927,15 @@ main:has(.oc-policy-hub) {
   outline: none;
 }
 
+.oc-demo-privacy {
+  font-size: 13px;
+  margin: 0 0 14px;
+}
+
+.oc-demo-privacy a {
+  text-decoration: underline;
+}
+
 .oc-demo-points {
   list-style: none;
   margin: 0 0 40px;

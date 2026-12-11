@@ -109,7 +109,7 @@ export default function RootLayout({
           src="https://aichat.onechanneladmin.com/widget.js"
           strategy="afterInteractive"
           data-aichat-client="onechanneladmin"
-          data-aichat-api="http://aichatbackend.onechanneladmin.com"
+          data-aichat-api="https://aichatbackend.onechanneladmin.com"
           data-aichat-website="onefulfillcenter"
         />
       </body>

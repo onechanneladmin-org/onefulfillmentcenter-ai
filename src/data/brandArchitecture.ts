@@ -14,7 +14,7 @@ export const company = {
   demoUrl: "/request-demo/",
   demoCta: "Request a Demo",
   leadEndpoint: "https://backend.onechanneladmin.com/inventory/customer/createContact?skipCloudFlare=true",
-  investorEmail: "sales@onefulfillcenter.com",
+  investorEmail: "marketing@onefulfillcenter.com",
   investorSubject: "Fulfillment inquiry with One Fulfillment Center",
   phone: "+1-888-815-0306",
   address: "8 W Darlington Ave, Kissimmee, FL 34746",

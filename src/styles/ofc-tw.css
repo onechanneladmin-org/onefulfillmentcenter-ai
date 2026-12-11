@@ -2283,3 +2283,63 @@ html.oc-site:has(.ofc-tw) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Blog post: breadcrumb, "how we can help" and related articles (audit 2026-12-10). */
+.ofc-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  list-style: none;
+  color: #8b97a8;
+  font-size: 0.85rem;
+}
+.ofc-breadcrumb li + li::before { content: "/"; margin-right: 0.4rem; color: #56627a; }
+.ofc-breadcrumb a { color: #c5cedb; }
+.ofc-breadcrumb a:hover { color: #ff835c; }
+.ofc-breadcrumb [aria-current="page"] {
+  max-width: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ofc-article__services {
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 1.5rem clamp(1.5rem, 5vw, 4rem) 2rem;
+  color: #c5cedb;
+}
+.ofc-article__services h2 { margin: 0 0 0.8rem; font-size: 1.35rem; }
+.ofc-article__services ul { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.ofc-article__services li a {
+  display: inline-block;
+  border: 1px solid rgba(255, 131, 92, 0.35);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  color: #ff835c;
+  font-weight: 700;
+}
+.ofc-article__services p { margin: 0; }
+.ofc-article__services p a { color: #2fd3c8; text-decoration: underline; }
+
+.ofc-related { margin-top: 2rem; }
+.ofc-related h2 { margin: 0 0 1rem; font-size: 1.5rem; }
+.ofc-related ul { display: grid; gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 760px) { .ofc-related ul { grid-template-columns: repeat(3, 1fr); } }
+.ofc-related li a {
+  display: block;
+  height: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  padding: 1.1rem 1.2rem;
+  background: #101826;
+  color: #e8edf5;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.ofc-related li a:hover { border-color: rgba(255, 131, 92, 0.5); color: #ff835c; }
+
+/* Images carry width/height attributes (no layout shift); zero specificity so every existing
+   image rule still wins, and images without one scale in proportion. */
+:where(img[width][height]) { max-width: 100%; height: auto; }
