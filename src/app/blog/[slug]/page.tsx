@@ -16,6 +16,13 @@ import {
 } from "@/services/blogService";
 import { company } from "@/data/brandArchitecture";
 import { fitDescription, fitTitle } from "@/lib/seo/fitMeta";
+import {
+  normalizeBlogHeadings,
+  postShareImage,
+  relatedPosts,
+  relatedServiceLinks,
+  sizeBlogImages,
+} from "@/lib/blogExtras";
 import "@/styles/ofc-tw.css";
 
 type PageProps = {
@@ -45,10 +52,8 @@ export async function generateMetadata({
   const seoDescription = fitDescription(
     post.seo?.metaDescription || post.seo?.description || stripHtml(post.excerpt || "")
   );
-  const image =
-    post.featuredImage ||
-    post.seo?.openGraphImageUrl ||
-    `${company.url}/assets/img/logo/onefulfillcenter-logo-black-text-1200.png`;
+  // CMS images are 300x169 WordPress thumbnails: share a 1200x630 topic image instead.
+  const share = postShareImage(post);
 
   return {
     title: { absolute: seoTitle },
@@ -60,7 +65,7 @@ export async function generateMetadata({
       title: seoTitle,
       description: seoDescription,
       url,
-      images: [{ url: image, alt: post.title }],
+      images: [{ url: share.url, width: share.width, height: share.height, alt: post.title }],
       publishedTime: post.publishedDate,
       modifiedTime: post.updatedDate,
       authors: post.author ? [post.author] : undefined,
@@ -69,7 +74,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: seoTitle,
       description: seoDescription,
-      images: [image],
+      images: [share.url],
     },
   };
 }
@@ -82,6 +87,25 @@ export default async function BlogDetailPage({ params, searchParams }: PageProps
   if (!post) notFound();
 
   const url = `${company.url}/blog/${post.slug}/`;
+  const { data: allPosts } = previewMode ? { data: [] } : await fetchBlogs({ limit: 50 });
+  const related = relatedPosts(post, allPosts);
+  const services = relatedServiceLinks(post);
+  const share = postShareImage(post);
+  const breadcrumbs = [
+    { name: "Home", url: `${company.url}/` },
+    { name: "Blog", url: `${company.url}/blog/` },
+    { name: post.title, url },
+  ];
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbs.map((b, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: b.name,
+      item: b.url,
+    })),
+  };
   const seoDescription =
     post.seo?.metaDescription || post.seo?.description || stripHtml(post.excerpt || "");
   const schema = {
@@ -89,7 +113,7 @@ export default async function BlogDetailPage({ params, searchParams }: PageProps
     "@type": "BlogPosting",
     headline: post.title,
     description: seoDescription,
-    image: post.featuredImage ? [post.featuredImage] : undefined,
+    image: [share.url],
     datePublished: post.publishedDate,
     dateModified: post.updatedDate || post.publishedDate,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
@@ -117,8 +141,19 @@ export default async function BlogDetailPage({ params, searchParams }: PageProps
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }}
+      />
 
       <main className="spatial-wrap ofc-article-wrap">
+        <nav aria-label="Breadcrumb" className="ofc-breadcrumb">
+          <ol>
+            <li><Link href="/">Home</Link></li>
+            <li><Link href="/blog/">Blog</Link></li>
+            <li aria-current="page">{post.title}</li>
+          </ol>
+        </nav>
         <Link href="/blog/" className="ofc-article-back">
           <ArrowLeft size={17} aria-hidden="true" /> Back to all articles
         </Link>
@@ -175,7 +210,9 @@ export default async function BlogDetailPage({ params, searchParams }: PageProps
 
           <div
             className="ofc-article__content"
-            dangerouslySetInnerHTML={{ __html: cleanBlogHtml(post.content || "") }}
+            dangerouslySetInnerHTML={{
+              __html: sizeBlogImages(normalizeBlogHeadings(cleanBlogHtml(post.content || ""))),
+            }}
           />
 
           {Array.isArray(post.tags) && post.tags.length ? (
@@ -186,7 +223,35 @@ export default async function BlogDetailPage({ params, searchParams }: PageProps
               })}
             </footer>
           ) : null}
+
+          {services.length ? (
+            <aside className="ofc-article__services" aria-labelledby="ofc-article-services">
+              <h2 id="ofc-article-services">How OneFulfillCenter can help</h2>
+              <ul>
+                {services.map((s) => (
+                  <li key={s.href}><Link href={s.href}>{s.label}</Link></li>
+                ))}
+              </ul>
+              <p>
+                <Link href="/#quote">Get a free quote</Link> or call{" "}
+                <a href="tel:+18888150306">1-888-815-0306</a>.
+              </p>
+            </aside>
+          ) : null}
         </article>
+
+        {related.length ? (
+          <section className="ofc-related" aria-labelledby="ofc-related-title">
+            <h2 id="ofc-related-title">Related articles</h2>
+            <ul>
+              {related.map((r) => (
+                <li key={r.slug}>
+                  <Link href={`/blog/${r.slug}/`}>{r.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
       </main>
 
       <SpatialFooter />

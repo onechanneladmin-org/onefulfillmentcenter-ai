@@ -290,7 +290,7 @@
 .ofc .foot-grid ul{list-style:none;display:grid;gap:6px}
 .ofc .foot-grid ul a{display:inline-block;padding:4px 0;transition:color .2s,transform .2s var(--ease)}
 .ofc .foot-grid ul a:hover{color:var(--text);transform:translateX(3px)}
-.ofc .foot-brand img{height:34px;margin-bottom:16px}
+.ofc .foot-brand img{height:34px;width:auto;margin-bottom:16px}
 .ofc .foot-brand p{max-width:330px}
 .ofc .contact-lines{display:grid;gap:6px;margin-top:18px;color:var(--soft)}
 .ofc .foot-bottom{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
@@ -857,3 +857,7 @@
 .ofc .diagram .flow{animation-duration:6s}
 .ofc .chips label:has(input:checked){background:rgba(242,101,34,.08)}
 
+
+/* Images carry width/height attributes (no layout shift); zero specificity so every existing
+   image rule still wins, and images without one scale in proportion. */
+:where(img[width][height]) { max-width: 100%; height: auto; }
