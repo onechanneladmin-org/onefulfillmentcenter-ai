@@ -1,4 +1,5 @@
 const path = require("path");
+const { LEGACY_BLOG_SLUGS, LEGACY_PAGE_REDIRECTS } = require("./src/data/legacyUrls");
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -135,6 +136,10 @@ const nextConfig = {
         destination: "/warehousing/",
         permanent: true,
       },
+      // Old WordPress blog URLs (site root) -> /blog/<slug>/ (Search Console, 2026-12-12)
+      ...LEGACY_BLOG_SLUGS.map((slug) => ({ source: `/${slug}`, destination: `/blog/${slug}/`, permanent: true })),
+      // Old pages with a clear new home
+      ...LEGACY_PAGE_REDIRECTS.map(([source, destination]) => ({ source, destination, permanent: true })),
     ];
   },
 };
